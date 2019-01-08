@@ -1,1 +1,1 @@
-[SureDrop Installation](https://github.com/podzy/SRC/wiki/Installation-manual)<br />
+[SureDrop Installation](https://github.com/Senetas/SureDrop/wiki/Installation-manual)<br />
