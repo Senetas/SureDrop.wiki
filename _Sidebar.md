@@ -1,1 +1,1 @@
-[SureDrop Installation - Win 2016](https://github.com/Senetas/SureDrop/wiki/Installation-manual)<br />
+[Installation - Win 2016](https://github.com/Senetas/SureDrop/wiki/Installation-manual)<br />
