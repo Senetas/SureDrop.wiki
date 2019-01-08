@@ -10,29 +10,43 @@ d) The Version of SureDrop to Install
 ```
 # Pre Requisites
 
-1. Install  `Windows Server 2016`.
+1. Install  `Windows Server 2019`.
 
-   (SET A STATIC IP!)
+    Set a static IP address
+    ```
+    PS> sconfig
+        option 8
+    ```
 
+2. Install windows containers using an `admin powershell` with the following commands:
+    ```
+    PS> Install-WindowsFeature -Name Containers  
+    PS> Restart-Computer --Force  
+    ```
 
-2. Install docker using an `admin powershell` with the following commands:
-	```
-	PS> Install-Module DockerMsftProvider -Force
-	PS> Install-Package Docker -ProviderName DockerMsftProvider -Force
-	```
-   *Reboot the server*
+3. Install docker using an `admin powershell` with the following commands:
+    ```
+    PS> Install-Module -Name DockerMsftProvider -Repository PSGallery -Force
+    PS> Install-Package -Name docker -ProviderName DockerMsftProvider -Force -RequiredVersion 18.09  
+    PS> Restart-Computer --Force  
+    ```
 
-3. Run MS update and install all updates.  
-	**(It's important that this step is done _before_ step 4)**
+4. Enable FIPS 140-2 Compliance  
+    ```
+    PS> [System.Environment]::SetEnvironmentVariable("DOCKER_FIPS", "1", "Machine")  
+    ```
 
-4. Run the following command:
+5. Run MS update and install all updates.  
+    **(It's important that this step is done _before_ step 6)**
+
+6. Run the following command:
 	```
 	PS> docker swarm init --advertise-addr [HOST-IP]
 	```
 
 	Where `[HOST-IP]` is the IP address of the windows 2016 Server.
 
-5. Create two windows shares for storing the document data (can be on the same server), and create an account that has full access to them:
+7. Create two windows shares for storing the document data (can be on the same server), and create an account that has full access to them:
 
 ```
 	\\[HOST-IP]\STORAGE01
