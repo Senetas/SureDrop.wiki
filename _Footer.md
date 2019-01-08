@@ -1,0 +1,1 @@
+© 2018 [Senetas Corporation Limited](https://www.senetas.com)
