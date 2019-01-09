@@ -61,7 +61,7 @@ d) The Version of SureDrop to Install
 	```
 	https://192-168-250-3.xip.suredrop.com.au
 	```
-	(Please note this is not accessible from the same host)
+	(Please note this is not accessible from the same host. Please wait until the CPU of the VM drops from 100%.)
 
 
 4. If you would like to configure a key server then BEFORE clicking on the `Init Company` button, type "administrator" into the username box and add a new password, then click on `Company Settings->Key Server Integration` and add your key server details.   
