@@ -8,14 +8,4 @@ This generally happens because the browser cannot get a valid response from the 
 * Other network related connectivity issues
 
 ## Diagnostics
-The easiest way to get around this issue is to wait until the server is stable in terms of memory and CPU utilisation, and then retry connecting using the browser. If issue persists then please open an admin console and browse to the SureDrop install directory, then execute the `./create-suredrop.bat` command. Choose `2` to enter into the diagnostics mode. The script will then 
-```
-- get a list of all docker containers
-- try to get the SureDrop Rest API log file 
-- get a list of docker stacks
-- get a list of tasks within the SureDrop stack
-- verify database containers
-- gather system information
-```
-
-and generate a `diagnostics.txt` file (and an optional `log.txt`). Please zip and send these files to the SureDrop support team / portal.
+Refer to [these](https://github.com/Senetas/SureDrop/wiki/SureDrop-Diagnostics) instructions.
