@@ -3,7 +3,7 @@ For our on-premises solution, if while uploading files you see the following err
 
 ![Storage Mesh Error](https://user-images.githubusercontent.com/44823602/50941793-5e5ba080-14da-11e9-8605-a4b47f0b535e.png)
 
-# Possible reasons
+## Possible reasons
 then please check that both the primary and secondary storage servers are correctly configured and accessible. If in doubt, refer to the `answers.bat` file present in the SureDrop installation directory. 
 
 For example, the `answers.bat` file may have lines like
