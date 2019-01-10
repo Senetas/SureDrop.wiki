@@ -3,7 +3,8 @@ I've installed SureDrop and when it is complete I'm trying to login to SureDrop 
 
 ## Possible reasons
 This generally happens because the browser cannot get a valid response from the Rest endpoint, or there is a delay in getting the response. Such failures could occur due to 
-* The CPU utilisation of the VM and / or the docker container(s) is very high (possibly 100%)
+* Docker service not running - even if set to automatic sometimes the service fails to start after an OS restart. Please check and start the service from Windows `services.msc`.
+* The CPU utilisation of the VM and / or the docker container(s) is very high (possibly 100%) - we advise you to wait until the VM is stable in terms of memory and CPU utilisation.
 * The docker container(s) couldn't start successfully
 * Other network related connectivity issues
 
