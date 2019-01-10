@@ -10,7 +10,7 @@ d) The Version of SureDrop to Install
 ```
 # Pre Requisites
 
-1. Install  `Windows Server 2016`.
+1. Install  `Windows Server 2016` with at least 8GB RAM and 80GB hard disk space.
 
    (SET A STATIC IP!)
 
