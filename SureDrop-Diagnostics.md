@@ -7,7 +7,7 @@ In the VM / server open an admin console and browse to the SureDrop install dire
 2) Diagnose
 3) Health check
 4) Exit
-Enter number to select an option: 3
+Enter number to select an option: 2
 ```
 
 The script will then 
