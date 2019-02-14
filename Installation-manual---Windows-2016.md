@@ -89,6 +89,8 @@ d) The Version of SureDrop to Install
 
 4. Choose option 2 for running diagnostics on SureDrop. The results will be published in a `diagnostics.txt` file and optionally a `log.txt` might also be created. Please share these files with the SureDrop support team.
 
+5. Choose option 3 for running a health check on SureDrop. See [SureDrop Health Check](https://github.com/Senetas/SureDrop/wiki/SureDrop-Health-Check) for details.
+
 # Migrating the Database
 
 Most larger installs will want to migrate the client database from the SQL Server Express version running in the `database-client` docker container on the host.
