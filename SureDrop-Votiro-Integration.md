@@ -9,7 +9,8 @@ To enable or disable file sanitization, open the Sanitization Settings from with
 On enabling this command will open a modal window to configure the sanitization settings -
 ![image](https://user-images.githubusercontent.com/44823602/53057487-c18e1900-3503-11e9-82fd-ee268d134691.png)
 
-The policy must be a valid JSON snippet as this will be sent to Votiro in the file sanitization request. Remember to replace the `**REPLACE ME**` with the actual API key within double quotes otherwise all sanitization requests will fail with Access Denied (401) error.
+The policy must be a valid JSON snippet as this will be sent to Votiro in the file sanitization request. Remember to replace the `**REPLACE ME**` with the actual API key within double quotes otherwise all sanitization requests will fail with Access Denied (401) error. For example-
+```{"CleanOffice": true,"CleanPdf": true,"CleanImages": true,"CleanCad": true,"ExtractEmls": true,"BlockPasswordProtectedArchives": true,"BlockPasswordProtectedOffice": true,"BlockPasswordProtectedPdfs": true,"BlockAllPasswordProtected": true,"BlockUnsupported": true,"ScanVirus": true,"BlockUnknownFiles": true,"ExtractArchiveFiles": true,"BlockEquationOleObject": true,"BlockBinaryFiles": true,"BlockScriptFiles": true,"BlockFakeFiles": true, "ApiKey": "**REPLACE ME**"}```
 
 ## File upload
 After enabling this feature, any file that is uploaded to SureDrop will be displayed in grey colour while it is being sanitized asynchronously in the background. Hovering your mouse on the row will display a tooltip indicating that the file is being processed.
