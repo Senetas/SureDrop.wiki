@@ -10,7 +10,7 @@
   - [Two factor authentication](#two-factor-authentication)
   - [User management](#user-management)
   - [Show or hide password](#show-or-hide-password)
-  - [File sanitization](#file-anitization)
+  - [File sanitization](#file-sanitization)
   - [Diagnostics](#diagnostics)
   - [Health check](#health-check)
   - [CI / CD](#ci/cd)
@@ -74,7 +74,7 @@ In this version we have simplified the user creation process and user roles GUI.
 
 ### Show or hide password
 
-In accordance to UX standards, SureDrop now has the ability to display the typed password in plain text when the user clicks on the eye icon preceeding the input box. This ability has been added to all password related dialogs such as the main login page, setting up two factor authentication, changing the password, etc.
+In accordance to UX standards, SureDrop now has the ability to display the typed password in plain text when the user clicks on the eye icon preceding the input box. This ability has been added to all password related dialogs such as the main login page, setting up two factor authentication, changing the password, etc.
 
 ### File sanitization
 
@@ -82,7 +82,7 @@ SureDrop now has the ability to sanitize files by [Votiro](https://www.votiro.co
 
 ### Diagnostics
 
-The SureDrop installaton script [`create-suredrop.bat`] now has the ability to run a diagnostics check and create some files to be shared with the support team. Please check [this requirement spec](https://github.com/Senetas/SureDrop/wiki/SureDrop-Diagnostics) for details.
+The SureDrop installation script [`create-suredrop.bat`] now has the ability to run a diagnostics check and create some files to be shared with the support team. Please check [this requirement spec](https://github.com/Senetas/SureDrop/wiki/SureDrop-Diagnostics) for details.
 
 ### Health check
 
@@ -90,7 +90,7 @@ The SureDrop installaton script [`create-suredrop.bat`] now also has the ability
 
 ### CI/CD
 
-SureDrop has a matured continous integration platform and is continously deployed via [Jenkins](https://jenkins.suredrop.com.au/). It currently has 174 end-to-end automated [Postman](https://www.getpostman.com/) API tests running in approximately 22 seconds. The Rest API kick start guide can be found [here](https://github.com/Senetas/SureDrop/wiki/SureDrop-REST-API-Kick-Start-Guide).
+SureDrop has a matured continuous integration platform and is continuously deployed via [Jenkins](https://jenkins.suredrop.com.au/). It currently has 174 end-to-end automated [Postman](https://www.getpostman.com/) API tests running in approximately 22 seconds. The Rest API kick start guide can be found [here](https://github.com/Senetas/SureDrop/wiki/SureDrop-REST-API-Kick-Start-Guide).
 
 ### Installation script
 
@@ -98,7 +98,7 @@ Other than the [health check](#health-check) and [diagnostics](#diagnostics) men
 
 - validate SQL Server password complexity
 - validate primary and secondary SMB share credentials
-- ability to reuse crendentials across primary and secondary SMB shares.
+- ability to reuse credentials across primary and secondary SMB shares.
 
 ## Defects resolved
 
@@ -115,7 +115,7 @@ Other than the [health check](#health-check) and [diagnostics](#diagnostics) men
 
 ### Restarting
 
-SureDrop lost all information (including files and users in database) if the server in which it was hosted, was restarted. This was a deployment architechture issue which is being addressed.
+SureDrop lost all information (including files and users in database) if the server in which it was hosted, was restarted. This was a deployment architecture issue which is being addressed.
 
 ### KeySecure TLS
 
