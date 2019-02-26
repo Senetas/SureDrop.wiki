@@ -38,6 +38,8 @@ Welcome to the February 2019 release of SureDrop version 2.4.0. There are a numb
 - [two factor authentication](#two-factor-authentication)
 - [file sanitization](file-sanitization)
 
+> If you would like to read these release notes online, go to [SureDrop Wiki](https://github.com/Senetas/SureDrop/wiki/Release-Notes---2.4.0) on GitHub.
+
 You can watch the SureDrop [overview](https://www.youtube.com/watch?v=MQYQ9lCl608) and [walk-through](https://www.youtube.com/watch?v=hq71-FLh-eg) videos in case you're not familiar with the system. Other technical know-hows about the product can be found on [GitHub](https://github.com/senetas/suredrop).
 
 ## Version Information
@@ -53,7 +55,7 @@ You can watch the SureDrop [overview](https://www.youtube.com/watch?v=MQYQ9lCl60
 
 - **Docker containers** - which can either be downloaded from [Docker Hub](https://hub.docker.com/) with the credentials provided during installation; or through the `create-suredrop.bat` installation and upgrade script.
 
-- **Release notes** - which is this document itself which is also shared as a PDF document to the relevant stakeholders.
+- **Release notes** - which is this document itself which can also be found online at [SureDrop Wiki](https://github.com/Senetas/SureDrop/wiki/Release-Notes---2.4.0) on GitHub.
 
 ## Feature requests / enhancements implemented
 
