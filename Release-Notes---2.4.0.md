@@ -76,7 +76,7 @@ In accordance to UX standards, SureDrop now has the ability to display the typed
 
 ### File sanitization
 
-SureDrop now has the ability to sanitize files by Votiro. Please check [this requirement spec](https://github.com/Senetas/SureDrop/wiki/SureDrop-Votiro-Integration) for details.
+SureDrop now has the ability to sanitize files by [Votiro](https://www.votiro.com). Please check [this requirement spec](https://github.com/Senetas/SureDrop/wiki/SureDrop-Votiro-Integration) for details.
 
 ### Diagnostics
 
