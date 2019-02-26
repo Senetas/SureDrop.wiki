@@ -53,7 +53,7 @@ You can watch the SureDrop [overview](https://www.youtube.com/watch?v=MQYQ9lCl60
 
 ## Deliverables
 
-- **Docker containers** - which can either be downloaded from [Docker Hub](https://hub.docker.com/) with the credentials provided during installation; or through the `create-suredrop.bat` installation and upgrade script
+- **Docker containers** - which can either be downloaded from [Docker Hub](https://hub.docker.com/) with the credentials provided during installation; or through the `create-suredrop.bat` installation and upgrade script.
 
 - **Release notes** - which is this document itself which can also be found online at [SureDrop Wiki](https://github.com/Senetas/SureDrop/wiki/Release-Notes---2.4.0) on GitHub.
 
@@ -102,6 +102,23 @@ Other than the [health check](#health-check) and [diagnostics](#diagnostics) men
 
 ## Defects resolved
 
-- **File share** - file sharing window now validates if no file is selected and doesn't send any emails if the allow upload option is not selected
-- **Node JS version** - the app broke with Node JS version 10.x due to incompatibility issues with angularJS frontend
-- **User role discrepancy** - 
+- **File share** - file sharing window now validates if no file is selected and doesn't send any emails if the allow upload option is not selected.
+- **Node JS version** - the app broke with Node JS version 10.x due to incompatibility issues with angularJS frontend.
+- **User role discrepancy** - The role shown in the user drop-down menu wasn't consistent with the one shown in the user management panel.
+- **Group security dialog** - the modal dialog wasn't dismissed by pressing the Escape key.
+- **Company API** - was returning confusing and incorrect error message when called with invalid `null` parameter.
+- **Email validation** - the user management panel didn't validate emails while creating users.
+- **Make phone number optional** - Users couldn't be created without entering a phone number (valid or otherwise).
+- **API error response** - Most APIs returned `Cannot perform runtime binding on a null reference` when called without body parameter. This has now been corrected.
+
+## Known Issues
+
+### Restarting
+
+SureDrop lost all information (including files and users in database) if the server in which it was hosted, was restarted. This was a deployment architechture issue which is being addressed.
+
+### KeySecure TLS
+
+TLS support for KeySecure is via our Key Orchestrator product and from SureDrop directly. Generally the format is `[IP ADDRESS]:[PORT]:[TLS FLAG]` and our tests indicate that adding the `TLS` flag currently breaks the KeySecure integration.
+
+## Upgrade
