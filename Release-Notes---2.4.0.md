@@ -120,3 +120,9 @@ SureDrop lost all information (including files and users in database) if the ser
 TLS support for KeySecure is via our Key Orchestrator product and from SureDrop directly. Generally the format is `[IP ADDRESS]:[PORT]:[TLS FLAG]` and our tests indicate that adding the `TLS` flag currently breaks the KeySecure integration.
 
 ## Upgrade
+
+SureDrop upgrade process is seamless and easy via the `create-suredrop.bat` script as described [here](https://github.com/Senetas/SureDrop/wiki/Installation-manual---Windows-2016#upgrading-or-diagnosing-a-suredrop-instance). Database upgrades however is a more complicated and tedious process which most probably will need technical support from the SureDrop team. This release needs a database upgrade from previous versions.
+
+## Downgrade
+
+SureDrop is a continuously delivered system, it **does not support downgrades**. In case of any new or induced bugs we fix them and move forward in terms of versioning.
