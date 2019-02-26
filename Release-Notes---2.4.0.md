@@ -115,7 +115,7 @@ Other than the [health check](#health-check) and [diagnostics](#diagnostics) men
 
 ### Restarting
 
-SureDrop lost all information (including files and users in database) if the server in which it was hosted, was restarted. This was a deployment architecture issue which is being addressed.
+SureDrop lost all information (including files and users in database) if the server in which it was hosted, is restarted. This is a deployment architecture issue which is being addressed and **will** be resolved in the next release.
 
 ### KeySecure TLS
 
