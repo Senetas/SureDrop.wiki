@@ -56,5 +56,6 @@ SSL  = tls
 
 Click on the `Enable this Key Server` check box.
 
+> Note: The SSL configuration works with SureDrop version 2.4.1-final onwards.
 
 
