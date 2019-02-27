@@ -14,8 +14,8 @@ nb. KeySecure can be configured to not use SSL, however it is not recommended.
 ```
 
 ### Create a User
-Click on the `Security` tab at the top of the page and select `Local Authentication`
-Add a user and a password and select password expiration to `none`
+Click on the `Security` tab at the top of the page and select `Local Authentication`  
+Add a user and a password and select password expiration to `none`  
 
 ### Create a Key
 Click on `Keys` in `Managed Objects`
