@@ -1,5 +1,3 @@
-# Configuring KeySecure as a Key Server in SureDrop
-
 ## KeySecure
 
 First configure KeySecure as follows:
