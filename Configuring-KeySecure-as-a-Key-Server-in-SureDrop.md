@@ -28,3 +28,34 @@ Enter the following:
 `Activation Date    = [Immediately]`   
 `Process Start Date = [Immediately]`   
 
+
+## SureDrop
+
+As `Administrator` in SureDrop, click on `General Settings->Key Server Integration`   
+
+Enter the following:
+
+`Key Server ID     = [any name]`   
+`Key Server Type   = Gemalto Key Secure`   
+`Key Server Location = [IPADDRESS:PORT[:tls]]`
+
+```
+nb. The :tls is optional and defines whether or not to use SSL for the connection to Key Secure
+
+For Example:
+
+52-65-96-91.xip.suredrop.com.au:9000:tls
+
+IP   = 52-65-96-91.xip.suredrop.com.au
+PORT = 9000
+SSL  = tls
+```
+
+`Key Server Username = [user configured in KeySecure]`   
+`Key Server Password = [password for above user]`   
+`Key Name            = [The name of the key as configured in KeySecure]`   
+
+Click on the `Enable this Key Server` check box.
+
+
+
