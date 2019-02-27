@@ -1,6 +1,6 @@
 ## KeySecure
 
-First configure KeySecure as follows:
+First configure KeySecure as follows by logging onto the KeySecure Web Console:
 
 ### Create a Key Server
 Click on the Device tab and make sure you have configured a Key Server in `Cryptographic Key Server Settings`.
