@@ -38,7 +38,8 @@ Enter the following:
 `Key Server Location = [IPADDRESS:PORT[:tls]]`
 
 ```
-nb. The :tls is optional and defines whether or not to use SSL for the connection to Key Secure
+nb. The :tls is optional and defines whether or not to use 
+SSL for the connection to Key Secure.
 
 For Example:
 
