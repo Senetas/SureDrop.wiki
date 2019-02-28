@@ -5,11 +5,10 @@
 - [Introduction](#introduction)
 - [Version information](#version-information)
 - [Deliverables](#deliverables)
-- Feature requests / enhancements implemented
-  - [Restarting](#restarting)
-  - [KeySecure TLS](#keysecure-tls)
-  - [Install Script Changes](#install-script-changes)
 - [Defects resolved](#defects-resolved)
+  - Restarting
+  - KeySecure TLS
+  - Install Script Changes
   - Incorrect SQL file name
   - CI build wait time
   - Docker login password
@@ -41,22 +40,11 @@ You can watch the SureDrop [overview](https://www.youtube.com/watch?v=MQYQ9lCl60
 
 - **Release notes** - which is this document itself.
 
-## Feature requests / enhancements implemented
-
-### Restarting
-
-SureDrop used to lose all information (including files and users in database) if the server in which it was hosted, was restarted. This was a deployment architecture issue which has been resolved using docker volumes. This however, adds an extra (last) step in uninstalling SureDrop which is described [here](https://github.com/Senetas/SureDrop/wiki/Uninstalling-SureDrop).
-
-### KeySecure TLS
-
-TLS support for KeySecure is via our Key Orchestrator product and from SureDrop directly. Generally the format is `[IP ADDRESS]:[PORT]:[TLS FLAG]` and our tests indicated that adding the `TLS` flag used to break the KeySecure integration. This has now been resolved and SureDrop fully supports TLS server authentication with KeySecure. Users should note that SureDrop doesn't support mutual TLS authentication with KeySecure.
-
-### Install script changes
-
-In this version we have simplified the installation process by updating the `create-suredrop.bat` script. As a result the last step of installation (SureDrop docker stack deployment) now takes about six minutes. Please download the latest install script before upgrading your instance.
-
 ## Defects resolved
 
+- **Restarting** - SureDrop used to lose all information (including files and users in database) if the server in which it was hosted, was restarted. This was a deployment architecture issue which has been resolved using docker volumes. This however, adds an extra (last) step in uninstalling SureDrop which is described [here](https://github.com/Senetas/SureDrop/wiki/Uninstalling-SureDrop).
+- **KeySecure TLS** - TLS support for KeySecure is via our Key Orchestrator product and from SureDrop directly. Generally the format is `[IP ADDRESS]:[PORT]:[TLS FLAG]` and our tests indicated that adding the `TLS` flag used to break the KeySecure integration. This has now been resolved and SureDrop fully supports TLS server authentication with KeySecure. Users should note that SureDrop doesn't support mutual TLS authentication with KeySecure.
+- **Install script changes** - In this version we have simplified the installation process by updating the `create-suredrop.bat` script. As a result the last step of installation (SureDrop docker stack deployment) now takes about six minutes. Please download the latest install script before upgrading your instance.
 - **Incorrect SQL file name** - 2.4.0 SQL file was incorrectly named `populate_suredrop_2.3.0.sql`. This has now been renamed correctly to `populate_suredrop_2.4.0.sql` and is available for download for database upgrades.
 - **CI build wait time** - the continuous integration build process waiting time between stack deployment and running automated tests has been increased from 1 to 2 minutes. This is a direct result of resolving the [restart](#restarting) issue.
 - **Docker login password** - Docker login during installation was using an insecure flag which resulted in `WARNING! Using --password via the CLI is insecure. Use --password-stdin.`. This has now been corrected by using the correct `--password-stdin` flag.
