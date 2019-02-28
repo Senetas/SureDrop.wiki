@@ -45,7 +45,7 @@ You can watch the SureDrop [overview](https://www.youtube.com/watch?v=MQYQ9lCl60
 
 ### Restarting
 
-SureDrop used to lose all information (including files and users in database) if the server in which it was hosted, was restarted. This was a deployment architecture issue which has been resolved using docker volumes. This however, adds an extra step in uninstalling SureDrop which is described here.
+SureDrop used to lose all information (including files and users in database) if the server in which it was hosted, was restarted. This was a deployment architecture issue which has been resolved using docker volumes. This however, adds an extra (last) step in uninstalling SureDrop which is described [here](https://github.com/Senetas/SureDrop/wiki/Uninstalling-SureDrop).
 
 ### KeySecure TLS
 
