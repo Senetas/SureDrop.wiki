@@ -8,6 +8,7 @@
 ***
 * [Rest API](https://github.com/Senetas/SureDrop/wiki/SureDrop-REST-API-Kick-Start-Guide)
 * [Configuring KeySecure](https://github.com/Senetas/SureDrop/wiki/Configuring-KeySecure-as-a-Key-Server-in-SureDrop)
+* [Votiro Integration](https://github.com/Senetas/SureDrop/wiki/SureDrop-Votiro-Integration)
 
 ### Releases
 ***
