@@ -1,6 +1,7 @@
 ## Getting Started
 
 * [Installation - Win 2016](https://github.com/Senetas/SureDrop/wiki/Installation-manual---Windows-2016)
+* [Uninstalling SureDrop](https://github.com/Senetas/SureDrop/wiki/Uninstalling-SureDrop)
 * [Diagnostics](https://github.com/Senetas/SureDrop/wiki/SureDrop-Diagnostics)
 * [Health check](https://github.com/Senetas/SureDrop/wiki/SureDrop-Health-Check)
 
