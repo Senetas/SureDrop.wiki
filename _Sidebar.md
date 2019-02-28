@@ -1,16 +1,16 @@
-### Getting Started
-***
+## Getting Started
+
 * [Installation - Win 2016](https://github.com/Senetas/SureDrop/wiki/Installation-manual---Windows-2016)
 * [Diagnostics](https://github.com/Senetas/SureDrop/wiki/SureDrop-Diagnostics)
 * [Health check](https://github.com/Senetas/SureDrop/wiki/SureDrop-Health-Check)
 
-### Digging Deeper
-***
+## Digging Deeper
+
 * [Rest API](https://github.com/Senetas/SureDrop/wiki/SureDrop-REST-API-Kick-Start-Guide)
 * [Configuring KeySecure](https://github.com/Senetas/SureDrop/wiki/Configuring-KeySecure-as-a-Key-Server-in-SureDrop)
 * [Votiro Integration](https://github.com/Senetas/SureDrop/wiki/SureDrop-Votiro-Integration)
 
-### Releases
-***
+## Releases
+
 * [2.4.0](https://github.com/Senetas/SureDrop/wiki/Release-Notes---2.4.0)
-* [2.4.1](https://github.com/Senetas/SureDrop/wiki/Release-Notes---2.4.0)
+* [2.4.1](https://github.com/Senetas/SureDrop/wiki/Release-Notes---2.4.1)
