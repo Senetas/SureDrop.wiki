@@ -51,4 +51,4 @@ You can watch the SureDrop [overview](https://www.youtube.com/watch?v=MQYQ9lCl60
 
 ## Upgrade
 
-SureDrop upgrade process is seamless and easy via the `create-suredrop.bat` script as described [here](https://github.com/Senetas/SureDrop/wiki/Installation-manual---Windows-2016#upgrading-or-diagnosing-a-suredrop-instance). Database upgrades however is a more complicated and tedious process which most probably will need technical support from the SureDrop team. This release _**does not**_ need a database upgrade from the previous version 2.4.0.
+SureDrop upgrade process is seamless and easy via the `create-suredrop.bat` script as described [here](https://github.com/Senetas/SureDrop/wiki/Installation-manual---Windows-2016#upgrading-or-diagnosing-a-suredrop-instance). Database upgrades however is a more complicated and tedious process which most probably will need technical support from the SureDrop team. This release _**does not**_ need a database upgrade from the previous version [2.4.0](https://github.com/Senetas/SureDrop/wiki/Release-Notes---2.4.0).
