@@ -45,7 +45,7 @@ You can watch the SureDrop [overview](https://www.youtube.com/watch?v=MQYQ9lCl60
 
 ### URL Length
 
-SureDrop used to support a total path and filename of 225 characters. This restriction was mainly because of supporting [dual byte character set](https://github.com/Senetas/SureDrop/wiki/Release-Notes---2.4.0#dbcs) in SureDrop. This release removes that restriction. The file URL length is now set to unlimited! This not only enhances the usability of the system but also provides the ability to arrange your files in any way you like.
+SureDrop used to support a total path and filename of 225 characters. This restriction was mainly because of supporting [dual byte character set](https://github.com/Senetas/SureDrop/wiki/Release-Notes---2.4.0#dbcs) in SureDrop. This release removes that restriction. Albeit the file name itself can be up to 450 characters in length, the file URL length is now set to unlimited! That means directories can now be of any depth and directory names can now be of any length. This change not only enhances the usability of the system but also provides the ability to arrange your files in any way you like.
 
 ### Logging
 
