@@ -65,7 +65,7 @@ The other logging levels include:
 
 ## Defects resolved
 
-- **User authorisation** - SureDrop used to lose all user authorisation information (including login credentials) if KeyServer integration was enabled and a new user was added to the system. This has been resolved and is no longer a problem.
+- **User authorisation** - SureDrop used to lose user authorisation information (including login credentials and activation tokens) if KeyServer integration was enabled and a new user was added to the system. This has been resolved and is no longer a problem.
 
 ## Upgrade
 
