@@ -24,6 +24,7 @@
   - Email validation
   - Make phone number optional
   - API error response
+  - User reactivation
 - Known issues
   - [Restarting](#restarting)
   - [KeySecure TLS](#keysecure-tls)
@@ -108,6 +109,7 @@ Other than the [health check](#health-check) and [diagnostics](#diagnostics) men
 - **Email validation** - the user management panel didn't validate emails while creating users.
 - **Make phone number optional** - Users couldn't be created without entering a phone number (valid or otherwise).
 - **API error response** - Most APIs returned `Cannot perform runtime binding on a null reference` when called without body parameter. This has now been corrected.
+- **User reactivation** - while reactivating a deactivated user, SureDrop didn't send the activation email automatically. 
 
 ## Known Issues
 
