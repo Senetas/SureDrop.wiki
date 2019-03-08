@@ -18,9 +18,9 @@
 
 Welcome to the March 2019 release of SureDrop version 2.5.0. There are a few significant updates in this version that we hope you will like, some of the key highlights include:
 
-- [URL length](url-length)
-- [Logging](logging)
-- [Diagnostics](diagnostics)
+- [URL length](#url-length)
+- [Logging](#logging)
+- [Diagnostics](#diagnostics)
 
 You can watch the SureDrop [overview](https://www.youtube.com/watch?v=MQYQ9lCl608) and [walk-through](https://www.youtube.com/watch?v=hq71-FLh-eg) videos in case you're not familiar with the system. Other technical know-hows about the product can be found here in [GitHub](https://github.com/senetas/suredrop).
 
