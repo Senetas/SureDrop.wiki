@@ -1,0 +1,76 @@
+# March 2019 (version 2.5.0)
+
+## Table of contents
+
+- [Introduction](#introduction)
+- [Version information](#version-information)
+- [Deliverables](#deliverables)
+- Feature requests / enhancements implemented
+  - [URL length](#url-length)
+  - [Logging](#logging)
+  - [Diagnostics](#diagnostics)
+- [Defects resolved](#defects-resolved)
+  - User authorisation
+- [Upgrade](#upgrade)
+- [Downgrade](#downgrade)
+
+## Introduction
+
+Welcome to the March 2019 release of SureDrop version 2.5.0. There are a few significant updates in this version that we hope you will like, some of the key highlights include:
+
+- [URL length](url-length)
+- [Logging](logging)
+- [Diagnostics](diagnostics)
+
+You can watch the SureDrop [overview](https://www.youtube.com/watch?v=MQYQ9lCl608) and [walk-through](https://www.youtube.com/watch?v=hq71-FLh-eg) videos in case you're not familiar with the system. Other technical know-hows about the product can be found here in [GitHub](https://github.com/senetas/suredrop).
+
+## Version Information
+
+|   Component        |   Version    |
+|:------------------:|:------------:|
+| Docker containers  | `2.5.0-final`|
+| User Interface     | `2.5.0-final`|
+| API                | `2.5.0`      |
+| Database           | `2.5.0`      |
+
+## Deliverables
+
+- **Docker containers** - which can either be downloaded from [Docker Hub](https://hub.docker.com/) with the credentials provided during installation; or through the `create-suredrop.bat` installation and upgrade script.
+
+- **Docker volumes** - which are installed automagically as part of the installation process. We now have a volume associated with each of our containers.
+
+- **Release notes** - which is this document itself.
+
+## Feature requests / enhancements implemented
+
+### URL Length
+
+SureDrop used to support a total path and filename of 225 characters. This restriction was mainly because of supporting [dual byte character set](https://github.com/Senetas/SureDrop/wiki/Release-Notes---2.4.0#dbcs) in SureDrop. This release removes that restriction. The file URL length is now set to unlimited! This not only enhances the usability of the system but also provides the ability to arrange your files in any way you like.
+
+### Logging
+
+SureDrop now supports advanced file based logging which roll either every day or until it reaches the unlikely size of 1 GB, up to the last 31 days. The log files help in diagnostics and fault detection. We've added a new [Rest API](https://github.com/Senetas/SureDrop/wiki/SureDrop-REST-API-Kick-Start-Guide) called `/log` to set the minimum log level in case the clients are interested to change it. The default is set to `Warning`, so it logs:
+- **Warning** - when the service is degraded or endangered,
+- **Error** - when a functionality is unavailable, invariants are broken or data is lost; and
+- **Fatal** - if you have a mobile device, it goes off when one of these occur.
+
+The other logging levels include:
+- **Information** - which is the lifeblood of operational intelligence - things happen,
+- **Debug** - internal system events that aren't necessarily observable from the outside, and
+- **Verbose** - anything and everything you might want to know about a running block of code.
+
+### Diagnostics
+
+[SureDrop diagnostics](https://github.com/Senetas/SureDrop/wiki/SureDrop-Diagnostics) have now been altered to collect the log files from the required containers. It creates a `log` directory and copies all the required files into it.
+
+## Defects resolved
+
+- **User authorisation** - SureDrop used to lose all user authorisation information (including login credentials) if KeyServer integration was enabled and a new user was added to the system. This has been resolved and is no longer a problem.
+
+## Upgrade
+
+SureDrop upgrade process is seamless and easy via the `create-suredrop.bat` script as described [here](https://github.com/Senetas/SureDrop/wiki/Installation-manual---Windows-2016#upgrading-or-diagnosing-a-suredrop-instance). Database upgrades however is a more complicated and tedious process which most probably will need technical support from the SureDrop team. This release _**does need**_ a database upgrade from the previous version [2.4.1](https://github.com/Senetas/SureDrop/wiki/Release-Notes---2.4.1).
+
+## Downgrade
+
+SureDrop is a continuously delivered system, it **does not support downgrades**. In case of any new or induced bugs we fix them and move forward in terms of versioning.
