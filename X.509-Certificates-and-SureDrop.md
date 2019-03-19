@@ -74,7 +74,7 @@ For example:
 10-0-0-1.xip.suredrop.com.au      resolves to   10.0.0.1
 192-168-0-1.xip.suredrop.com.au   resolves to   192.168.0.1
 ```
-Senetas manage and maintain this custom DNS server at `.xip.suredrop.com.au`
+*Senetas manage and maintain this custom DNS server at `.xip.suredrop.com.au`*
 
 In conjunction to this, Senetas have requested an X.509 certificate from a trusted Certificate Authority for the following Common Name:
 
