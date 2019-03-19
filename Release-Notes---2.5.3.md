@@ -30,8 +30,8 @@ You can watch the SureDrop [overview](https://www.youtube.com/watch?v=MQYQ9lCl60
 
 |   Component        |   Version    |
 |:------------------:|:------------:|
-| Docker containers  | `2.5.0-final`|
-| User Interface     | `2.5.0-final`|
+| Docker containers  | `2.5.3-final`|
+| User Interface     | `2.5.3-final`|
 | API                | `2.5.0`      |
 | Database           | `2.5.0`      |
 
