@@ -87,7 +87,7 @@ PositiveSSL Wildcard
 ```
 
 
-By default we ship this certificate in the SureDrop application server. This is the certificate which is used to encrypt TLS traffic by default in the Containerized version of SureDrop.
+By default we ship this certificate in the SureDrop application server. This is the certificate which is used to encrypt TLS traffic by default in the containerized version of SureDrop.
 
 After spinning up SureDrop on a Windows instance you will be asked to connect using the following format URL:
 
