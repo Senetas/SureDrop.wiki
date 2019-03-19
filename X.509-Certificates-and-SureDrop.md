@@ -3,16 +3,13 @@
 
 X.509 certificates are used to provide encryption and identification of communication between two end points.  
 
-```
-An X.509 certificate contains a public key and an identity (a hostname, or an organization, or an individual), and is either signed by a certificate authority or self-signed. - Wikipedia
-```    
+```An X.509 certificate contains a public key and an identity (a hostname, or an organization, or an individual), and is either signed by a certificate authority or self-signed. - Wikipedia```    
 
 When the X.509 certificate is signed by a certificate authority which is known and trusted, it is said that the Certificate Chain has been validated.
 
 # Certificate Chains
 
-```
-A certificate chain (see the equivalent concept of "certification path" defined by 
+```A certificate chain (see the equivalent concept of "certification path" defined by 
 RFC 5280)[10] is a list of certificates (usually starting with an end-entity 
 certificate) followed by one or more CA certificates (usually the last one being 
 a self-signed certificate), with the following properties:
@@ -25,8 +22,7 @@ a self-signed certificate), with the following properties:
    certificate).
 3. The last certificate in the list is a trust anchor: a certificate that you trust 
    because it was delivered 
-   to you by some trustworthy procedure. - Wikipedia
-```
+   to you by some trustworthy procedure. - Wikipedia```
 # TLS Encryption
 
 TLS encryption relies on valid X.509 certificates to not only provide encryption, but to also guarantee the identity of the party at the other end. 
