@@ -95,6 +95,7 @@ https://`0-0-0-0`.xip.suredrop.com.au
 
 Where `0-0-0-0` is the IP address of the windows server instance with the `.` replaced by `-`
 
+_Because the DNS matches the Common Name in the X.509 certificate, the certificate is valid._
 
 `PLEASE NOTE:
 What we are doing here is removing the Identity component to facilitate TLS as we are connecting to an internal IP address on our own network. For production instances which are accessed externally it is recommended that a reverse proxy be put in place with a valid public certificate which is restricted to one common name.`
