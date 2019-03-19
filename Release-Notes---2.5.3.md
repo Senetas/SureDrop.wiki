@@ -1,4 +1,4 @@
-# March 2019 (version 2.5.0)
+# March 2019 (version 2.5.3)
 
 ## Table of contents
 
@@ -11,12 +11,14 @@
   - [Diagnostics](#diagnostics)
 - [Defects resolved](#defects-resolved)
   - User authorisation
+  - UX changes
+  - Refresh issue in groups
 - [Upgrade](#upgrade)
 - [Downgrade](#downgrade)
 
 ## Introduction
 
-Welcome to the March 2019 release of SureDrop version 2.5.0. There are a few significant updates in this version that we hope you will like, some of the key highlights include:
+Welcome to the March 2019 release of SureDrop version 2.5.3. There are a few significant updates in this version that we hope you will like, some of the key highlights include:
 
 - [URL length](#url-length)
 - [Logging](#logging)
@@ -66,6 +68,8 @@ The other logging levels include:
 ## Defects resolved
 
 - **User authorisation** - SureDrop used to lose user authorisation information (including login credentials and activation tokens) if [KeyServer integration](https://github.com/Senetas/SureDrop/wiki/Configuring-KeySecure-as-a-Key-Server-in-SureDrop) was enabled and a new user was added to the system. That means the `activate` button failed to operate correctly on activation emails in this scenario. This has been resolved and is no longer a problem.
+- **UX changes** - The initialise company page can take a little time to load depending on the underlying infrastructure. To make this explicit we've added a spinner to the init company page informing the user to wait until the backend is ready.
+- **Refresh issue in groups** - This was a refresh bug in the UI for any forensic user only. When a forensic user logged in, the left panel only displayed the groups which it was a member of. Clicking on the refresh button would list the groups correctly. This bug has been solved by getting user information before getting group information from the backend.
 
 ## Upgrade
 
