@@ -3,7 +3,9 @@
 
 X.509 certificates are used to provide encryption and identification of communication between two end points.  
 
-```An X.509 certificate contains a public key and an identity (a hostname, or an organization, or an individual), and is either signed by a certificate authority or self-signed. - Wikipedia```    
+```
+An X.509 certificate contains a public key and an identity (a hostname, or an organization, or an individual), and is either signed by a certificate authority or self-signed. - Wikipedia
+```    
 
 When the X.509 certificate is signed by a certificate authority which is known and trusted, it is said that the Certificate Chain has been validated.
 
