@@ -54,7 +54,7 @@ So in summary, the problem is that it is currently difficult to secure connectio
 
 The two suggested solutions are:
 
-1. Use valid DNS names to point to internal IP addresses.
+1. Use valid DNS names to point to internal IP addresses and purchase public X.509 certificates from a trusted Certificate Authority.
 2. Use an internal CA
 
 # The solution
