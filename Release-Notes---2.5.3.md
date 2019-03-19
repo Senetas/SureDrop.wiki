@@ -68,7 +68,7 @@ The other logging levels include:
 ## Defects resolved
 
 - **User authorisation** - SureDrop used to lose user authorisation information (including login credentials and activation tokens) if [KeyServer integration](https://github.com/Senetas/SureDrop/wiki/Configuring-KeySecure-as-a-Key-Server-in-SureDrop) was enabled and a new user was added to the system. That means the `activate` button failed to operate correctly on activation emails in this scenario. This has been resolved and is no longer a problem.
-- **UX changes** - The initialise company page can take a little time to load depending on the underlying infrastructure. To make this explicit we've added a spinner to the init company page informing the user to wait until the backend is ready.
+- **UX changes** - The initialise company page can take a little time to load depending on the underlying infrastructure. To make this explicit we've added a spinner to the init company page informing the user to wait until the backend is ready. Another usability issue was in the create login page. The user had to explicitly click on the username field and then tab off to get the create password fields. This issue has been resolved and the page comes up with the username pre-populated and with focus on the create password fields.
 - **Refresh issue in groups** - This was a refresh bug in the UI for any forensic user only. When a forensic user logged in, the left panel only displayed the groups which it was a member of. Clicking on the refresh button would list the groups correctly. This bug has been solved by getting user information before getting group information from the backend.
 
 ## Upgrade
