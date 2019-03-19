@@ -57,6 +57,8 @@ The two suggested solutions are:
 1. Use valid DNS names to point to internal IP addresses and purchase public X.509 certificates from a trusted Certificate Authority.
 2. Use an internal CA
 
+`Neither of these two solutions are appropriate for proof of concept, trial or initial installs of SureDrop`
+
 # The solution
 The solution is to use a loose standard called `xip.io`  
 
