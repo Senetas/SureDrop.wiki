@@ -15,15 +15,19 @@ d) The Version of SureDrop to Install
    (SET A STATIC IP!)
 
 
-2. Install docker using an `admin powershell` with the following commands:
+2. Run MS update and install all updates.  
+	**(It's important that this step is done _before_ step 3)**
+        
+   *Reboot the server*
+
+
+3. Install docker using an `admin powershell` with the following commands:
 	```
 	PS> Install-Module DockerMsftProvider -Force
 	PS> Install-Package Docker -ProviderName DockerMsftProvider -Force
 	```
    *Reboot the server*
 
-3. Run MS update and install all updates.  
-	**(It's important that this step is done _before_ step 4)**
 
 4. Run the following command:
 	```
