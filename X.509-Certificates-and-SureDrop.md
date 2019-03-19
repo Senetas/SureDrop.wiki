@@ -17,9 +17,9 @@ a self-signed certificate), with the following properties:
 
 1. The Issuer of each certificate (except the last one) matches the Subject of the 
    next certificate in the list.
-2. Each certificate (except the last one) is supposed to be signed by the secret key 
-   corresponding to the next certificate in the chain (i.e. the signature of one 
-   certificate can be verified using the public key contained in the following 
+2. Each certificate (except the last one) is supposed to be signed by the secret
+   key corresponding to the next certificate in the chain (i.e. the signature of
+   one certificate can be verified using the public key contained in the following 
    certificate).
 3. The last certificate in the list is a trust anchor: a certificate that you trust 
    because it was delivered 
