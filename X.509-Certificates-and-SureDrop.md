@@ -64,7 +64,7 @@ The solution is to use a loose standard called `xip.io`
 
 (Please take a moment to look at this website)
 
-http://xip.io
+https://sslip.io
 
 Using this standard and a custom DNS server, it is possible to create custom DNS names which resolve dynamically.
 
