@@ -1,6 +1,6 @@
 # New Install
 
-Before starting this install you will need to contact support and obtain the following:
+Before starting this install you will need to contact sales and obtain the following:
 
 ```
 a) Username
