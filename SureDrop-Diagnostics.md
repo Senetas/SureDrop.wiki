@@ -12,7 +12,7 @@ Enter number to select an option: 2
 
 The script will then 
 * get a list of all docker containers
-* try to get the SureDrop Rest API log file 
+* try to get log files from all relevant containers
 * get a list of docker stacks
 * get a list of tasks within the SureDrop stack
 * verify database containers
