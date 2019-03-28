@@ -18,4 +18,4 @@ The script will then
 * verify database containers
 * gather system information
 
-and finally generate a `diagnostics.txt` file (and an optional `log.txt`). Please zip and send these files to the SureDrop support team / portal.
+and finally generate a `diagnostics.txt` file (and an optional `log` directory). Please zip and send these files to the SureDrop support team / portal.
