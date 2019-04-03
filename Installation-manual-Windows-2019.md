@@ -1,0 +1,117 @@
+# New Install
+
+Before starting this install you will need to contact support and obtain the following:
+
+```
+a) Username
+b) Password
+c) Activation Key
+d) The Version of SureDrop to Install
+```
+# Pre Requisites
+
+1. Install  `Windows Server 2019`.
+
+2.  Set a static IP address
+    ```
+    PS> sconfig
+        option 8
+    ```
+
+3. Run MS update and install all updates.  
+    **(It's important that this step is done _before_ step 4)**
+ 
+4. Install windows containers using an `admin powershell` with the following commands:
+    ```
+    PS> Install-WindowsFeature -Name Containers  
+    PS> Restart-Computer -Force  
+    ```
+
+5. Install docker using an `admin powershell` with the following commands:
+    ```
+    PS> Install-Module -Name DockerMsftProvider -Repository PSGallery -Force
+    PS> Install-Package -Name docker -ProviderName DockerMsftProvider -Force -RequiredVersion 18.09  
+    PS> Restart-Computer -Force  
+    ```
+
+6. Enable FIPS 140-2 Compliance  
+    ```
+    PS> [System.Environment]::SetEnvironmentVariable("DOCKER_FIPS", "1", "Machine")  
+    ```
+
+7. Run the following command:
+	```
+	PS> docker swarm init --advertise-addr [HOST-IP]
+	```
+
+	Where `[HOST-IP]` is the IP address of the windows 2016 Server static ip set earlier.
+
+8. Install Hyper-V using an `admin powershell` with the following commands:
+    ```
+    PS> Install-WindowsFeature -Name Hyper-V -IncludeManagementTools -Restart
+    ```
+
+9. Create two windows shares for storing the document data (can be on the same server), and create an account that has full access to them:
+
+    ```
+    \\[HOST-IP]\STORAGE01
+    \\[HOST-IP]\STORAGE02
+    ```
+
+<div style="page-break-after: always;"></div>
+
+# Installation of SureDrop
+
+1. Run the following command:
+	```
+	PS>  wget "https://s3-ap-southeast-2.amazonaws.com/suredrop-downloads/compose/create-suredrop.bat" -outfile "create-suredrop.bat";./create-suredrop.bat
+	```
+	*** *This bat file will ask a series of questions and create the SureDrop instance. As part of this install an `answer.bat` file will be created in the same directory. Do not delete this file as it will be required to run an update if required, however please ensure the security on this file is locked down as this file contains secret information such as passwords in plain text*
+
+
+2. Browse to the following url to complete the installation:  
+
+
+	```
+	https://0-0-0-0.xip.suredrop.com.au
+	```
+	For example if the IP address of this host is `192.168.250.3`, then use the following:
+
+	```
+	https://192-168-250-3.xip.suredrop.com.au
+	```
+	(Please note this is not accessible from the same host)
+
+
+4. If you would like to configure a key server then BEFORE clicking on the `Init Company` button, type "administrator" into the username box and add a new password, then click on `Company Settings->Key Server Integration` and add your key server details.   
+(For more information on configuring a key server for SureDrop please contact admin@suredrop.com.au)
+
+	Once the key server has been configured, log out to the log on screen and click on the `Init Company` button.
+
+	If you haven't already logged in to configure the key server then enter "administrator" into the username box and enter a new password.
+
+5. SureDrop should now be operational on your own compute infrastructure.
+
+	For any questions or if you have any issues following this document, please email admin@suredrop.com.au.
+
+<div style="page-break-after: always;"></div>
+
+# Upgrading or diagnosing a SureDrop instance
+
+1. Log onto the Windows 2016 Server running the SureDrop Docker Containers
+
+2. Run an `admin powershell` and CD to the location where you placed the compose files and re-run the `create-suredrop.bat` file
+	```
+	PS> ./create-suredrop.bat
+	```
+3. Choose option 1 for upgrading SureDrop to a version of your choice.
+
+4. Choose option 2 for running diagnostics on SureDrop. The results will be published in a `diagnostics.txt` file and optionally a `log.txt` might also be created. Please share these files with the SureDrop support team.
+
+# Migrating the Database
+
+Most larger installs will want to migrate the client database from the SQL Server Express version running in the `database-client` docker container on the host.
+
+The port `14331` has been left open for this purpose. Use SQL Server Manager Studio 2016 to connect to the client instance and migrate the suredrop client database to your own instance.
+
+Once this has been done, use SQL Server Management Studio 2016 to connect to the core database on port `14330` and update the table `CoreConfig` by setting the column `sql_connection_string` to the new connection string for the relocated client database.
