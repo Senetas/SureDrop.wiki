@@ -1,8 +1,9 @@
 ## Getting Started
 
 * [Install on-prem Win 2016](https://github.com/Senetas/SureDrop/wiki/Installation-manual---Windows-2016)
+* [Install on-prem Win 2019](https://github.com/Senetas/SureDrop/wiki/Installation-manual-Windows-2019)
 * [Create login on cloud](https://github.com/Senetas/SureDrop/wiki/Create-login-on-cloud)
-* [Uninstalling SureDrop](https://github.com/Senetas/SureDrop/wiki/Uninstalling-SureDrop)
+* [Uninstall SureDrop](https://github.com/Senetas/SureDrop/wiki/Uninstalling-SureDrop)
 * [Diagnostics](https://github.com/Senetas/SureDrop/wiki/SureDrop-Diagnostics)
 * [Health check](https://github.com/Senetas/SureDrop/wiki/SureDrop-Health-Check)
 
