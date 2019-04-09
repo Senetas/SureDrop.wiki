@@ -13,7 +13,7 @@
   - [File sanitization](#file-sanitization)
   - [Diagnostics](#diagnostics)
   - [Health check](#health-check)
-  - [CI / CD](#ci/cd)
+  - [CI / CD](#cicd)
   - [Installation script](#installation-script)
 - [Defects resolved](#defects-resolved)
   - File share
