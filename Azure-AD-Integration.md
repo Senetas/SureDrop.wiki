@@ -21,4 +21,9 @@ If you already know how to setup Azure AD then you can skip this section. Otherw
 
 ## Setup SureDrop
 
-Once you've setup the Azure AD application, login to your SureDrop instance as an administrator or forensic user. Navigate to `Company Settings->Azure AD Integration` option. This will open a pop-up modal dialog 
+Once you've setup the Azure AD application, login to your SureDrop instance as an administrator or forensic user. Navigate to `Company Settings->Azure AD Integration` option. This will open a pop-up modal dialog where you'll need to enter the `application ID`, `tenant ID` and `API key` from the previous section; and a set of SureDrop JSON options for your Azure AD instance. The options should have `{"GroupId":"**REPLACEME**"}` filled in the input box. This is the root group which will be synchronised to SureDrop. The GroupId is the `object Id` of the root group in Azure AD. So,
+- all users and groups which are members to this root group will be brought into SureDrop
+- the users will be added automagically to the relevant groups by default
+- if any changes are done to this root group in Azure AD, they will reflect in SureDrop within a preconfigured interval (currently set to 2 minutes).
+
+> Note: This feature is a one-way synchronisation. SureDrop pulls down information from Azure AD and updates itself, but **NEVER** alters the state of your Azure AD. 
