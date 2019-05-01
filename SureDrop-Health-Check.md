@@ -27,9 +27,9 @@ The expected output might look like this
 ******************************
 1) Upgrade Version
 2) Upgrade PKI
-2) Diagnose
-3) Health check
-4) Exit
+3) Diagnose
+4) Health check
+5) Exit
 Enter number to select an option: 4
 
 Docker service status : RUNNING
