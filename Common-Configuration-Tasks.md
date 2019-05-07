@@ -10,3 +10,34 @@ To set proxy information for docker search and docker pull, create a Windows env
 Restart-Service docker
 ```
 
+More information can be found on configuring Docker here:
+https://docs.microsoft.com/en-us/virtualization/windowscontainers/manage-docker/configure-docker-daemon
+
+# Setting Virus Scanners to Exclude the Docker Container Cache
+
+When running Docker on a host it is prudent to exclude the docker cache location from real time scanning.
+
+The default location is:
+
+`C:\ProgramData\docker`
+
+### McAfee
+https://kc.mcafee.com/corporate/index?id=KB50998&page=content&pmv=print
+
+### Windows Defender
+https://docs.microsoft.com/en-us/windows/security/threat-protection/windows-defender-antivirus/configure-exclusions-windows-defender-antivirus
+
+### Trend Micro
+https://success.trendmicro.com/solution/1059770-recommended-scan-exclusion-list-for-trend-micro-endpoint-products
+
+### AVG
+https://support.avg.com/SupportArticleView?l=en&urlname=How-to-make-exclusions-from-all-scans-and-shields
+
+### Comodo
+https://help.comodo.com/topic-72-1-451-4758-.html
+
+### Norton
+https://support.norton.com/sp/en/au/home/current/solutions/v3672136_ns_retail_en_us
+
+
+
