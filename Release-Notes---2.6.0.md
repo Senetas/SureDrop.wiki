@@ -7,7 +7,7 @@
 - [Deliverables](#deliverables)
 - Feature requests / enhancements implemented
   - [Azure AD](#azure-ad)
-  - [LDAP DC](#ldap-dc)
+  - [LDAP AD](#ldap-ad)
   - [Custom PKI](#custom-pki)
   - [Audit log](#audit-log)
 - [Defects resolved](#defects-resolved)
@@ -52,19 +52,20 @@ You can watch the SureDrop [overview](https://www.youtube.com/watch?v=MQYQ9lCl60
 SureDrop Azure Active Directory integration capabilities have been enhanced! Now, you can manage both users and groups in Azure AD and SureDrop automagically synchronises itself. User and group memberships are also synchronised. This allows federated login capabilities to SureDrop along with a single platform to manage users, groups and memberships. [This](https://github.com/Senetas/SureDrop/wiki/Azure-AD-Integration) is how you set it up.
 
 ### LDAP AD
-While Azure AD is the preferred platform, SureDrop can also be integrated with any domain controller's active directory using LDAP. This however saves plain text credentials to the DC which is an indication that users should not rely on their legacy active directories. Microsoft has simplified the process to integrate your Azure AD with your Windows Server AD or another directory on your network using [Azure AD Connect](https://www.microsoft.com/en-us/download/details.aspx?id=47594).
+While Azure AD is the preferred platform, SureDrop can also be integrated with any domain controller's active directory using LDAP. This however needs plain text credentials (IP, username, and password) in SureDrop configuration to allow the application to connect to the DC; which is an indication that users should not rely on their legacy active directories. Microsoft has simplified the process to integrate Azure AD with your Windows Server AD or another directory on your network using [Azure AD Connect](https://www.microsoft.com/en-us/download/details.aspx?id=47594).
 
 ### Custom PKI
+SureDrop now supports custom public key infrastructure certificates. Users can configure their certificates during installation (or later as an upgrade). This feature enhances the security model by allowing enterprises to login to SureDrop using their own login certificates.
 
-SureDrop now supports 
-
+### Audit log
+SureDrop now has the ability to send security and audit logs into different log sinks such as a rolling text file on the server, [syslog](https://en.wikipedia.org/wiki/Syslog) and [splunk](https://en.wikipedia.org/wiki/Splunk)! This allows enterprises to define their own lifetime rules of audit report maintenance. [SureDrop diagnostics](https://github.com/Senetas/SureDrop/wiki/SureDrop-Diagnostics) can be used to extract this information from the server.
 
 
 ## Defects resolved
 
-- **User authorisation** - SureDrop used to lose user authorisation information (including login credentials and activation tokens) if [KeyServer integration](https://github.com/Senetas/SureDrop/wiki/Configuring-KeySecure-as-a-Key-Server-in-SureDrop) was enabled and a new user was added to the system. That means the `activate` button failed to operate correctly on activation emails in this scenario. This has been resolved and is no longer a problem.
-- **UX changes** - The initialise company page can take a little time to load depending on the underlying infrastructure. To make this explicit we've added a spinner to the init company page informing the user to wait until the backend is ready. Another usability issue was in the create login page. The user had to explicitly click on the username field and then tab off to get the create password fields. This issue has been resolved and the page comes up with the username pre-populated and with focus on the create password fields.
-- **Refresh issue in groups** - This was a refresh bug in the UI for any forensic user only. When a forensic user logged in, the left panel only displayed the groups which it was a member of. Clicking on the refresh button would list the groups correctly. This bug has been solved by getting user information before getting group information from the backend.
+- **Sanitise folder names** - characters like `& #` etc. in folder names would break SureDrop. This bug has now been fixed by sanitising the folder name from such unsupported characters.
+- **CI/CD Pipeline for Azure AD** - SureDrop's continuous integration platform has been enhanced to support Azure AD Sync docker container. These changes automate tests and facilitate continuous delivery of the product.
+- **Activation token** - SureDrop activation token for on-prem installations has been moved from the installation script to the create company screen. This now allows the user to avoid inadvertent copy-paste errors in a powershell window. 
 
 ## Upgrade
 
