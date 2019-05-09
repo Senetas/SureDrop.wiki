@@ -11,7 +11,7 @@
   - [Custom PKI](#custom-pki)
   - [Audit log](#audit-log)
 - [Defects resolved](#defects-resolved)
-  - Sanitise folder name
+  - Sanitise folder names
   - CI/CD Pipeline for Azure AD
   - Activation token
 - [Upgrade](#upgrade)
