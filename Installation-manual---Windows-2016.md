@@ -68,12 +68,11 @@ d) The Version of SureDrop to Install
 	(Please note this is not accessible from the same host. Please wait until the CPU of the VM drops from 100%.)
 
 
-4. If you would like to configure a key server then BEFORE clicking on the `Init Company` button, type "administrator" into the username box and add a new password, then click on `Company Settings->Key Server Integration` and add your key server details.   
-(For more information on configuring a key server for SureDrop please contact admin@suredrop.com.au)
+3. If everything is successful then the previous step should have opened the login page in your browser with 3 empty fields, company name, user name, and password. Please enter `SureDrop` in the first input box (for Company Name) and press tab or click on the next input box. This will take you to the create company page which allows the user to configure certain critical parameters of the system. The `Create Company` button is intentionally disabled at this stage.
 
-	Once the key server has been configured, log out to the log on screen and click on the `Init Company` button.
 
-	If you haven't already logged in to configure the key server then enter "administrator" into the username box and enter a new password.
+4. Once you've filled the Activation Token from your SureDrop license certificate in the last input box of this page, then the `Create Company` button will be enabled and you should click on it. Once the company is created, SureDrop will automatically redirect you to the login page to create your `administrator` account password and then login to the system.
+
 
 5. SureDrop should now be operational on your own compute infrastructure.
 
