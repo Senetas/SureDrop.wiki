@@ -10,6 +10,7 @@
   - [LDAP AD](#ldap-ad)
   - [Custom PKI](#custom-pki)
   - [Audit log](#audit-log)
+  - [Encrypt answers](#encrypt-answers)
 - [Defects resolved](#defects-resolved)
   - Sanitise folder names
   - CI/CD Pipeline for Azure AD
@@ -63,6 +64,9 @@ SureDrop now has the ability to send security and audit logs into different log 
 * Via a configured Syslog server where the data may be kept indefinitely.
 * Via a Splunk server, where the data may be kept indefinitely.
 
+
+### Encrypt Answers
+SureDrop on-prem installation script creates an `answers.bat` file which is used for upgrades and running health checks and diagnostics on the system. This file contains sensitive information such as passwords in plain-text and has therefore been encrypted. It can only be viewed by the user who installed SureDrop.
 
 ## Defects resolved
 
