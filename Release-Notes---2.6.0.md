@@ -58,7 +58,10 @@ While Azure AD is the preferred platform, SureDrop can also be integrated with a
 SureDrop now supports custom public key infrastructure certificates. Users can configure their certificates during installation (or later as an upgrade). This feature enhances the security model by allowing enterprises to login to SureDrop using their own login certificates.
 
 ### Audit log
-SureDrop now has the ability to send security and audit logs into different log sinks such as a rolling text file on the server, [syslog](https://en.wikipedia.org/wiki/Syslog) and [splunk](https://en.wikipedia.org/wiki/Splunk)! This allows enterprises to define their own lifetime rules of audit report maintenance. [SureDrop diagnostics](https://github.com/Senetas/SureDrop/wiki/SureDrop-Diagnostics) can be used to extract this information from the server.
+SureDrop now has the ability to send security and audit logs into different log sinks such as a rolling text file on the server, [syslog](https://en.wikipedia.org/wiki/Syslog) and [splunk](https://en.wikipedia.org/wiki/Splunk)! This allows enterprises to define their own lifetime rules of audit report maintenance. [SureDrop diagnostics](https://github.com/Senetas/SureDrop/wiki/SureDrop-Diagnostics) can be used to extract this information from the server. All logging information (error and audit, including user logon/logoff) is now available in three ways:
+* Via the Diagnose option in create-suredrop, which will dump the last 30 days of logs to a file/folder.
+* Via a configured Syslog server where the data may be kept indefinitely.
+* Via a Splunk server, where the data may be kept indefinitely.
 
 
 ## Defects resolved
