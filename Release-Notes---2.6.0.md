@@ -15,6 +15,7 @@
   - Sanitise folder names
   - CI/CD Pipeline for Azure AD
   - Activation token
+  - Duplicate files in UI
 - [Upgrade](#upgrade)
 - [Downgrade](#downgrade)
 
@@ -73,6 +74,7 @@ SureDrop on-prem installation script creates an `answers.bat` file which is used
 - **Sanitise folder names** - characters like `& #` etc. in folder names would break SureDrop. This bug has now been fixed by sanitising the folder name from such unsupported characters.
 - **CI/CD Pipeline for Azure AD** - SureDrop's continuous integration platform has been enhanced to support Azure AD Sync docker container. These changes automate tests and facilitate continuous delivery of the product.
 - **Activation token** - SureDrop activation token for on-prem installations has been moved from the installation script to the create company screen. This now allows the user to avoid inadvertent copy-paste errors in a powershell window. 
+- **Duplicate files in GUI** - during internal testing it was observed that there was a refresh issue after selecting and deleting multiple files. Multiple copies of the remaining files were displayed in the UI until you click on "Refresh Documents". This has now been resolved.
 
 ## Upgrade
 
