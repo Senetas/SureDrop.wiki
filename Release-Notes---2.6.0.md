@@ -69,7 +69,7 @@ SureDrop now has the ability to send security and audit logs into different log 
 
 ## Upgrade
 
-SureDrop upgrade process is seamless and easy via the `create-suredrop.bat` script as described [here](https://github.com/Senetas/SureDrop/wiki/Installation-manual---Windows-2016#upgrading-or-diagnosing-a-suredrop-instance). Database upgrades however is a more complicated and tedious process which most probably will need technical support from the SureDrop team. This release _**does need**_ a database upgrade from the previous version [2.5.4](https://github.com/Senetas/SureDrop/wiki/Release-Notes---2.5.4).
+SureDrop upgrade process is seamless and easy via the `create-suredrop.bat` script as described [here](https://github.com/Senetas/SureDrop/wiki/Installation-manual---Windows-2016#upgrading-or-diagnosing-a-suredrop-instance). Database upgrades however is a more complicated process which most probably will need technical support from the SureDrop team. This release _**does need**_ a database upgrade from the previous version [2.5.4](https://github.com/Senetas/SureDrop/wiki/Release-Notes---2.5.4). The upgrade script can be downloaded from [here](https://s3-ap-southeast-2.amazonaws.com/suredrop-downloads/sql/update_core_2.5.0_to_2.6.0.sql). If you're using a `2.4.xx` version, then you must first upgrade it to `2.5.xx` and then to `2.6.0`. Please contact support to get all the database upgrade scripts based on your upgrade path.
 
 ## Downgrade
 
