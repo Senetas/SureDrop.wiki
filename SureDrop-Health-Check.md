@@ -1,14 +1,15 @@
-In the VM / server open an `admin powershell` console and browse to the SureDrop install directory, then execute the `PS>  wget "https://s3-ap-southeast-2.amazonaws.com/suredrop-downloads/compose/create-suredrop.bat" -outfile "create-suredrop.bat";./create-suredrop.bat` command. This will download the latest copy of the installer script from the cloud and execute it. Now choose `4` to enter into the health check mode. 
+In the VM / server open an `admin powershell` console and browse to the SureDrop install directory, then execute the `PS>  wget "https://s3-ap-southeast-2.amazonaws.com/suredrop-downloads/compose/create-suredrop.bat" -outfile "create-suredrop.bat";./create-suredrop.bat` command. This will download the latest copy of the installer script from the cloud and execute it. Now choose `5` to enter into the health check mode. 
 ```
 ******************************
     SureDrop Configuration
 ******************************
 1) Upgrade Version
 2) Upgrade PKI
-3) Diagnose
-4) Health check
-5) Exit
-Enter number to select an option: 4
+3) Upgrade Logging and Audit
+4) Diagnose
+5) Health check
+6) Exit
+Enter number to select an option: 5
 ```
 This script will then check 
 * Docker service status
@@ -27,10 +28,11 @@ The expected output might look like this
 ******************************
 1) Upgrade Version
 2) Upgrade PKI
-3) Diagnose
-4) Health check
-5) Exit
-Enter number to select an option: 4
+3) Upgrade Logging and Audit
+4) Diagnose
+5) Health check
+6) Exit
+Enter number to select an option: 5
 
 Docker service status : RUNNING
 
