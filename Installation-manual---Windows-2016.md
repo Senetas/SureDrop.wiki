@@ -90,9 +90,9 @@ d) The Version of SureDrop to Install
 	```
 3. Choose option 1 for upgrading SureDrop to a version of your choice.
 
-4. Choose option 3 for running diagnostics on SureDrop. Se [SureDrop Diagnostics](https://github.com/Senetas/SureDrop/wiki/SureDrop-Diagnostics) for details.
+4. Choose option 4 for running diagnostics on SureDrop. Se [SureDrop Diagnostics](https://github.com/Senetas/SureDrop/wiki/SureDrop-Diagnostics) for details.
 
-5. Choose option 4 for running a health check on SureDrop. See [SureDrop Health Check](https://github.com/Senetas/SureDrop/wiki/SureDrop-Health-Check) for details.
+5. Choose option 5 for running a health check on SureDrop. See [SureDrop Health Check](https://github.com/Senetas/SureDrop/wiki/SureDrop-Health-Check) for details.
 
 # Migrating the Database
 
