@@ -26,6 +26,12 @@ d) The Version of SureDrop to Install
 	PS> Install-Module DockerMsftProvider -Force
 	PS> Install-Package Docker -ProviderName DockerMsftProvider -Force
 	```
+> Note: If you see the following NuGet provider error message, press Y to install and continue
+```
+NuGet provider is required to continue PowerShellGet requires NuGet provider version '2.8.5.201' or newer to interact with NuGet-based repositories. The NuGet provider must be available in 'C:\ProgramFiles\PackageManagement\ProviderAssemblies' or 'C:\Users\suredrop-admin\AppData\Local\PackageManagement\ProviderAssemblies'. You can also install the NuGet provider by running
+'Install-PackageProvider -Name NuGet -MinimumVersion 2.8.5.201 -Force'. Do you want PowerShellGet to install and import the NuGet provider now?
+[Y] Yes  [N] No  [S] Suspend  [?] Help (default is "Y"):
+```
    *Reboot the server*
 
 
