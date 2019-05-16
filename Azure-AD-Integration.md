@@ -27,3 +27,7 @@ Once you've setup the Azure AD application, login to your SureDrop instance as a
 - if any changes are done to this root group in Azure AD, they will reflect in SureDrop within a preconfigured interval (currently set to 2 minutes).
 
 > Note: This feature is a one-way synchronisation. SureDrop pulls down information from Azure AD and updates itself, but **NEVER** alters the state of your Azure AD. 
+
+## Windows Server Active Directory
+
+SureDrop has the capability to connect and synchronise user and group information from windows server AD or other directory services using LDAP.
