@@ -26,16 +26,19 @@ d) The Version of SureDrop to Install
 	PS> Install-Module DockerMsftProvider -Force
 	PS> Install-Package Docker -ProviderName DockerMsftProvider -Force
 	```
+
 > Note: If you see the following NuGet provider error message, press Y to install and continue
 ```
 NuGet provider is required to continue PowerShellGet requires NuGet provider version '2.8.5.201' or newer to interact with NuGet-based repositories. The NuGet provider must be available in 'C:\ProgramFiles\PackageManagement\ProviderAssemblies' or 'C:\Users\suredrop-admin\AppData\Local\PackageManagement\ProviderAssemblies'. You can also install the NuGet provider by running
 'Install-PackageProvider -Name NuGet -MinimumVersion 2.8.5.201 -Force'. Do you want PowerShellGet to install and import the NuGet provider now?
 [Y] Yes  [N] No  [S] Suspend  [?] Help (default is "Y"):
 ```
+> Also please have a look at our [common configuration tasks](https://github.com/Senetas/SureDrop/wiki/Common-Configuration-Tasks) document for setting up proxy servers, virus scanners etc.
+
    *Reboot the server*
 
 
-4. Run the following command:
+4. Using an `admin powershell` run the following command:
 	```
 	PS> docker swarm init --advertise-addr [HOST-IP]
 	```
@@ -53,11 +56,14 @@ NuGet provider is required to continue PowerShellGet requires NuGet provider ver
 
 # Installation of SureDrop
 
-1. Run the following command:
+1. Using an `admin powershell` run the following command:
+
 	```
 	PS>  wget "https://s3-ap-southeast-2.amazonaws.com/suredrop-downloads/compose/create-suredrop.bat" -outfile "create-suredrop.bat";./create-suredrop.bat
 	```
-	*** *This bat file will ask a series of questions and create the SureDrop instance. As part of this install an `answer.bat` file will be created in the same directory. Do not delete this file as it will be required to run an update if required, however please ensure the security on this file is locked down as this file contains secret information such as passwords in plain text*
+	*** *This bat file will ask a series of questions and create the SureDrop instance. As part of this install an `answer.bat` file will be created in the same directory. Do not delete this file as it will be required to run an update if required, however please ensure the security on this file is locked down as this file contains secret information such as passwords in plain text.*
+
+> Note: Ensure that there is one and only one `admin powershell` window attempting the installation, multiple windows pointing to the install directory or storage locations will fail the installation. The install script is designed with defaults. Every feature is not relevant / required by all clients, so when not sure about any step it is wise to choose the default values.
 
 
 2. Browse to the following url to complete the installation:  
