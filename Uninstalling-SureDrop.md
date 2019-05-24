@@ -59,3 +59,5 @@ DRIVER              VOLUME NAME
 
 D:\suredrop>
 ```
+
+> Another quick note: Upon testing some more we've found that `docker system prune --volumes -f` is less flaky than `docker volume prune -f`. This is because it prunes the containers before calling prune on the volumes. So if you intend to go down this path, the uninstall is just a couple of commands: `docker stack rm suredrop` and `docker system prune --volumes -f`. Always remember to double check that the volumes have indeed been deleted with a `docker volume ls` command. 
