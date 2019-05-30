@@ -5,19 +5,39 @@ SureDrop can now be integrated with Microsoft Azure Active Directory for managin
 ## Setup Azure AD
 
 If you already know how to setup Azure AD then you can skip this section. Otherwise login to your [azure portal](https://portal.azure.com) and follow the steps below:
-- Click on `Azure Active Directory->App Registrations`. Then click on `+ New Application Registration`
-- Give it a name, select application type of `Web app / API`, and paste your SureDrop URL into the `Sign-on URL` (for example, https://portal.sdrop.com). 
-- Click on the name again to enable the `Create` button and then click on `Create`
-- Click on the newly created app `SureDrop Access`
-- **Copy the `Application Id`** for later use, you will need this in the following section while configuring SureDrop
-- Click on `All Settings` if they are not available and select `Required permissions`. Then click on the `Windows Azure Active Directory` entry
-- Select `Read directory data` from the `APPLICATION PERMISSIONS` section. (A warning will appear regarding adding permissions that require admin consent). Click on `Save` at the top of the list
-- Go back to the `Settings` and select the `Keys` option. Then enter the name `Key` into the description and set the duration to `Never Expires` and click on `Save`
-- **Copy the `Key`** in the value field, you will need this in the following section while configuring SureDrop
-- Click all the way back on `Azure Active Directory` and select `Properties`. **Copy the `Directory ID`**, this is the tenant ID, you will also need this in the following section while configuring SureDrop
-- To verify the configuration, edit the following URL and replace the TENANT_ID, APPLICATION_ID and SIGN-ON_URL then paste it into a browser: `https://login.microsoftonline.com/[TENANT_ID]/adminconsent?client_id[APPLICATION_ID]&state=12345&redirect_uri=[SIGN-ON_URL]`. You will be asked to Log In to your Azure account
-- Click all the way back on `Azure Active Directory` and select `App registrations`. Then click on the button to `view all applications` and click on this newly created application, and click on `Manifest`. Edit the manifest and change `oauth2AllowImplicitFlow` to `true`. It is also possible to change the homepage of the application by editing the manifest's "homepage" value
 
+1. Click on `Azure Active Directory->App Registrations`. Then click on `+ New Application Registration`. For example if your AD name was SureDrop, then this step would be:
+![Create New Azure AD app](https://s3-ap-southeast-2.amazonaws.com/suredrop-downloads/Azure+AD/Create+New+App.png)
+
+2. Give it a name, leave the `Supported Account types` as the default `Accounts in this organizational directory only`. Then select application type of `Web` and paste your SureDrop URL into the `Redirect URI (optional)` (for example, `https://198-162-250-3.xip.suredrop.com.au`). Microsoft will return the authentication response to this URI after successfully authenticating the user using [oAuth 2.0](https://docs.microsoft.com/en-us/azure/active-directory/develop/v1-protocols-oauth-code). Finally, click the `Register` button at the bottom of the page.
+![Register new application](https://s3-ap-southeast-2.amazonaws.com/suredrop-downloads/Azure+AD/Register+new+application.png)
+
+3. Once the application is created successfully **Copy and save the `Application (client) ID` and Directory (tenant) ID** for later use, you will need this in the following section while configuring SureDrop.
+![App and tenant IDs](https://s3-ap-southeast-2.amazonaws.com/suredrop-downloads/Azure+AD/App+and+tenant+IDs.png)
+
+4. Click on `Certificates & secrets` and then click the `New client secret` button. In the popup window fill in a description like `Key` and choose `Never` in the `Expires` category. Then click on the `Add` button. A client secret is a string that the application uses to prove its identity when requesting a token in the background. 
+![Client secret](https://s3-ap-southeast-2.amazonaws.com/suredrop-downloads/Azure+AD/Client+secret.png)
+
+5. After successful generation of the key, please **copy the key value and store it someplace safe**. You will need this in the following section while configuring SureDrop (API Key).
+![API Key](https://s3-ap-southeast-2.amazonaws.com/suredrop-downloads/Azure+AD/API+Key.png)
+
+6. The next step is configure API permissions. Applications are authorised to use APIs by requesting permissions. These permissions show up during the consent process where users are given the opportunity to grant/deny access. To do this, click on `API permissions` and then on the `Add a permission` button. From the slider on the right choose `Azure Active Directory Graph` under `Supported legacy APIs`.
+![API permissions](https://s3-ap-southeast-2.amazonaws.com/suredrop-downloads/Azure+AD/API+permissions.png)
+
+7. From the sliding right panel click on `Application permissions`, expand `Directory` and tick the checkbox for `Directory.Read.All` permission.
+![Directory Read](https://s3-ap-southeast-2.amazonaws.com/suredrop-downloads/Azure+AD/Directory+read.png)
+
+8. Then click on `Delegated permissions` button on the left, expand User and tick the checkbox for `User.Read` permission. Finally, click on the `Add permissions` button to save the changes.
+![User Read](https://s3-ap-southeast-2.amazonaws.com/suredrop-downloads/Azure+AD/User+read.png)
+
+9. The API permission to read directory data (step 7 above) needs Azure AD administrator consent. So back in the API permissions click on the `Grant admin consent for <AD name>` button and click on `Yes` in the popup confirmation dialog.
+![Grant consent](https://s3-ap-southeast-2.amazonaws.com/suredrop-downloads/Azure+AD/Grant+consent.png)
+
+10. After setting the necessary API permissions properly, the final screen should look similar to this-
+![Final screen](https://s3-ap-southeast-2.amazonaws.com/suredrop-downloads/Azure+AD/Final+screen.png) 
+
+11. The last step is to click on `Manifest` and edit it to change `oauth2AllowImplicitFlow` to `true`. 
+![Manifest](https://s3-ap-southeast-2.amazonaws.com/suredrop-downloads/Azure+AD/Manifest.png)
 
 ## Setup SureDrop
 
