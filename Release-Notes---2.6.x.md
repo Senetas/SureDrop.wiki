@@ -11,7 +11,7 @@
 
 ### Feature implemented
 
-- **Client database management**: For on-prem deployments SureDrop now creates the Client database at runtime during the `Create Company` step. The database name is set to the company name. This also reduces the start-up time for the respective Docker container _significantly_.
+- **Client database management**: For on-prem deployments SureDrop now creates the Client database at runtime during the `Create Company` step. The database name is set to the company name. This also reduces the start-up time for the respective Docker container _significantly_. This however means that is the user runs a health check before creating the company, then the client database will show an `OFFLINE` status.
 
 ### Defects resolved
 
