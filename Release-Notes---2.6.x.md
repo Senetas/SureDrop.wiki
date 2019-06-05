@@ -43,3 +43,10 @@
 
 ### Defect resolved
 - **Azure AD Sync**: Fixed another Azure AD synchronisation issue in SureDrop. If there was no group configured as a member of the root Azure AD group, then SureDrop failed to synchronise the information. 
+
+<hr>
+
+## Version 2.6.7 - 5th June 2019
+
+### Logging
+- **Log enhancement**: Logging around user management in SureDrop backend has been enhanced to help debug production issues. 
