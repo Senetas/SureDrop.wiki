@@ -48,5 +48,5 @@
 
 ## Version 2.6.7 - 5th June 2019
 
-### Logging
+### Feature implemented
 - **Log enhancement**: Logging around user management in SureDrop backend has been enhanced to help debug production issues. 
