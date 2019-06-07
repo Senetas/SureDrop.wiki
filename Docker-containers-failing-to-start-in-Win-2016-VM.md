@@ -7,7 +7,7 @@ We've noticed that occasionally after a restart of Windows 2016 virtual machines
 1. Open an `admin power-shell` and browse to the SureDrop installation directory. 
 2. Tear down the SureDrop stack with the command `docker stack rm suredrop`. Don't worry your data is safely stored and can be reused to spin up the stack after solving the problem.
 3. Run the command `docker swarm leave -f`
-4. Execute the command `wget "https://suredrop-downloads.s3-ap-southeast-2.amazonaws.com/WindowsContainerNetworking-LoggingAndCleanupAide.ps1" -outfile "WindowsContainerNetworking-LoggingAndCleanupAide.ps1"; ./WindowsContainerNetworking-LoggingAndCleanupAide.ps1 -Cleanup -ForceDeleteAllSwitches` 
+4. Execute the command ```wget "https://suredrop-downloads.s3-ap-southeast-2.amazonaws.com/WindowsContainerNetworking-LoggingAndCleanupAide.ps1" -outfile "WindowsContainerNetworking-LoggingAndCleanupAide.ps1"; ./WindowsContainerNetworking-LoggingAndCleanupAide.ps1 -Cleanup -ForceDeleteAllSwitches``` 
 5. Restart the VM.
 6. Open `Device Manager` from `Control Panel` and expand `Network adapters`. **Delete all** network adapters.
 7. Restart the VM. 
