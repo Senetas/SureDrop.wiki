@@ -27,4 +27,8 @@ wget "https://suredrop-downloads.s3-ap-southeast-2.amazonaws.com/WindowsContaine
 docker swarm init --advertise-addr [HOST-IP]
 ```
 where the `[HOST-IP]` is the static IP address of your VM.
-9. Run the command `./create-suredrop.bat answers.bat` to reinitialise the docker stack using the previously saved answers and reusing the data persisted using docker volumes.
+9. Run the command 
+```
+./create-suredrop.bat answers.bat
+```
+to reinitialise the docker stack using the previously saved answers and reusing the data persisted using docker volumes.
