@@ -5,7 +5,11 @@ We've noticed that occasionally after a restart of Windows 2016 virtual machines
 ## Solution
 
 1. Open an `admin power-shell` and browse to the SureDrop installation directory. 
-2. Tear down the SureDrop stack with the command `docker stack rm suredrop`. Don't worry your data is safely stored and can be reused to spin up the stack after solving the problem.
+2. Tear down the SureDrop stack with the command 
+```
+docker stack rm suredrop
+```
+Don't worry your data is safely stored and can be reused to spin up the stack after solving the problem.
 3. Run the command 
 ```
 docker swarm leave -f
@@ -18,5 +22,9 @@ wget "https://suredrop-downloads.s3-ap-southeast-2.amazonaws.com/WindowsContaine
 5. Restart the VM.
 6. Open `Device Manager` from `Control Panel` and expand `Network adapters`. **Delete all** network adapters.
 7. Restart the VM. 
-8. Reinitialise the docker swarm with the command `docker swarm init --advertise-addr [HOST-IP]` where the `[HOST-IP]` is the static IP address of your VM.
+8. Reinitialise the docker swarm with the command 
+```
+docker swarm init --advertise-addr [HOST-IP]
+```
+where the `[HOST-IP]` is the static IP address of your VM.
 9. Run the command `./create-suredrop.bat answers.bat` to reinitialise the docker stack using the previously saved answers and reusing the data persisted using docker volumes.
