@@ -10,24 +10,33 @@ We've noticed that occasionally after a restart of Windows 2016 virtual machines
 docker stack rm suredrop
 ```
 Don't worry your data is safely stored and can be reused to spin up the stack after solving the problem.
+
 3. Run the command 
 ```
 docker swarm leave -f
 ```
-4. Execute the command   
+
+4. Run the commands
+```
+netsh winsock reset
+netsh int ip reset
+```
+
+5. Run the command   
 ```
 wget "https://suredrop-downloads.s3-ap-southeast-2.amazonaws.com/WindowsContainerNetworking-LoggingAndCleanupAide.ps1" -outfile "WindowsContainerNetworking-LoggingAndCleanupAide.ps1"; ./WindowsContainerNetworking-LoggingAndCleanupAide.ps1 -Cleanup -ForceDeleteAllSwitches
 ```  
  
-5. Restart the VM.
-6. Open `Device Manager` from `Control Panel` and expand `Network adapters`. **Delete all** network adapters.
-7. Restart the VM. 
-8. Reinitialise the docker swarm with the command 
+6. Restart the VM.
+7. Open `Device Manager` from `Control Panel` and expand `Network adapters`. **Delete all** network adapters.
+8. Restart the VM. 
+9. Reinitialise the docker swarm with the command 
 ```
 docker swarm init --advertise-addr [HOST-IP]
 ```
 where the `[HOST-IP]` is the static IP address of your VM.
-9. Run the command 
+
+10. Run the command 
 ```
 ./create-suredrop.bat answers.bat
 ```
