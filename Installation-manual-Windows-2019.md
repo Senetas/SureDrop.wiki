@@ -39,7 +39,7 @@ d) The Version of SureDrop to Install
 6. Install docker using an `admin powershell` with the following commands:
     ```
     PS> Install-Module -Name DockerMsftProvider -Repository PSGallery -Force
-    PS> Install-Package -Name docker -ProviderName DockerMsftProvider -Force -RequiredVersion 18.09  
+    PS> Install-Package -Name docker -ProviderName DockerMsftProvider -Force 
     PS> Restart-Computer -Force  
     ```
 
