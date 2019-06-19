@@ -77,8 +77,10 @@ d) The Version of SureDrop to Install
 	```
 	*** *This bat file will ask a series of questions and create the SureDrop instance. As part of this install an `answer.bat` file will be created in the same directory. Do not delete this file as it will be required to run an update if required, however please ensure the security on this file is locked down as this file contains secret information such as passwords in plain text*
 
+2. Make sure you enter `2019` when asked for the Compose Version to use.
+(Second question)
 
-2. Browse to the following url to complete the installation:  
+3. Browse to the following url to complete the installation:  
 
 
 	```
@@ -92,13 +94,13 @@ d) The Version of SureDrop to Install
 	(Please note this is not accessible from the same host. Please wait until the CPU utilisation of the server drops from 100%.)
 
 
-3. If everything is successful then the previous step should have opened the login page in your browser with 3 empty fields, company name, user name, and password. Please enter SureDrop in the first input box (for Company Name) and press tab or click on the next input box. This will take you to the create company page which allows the user to configure certain critical parameters of the system. The Create Company button is intentionally disabled at this stage.
+4. If everything is successful then the previous step should have opened the login page in your browser with 3 empty fields, company name, user name, and password. Please enter SureDrop in the first input box (for Company Name) and press tab or click on the next input box. This will take you to the create company page which allows the user to configure certain critical parameters of the system. The Create Company button is intentionally disabled at this stage.
 
 
-4. Once you've filled the Activation Token from your SureDrop license certificate in the last input box of this page, then the Create Company button will be enabled and you should click on it. Once the company is created, SureDrop will automatically redirect you to the login page to create your administrator account password and then login to the system.
+5. Once you've filled the Activation Token from your SureDrop license certificate in the last input box of this page, then the Create Company button will be enabled and you should click on it. Once the company is created, SureDrop will automatically redirect you to the login page to create your administrator account password and then login to the system.
 
 
-5. SureDrop should now be operational on your own compute infrastructure.
+6. SureDrop should now be operational on your own compute infrastructure.
 
 	For any questions or if you have any issues following this document, please email admin@suredrop.com.au.
 
