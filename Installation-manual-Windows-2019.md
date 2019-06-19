@@ -20,6 +20,10 @@ d) The Version of SureDrop to Install
 
 3. Run MS update and install all updates.  
     **(It's important that this step is done _before_ step 4)**
+    ```
+    PS> sconfig
+        option 6
+    ```
  
 4. Install windows containers using an `admin powershell` with the following commands:
     ```
