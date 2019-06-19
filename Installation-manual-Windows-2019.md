@@ -80,7 +80,7 @@ d) The Version of SureDrop to Install
 2. Make sure you enter `2019` when asked for the Compose Version to use.
 (Second question)
 
-3. Browse to the following url to complete the installation:  
+3. Browse to the following url to complete the installation after the countdown has completed:  
 
 
 	```
