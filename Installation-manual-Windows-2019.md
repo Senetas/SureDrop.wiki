@@ -91,7 +91,7 @@ d) The Version of SureDrop to Install
 	```
 	https://192-168-250-3.xip.suredrop.com.au
 	```
-	(Please note this is not accessible from the same host. Please wait until the CPU utilisation of the server drops from 100%.)
+	
 
 
 4. If everything is successful then the previous step should have opened the login page in your browser with 3 empty fields, company name, user name, and password. Please enter SureDrop in the first input box (for Company Name) and press tab or click on the next input box. This will take you to the create company page which allows the user to configure certain critical parameters of the system. The Create Company button is intentionally disabled at this stage.
