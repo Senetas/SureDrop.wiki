@@ -81,7 +81,8 @@ d) The Version of SureDrop to Install
 (Second question)
 
 ```
-If you wish to use a credential store for Docker, please refer to the following documentation:
+If you wish to use a credential store for Docker, please 
+refer to the following documentation:
 
 https://docs.docker.com/engine/reference/commandline/login/#credentials-store
 ```
