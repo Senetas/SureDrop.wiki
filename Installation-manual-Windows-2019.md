@@ -18,7 +18,7 @@ d) The Version of SureDrop to Install
         option 8
     ```
 
-3. Run MS update and install all updates.  
+3. Run MS update and install all recommended updates.  
     **(It's important that this step is done _before_ step 4)**
     ```
     PS> sconfig
