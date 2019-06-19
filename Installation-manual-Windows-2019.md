@@ -43,6 +43,8 @@ d) The Version of SureDrop to Install
     PS> Restart-Computer -Force  
     ```
 
+Please note: You may be asked `NuGet provider is required to continue`, if this is the case select `[Y] Yes`
+
 7. Enable FIPS 140-2 Compliance  
     ```
     PS> [System.Environment]::SetEnvironmentVariable("DOCKER_FIPS", "1", "Machine")  
