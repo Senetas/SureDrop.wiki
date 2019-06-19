@@ -80,12 +80,12 @@ d) The Version of SureDrop to Install
 2. Make sure you enter `2019` when asked for the Compose Version to use.
 (Second question)
 
-```
-If you wish to use a credential store for Docker, please 
-refer to the following documentation:
+    ```
+    If you wish to use a credential store for Docker, please 
+    refer to the following documentation:
 
-https://docs.docker.com/engine/reference/commandline/login/#credentials-store
-```
+    https://docs.docker.com/engine/reference/commandline/login/#credentials-store
+    ```
 
 
 3. Browse to the following url to complete the installation after the countdown has completed:  
