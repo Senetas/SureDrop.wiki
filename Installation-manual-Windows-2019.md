@@ -31,29 +31,31 @@ d) The Version of SureDrop to Install
     PS> Restart-Computer -Force  
     ```
 
-5. Install docker using an `admin powershell` with the following commands:
+5. Install Hyper-V using an `admin powershell` with the following commands:
+    ```
+    PS> Install-WindowsFeature -Name Hyper-V -IncludeManagementTools -Restart
+    ```
+
+6. Install docker using an `admin powershell` with the following commands:
     ```
     PS> Install-Module -Name DockerMsftProvider -Repository PSGallery -Force
     PS> Install-Package -Name docker -ProviderName DockerMsftProvider -Force -RequiredVersion 18.09  
     PS> Restart-Computer -Force  
     ```
 
-6. Enable FIPS 140-2 Compliance  
+7. Enable FIPS 140-2 Compliance  
     ```
     PS> [System.Environment]::SetEnvironmentVariable("DOCKER_FIPS", "1", "Machine")  
     ```
 
-7. Run the following command:
+8. Run the following command:
 	```
 	PS> docker swarm init --advertise-addr [HOST-IP]
 	```
 
 	Where `[HOST-IP]` is the IP address of the windows 2016 Server static ip set earlier.
 
-8. Install Hyper-V using an `admin powershell` with the following commands:
-    ```
-    PS> Install-WindowsFeature -Name Hyper-V -IncludeManagementTools -Restart
-    ```
+
 
 9. Create two windows shares for storing the document data (can be on the same server), and create an account that has full access to them:
 
