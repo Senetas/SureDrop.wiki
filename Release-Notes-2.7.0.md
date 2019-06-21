@@ -74,6 +74,7 @@ SureDrop can now operate in an air gapped on-prem network without internet conne
 
 ### Windows 2019
 SureDrop can now be installed on-prem on a Windows 2019 server! The install instructions can be found [here](https://github.com/Senetas/SureDrop/wiki/Installation-manual-Windows-2019).
+> Note: Prior versions only support windows 2016 for on-prem deployments.
 
 
 ## Defects resolved
