@@ -55,7 +55,7 @@ You can watch the SureDrop [overview](https://www.youtube.com/watch?v=MQYQ9lCl60
 
 ### GUI revamp
 
-We have completely redesigned and streamlined our GUI to make it snazzier, user friendly and easy to use. 
+We have completely redesigned and streamlined our GUI to make it snazzier, user friendly and easy to use. The introduction of a collapsible sidebar for the groups and admin functions provide more real estate for smaller screens. The user management page has been decoupled from the groups and moved to where it always belonged; in the admin page. Company settings have moved to the admin page too. User management for groups is done by clicking the button with a plus sign. There's a lot more intuitive simplifications to delight the user.
 
 ### Groups
 SureDrop now has the ability to rename groups and have multiple groups with the same name. Group policy edits are now more streamlined in the GUI. We've also added visual indicators for whether a group is read only or has sharing disabled. The default `administrators` group in older versions has now been removed due to security reasons. The group names have been obfuscated by using a SHA256 hash. This not only hides the group name in the storage location but also gives us the ability to have some special characters like a space in the group name. Groups imported from Azure AD or other windows directory services have a colon `:` character in their unique identifier.
