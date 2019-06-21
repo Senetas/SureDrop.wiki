@@ -22,3 +22,5 @@
   * [2.5.4](https://github.com/Senetas/SureDrop/wiki/Release-Notes---2.5.4)
 * [2.6.0](https://github.com/Senetas/SureDrop/wiki/Release-Notes---2.6.0)
   * [2.6.x](https://github.com/Senetas/SureDrop/wiki/Release-Notes---2.6.x)
+* [2.7.0](https://github.com/Senetas/SureDrop/wiki/Release-Notes-2.7.0)
+  * [2.7.x](https://github.com/Senetas/SureDrop/wiki/Release-Notes-2.7.x)
