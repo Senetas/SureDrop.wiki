@@ -28,6 +28,14 @@
 
 - **Init screen** - The init screen now refreshes correctly after the init button is pressed.
 
-- **Browser Caching** - In some cased the browser cache would not allow the new version of SureDrop to be loaded in the browser. By default the Index.html page has now been set to _noload_ via the http header which should prevent this from happening in the future.
+- **Browser Caching** - In some cased the browser cache would not allow the new version of SureDrop to be loaded in the browser. By default the Index.html page has now been set to _no-store_ via the http header which should prevent this from happening in the future.
+
+```
+		location = /index.html {
+			internal;
+			add_header Cache-Control 'no-store';
+		}
+
+```
 
 - **Update init screen** - It is now possible to update the defaults in the init screen from the admin page
