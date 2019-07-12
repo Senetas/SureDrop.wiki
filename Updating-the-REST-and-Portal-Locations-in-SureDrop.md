@@ -4,9 +4,11 @@ This is required when changing the IP address of the SureDrop server or changing
 
 
 To update these details log into SureDrop as an administrator and select the Admin Button.  
+
 ![image](https://user-images.githubusercontent.com/457335/61100707-6e186980-a4aa-11e9-9966-94902e1614be.png)  
 
 Then select the Company Init Settings option.  
+
 ![image](https://user-images.githubusercontent.com/457335/61100751-96a06380-a4aa-11e9-9056-a94ce02f2b70.png)  
 
 This will display the following dialog.  
