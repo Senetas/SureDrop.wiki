@@ -15,7 +15,7 @@ xcopy "\\server\\storage" D:\Backup /c /d /e /h /i /k /q /r /s /x /y
 
 Where:
   The Suredrop block storage location is \\\\server\storage.
-  The backup destination on the remote serve is c:\backup.
+  The backup destination on the remote serve is D:\Backup.
 
 This may be scheduled as a job on the remote server using schtasks.exe.
 
