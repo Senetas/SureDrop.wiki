@@ -1,7 +1,7 @@
 ## On Premises Single Stack Deployment
 ![image](https://user-images.githubusercontent.com/457335/61191556-58e04c80-a6ef-11e9-9978-ede35b94456d.png)
 
-## On Premises Multi Stack Redundant Deployment Between Two data Centers
+## On Premises Multi Stack Redundant Deployment Between Two Data Centers
 ![image](https://user-images.githubusercontent.com/457335/61191576-83caa080-a6ef-11e9-9ec0-81e44f73cf7d.png)
 
 ## Hybrid On Premises/Cloud Deployment
