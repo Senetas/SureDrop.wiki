@@ -33,5 +33,5 @@ On the SureDrop server will show something like the following:
 
 As you can see, ports 14330 & 14331 have been left open specifically so you are able to connect to the SureDrop SQL Server instances.
 
-To set up a backup you will need to connect to these instances using MSSQL Server Administrator and the credentials in your answers.bat file. Once connected it is a relatively simple task to set up a scheduled backup to a remote location.
+To set up a backup you will need to connect to these instances using `MSSQL Server Administrator` and the credentials in your answers.bat file. Once connected it is a relatively simple task to set up a scheduled backup to a remote location.
 
