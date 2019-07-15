@@ -17,7 +17,7 @@ Where:
   The Suredrop block storage location is \\\\server\storage.
   The backup destination on the remote serve is D:\Backup.
 
-This may be scheduled as a job on the remote server using schtasks.exe.
+This may be scheduled as a job on the remote server using `schtasks.exe`.
 
 ## Backing up the Databases:
 
