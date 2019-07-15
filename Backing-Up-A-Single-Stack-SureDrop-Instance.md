@@ -4,7 +4,7 @@ Backing up a single stack deployment of SureDrop involves the following tasks:
 2.	Backing up the block storage location
 3.	Backing up the MSSQL databases.
 
-#1 Backing up the block storage location:
+## Backing up the block storage location:
 
 Backing up the block storage location is very straight forward. Depending where you configured the Storage server location, this may already be taken care of for you (eg. Amazon S3), or if your storage location is an onsite SMB Windows file share, then make sure this location is backed up to a separate location on a different server.
 
@@ -19,7 +19,7 @@ Where:
 
 This may be scheduled as a job on the remote server using schtasks.exe.
 
-# Backing up the Databases:
+## Backing up the Databases:
 
 Typing:
 
