@@ -22,6 +22,50 @@
 - **Upload progress bar** - We discovered that during an upload if the user clicked on some other group or tried to use some other module of SureDrop, then he would lose the ability to get back to the progress bar. There was no way to view the progress of say a large file upload after moving away from the current group. This has now been resolved and the progress bar is always visible to the current user until the session is valid and the upload queue is not empty.
 - **Apostrophe in group description** - We resolved a minor issue with apostrophe character `'` in the group description. Earlier while creating a group this would get converted to an underscore `_` but could be changed to an apostrophe using `Edit Group` functionality. Now, group descriptions can contain apostrophe characters.
 
+<hr>
+
+## Version 2.7.4 - 27th June 2019
+
+### Defects resolved
+
+- **Health check** - now prints the running container names only, not the process status of the entire docker stack.
+
+- **Init screen** - used to popup on SaaS installations after upgrading backend version.
+
+<hr>
+
+## Version 2.7.5 - 28th June 2019
+
+### Defects resolved
+
+- **Logging** - sensitive information such as connection strings and passwords have been redacted from server logs.
+
+- **Tour** - used to popup every time the user logged in and there was no groups. Now it remembers the user selection and pops up only once at the first login.
+
+- **Resizing browser** - Sometimes the window did not draw correctly the first time it was loaded, a refresh was required to properly draw the screen.
+
+<hr>
+
+## Version 2.7.6 - 3rd July 2019
+
+### Defect resolved
+
+- **Certificate errors** - sending automated emails from SureDrop was failing due to certificate validation errors from custom SMTP servers. SureDrop now trusts all x509 certificates while sending automated emails.
+
+<hr>
+
+## Version 2.7.7 - 9th July 2019
+
+### Defects resolved
+
+- **Azure federated login** - was not working because SureDrop couldn't figure out the rest API endpoint after the redirect from Microsoft. This was a timing issue which was resolved by adding the rest endpoint as a state information in the federated login request. This state information is passed back in the response and therefore SureDrop doesn't need any further lookup for it.
+
+- **Azure/LDAP sync** - SureDrop adds users while synchronising Azure AD or local LDAP directories. If the user existed in the system it was deleting their passwords while doing so. This lead to a timing bug when the administrator enabled 2FA for the entire company, the LDAP users couldn't login any more if the background synchronisation happened before they attempted their first login with 2FA enabled. The issue has been corrected by not deleting the user password when adding them as part of synchronisation. This is a right fix because the login credentials for these imported users are managed in Azure AD or LDAP directory, not in SureDrop.
+
+- **Validate button in welcome page** - The validate button in the welcome page for enabling 2FA was not working. This is supposed to validate the 2FA code and redirect the user to the login page if successful or show a meaningful error message to the user. This has now been fixed as per this expectation.
+
+<hr>
+
 ## Version 2.7.8 - 12th July 2019
 
 ### Defects resolved
@@ -39,3 +83,4 @@
 ```
 
 - **Update init screen** - It is now possible to update the defaults in the init screen from the admin page
+
