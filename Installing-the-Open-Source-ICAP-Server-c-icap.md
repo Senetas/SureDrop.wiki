@@ -36,14 +36,17 @@ $> make
 $> sudo make install
 ```
 
-# Edit the configuration file
-```
-$> sudo vi /usr/local/c-icap/etc/c-icap.conf
-```
-And add the following line at the bottom.
-```
-Include srv_url_check.conf
-```
+# Using the echo Service
+
+c-icap comes with an echo service which can be used as a template for developing your own c-icap plugin modules.
+
+The service is called `echo`, to use it just set the service name in SureDrop to `echo`
+
+The developer instructions for making changes to this small c shared lib can be found here:
+
+https://sourceforge.net/p/c-icap/wiki/Developers/
+
+In the `svr_echo.c` file the `echo_check_preview_handler` method is the method that is used to check the first 1024 bytes of data.  To, for example, implement a magic number file check it would be possible to implement this check here and return a 204 if successful or a 4XX for a fail.
 
 
 
