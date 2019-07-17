@@ -10,13 +10,13 @@ from
 http://c-icap.sourceforge.net/download.html
 
 ```
-$> cd ~\Downloads
-$> gunzip c_icap-0.5.5.tar.gz
-$> tar -xvf c_icap-0.5.5.tar
-$> cd c_icap-0.5.5/
-$> ./configure --prefix=/usr/local/c-icap
-$> make
-$> sudo make install
+$ cd ~\Downloads
+$ gunzip c_icap-0.5.5.tar.gz
+$ tar -xvf c_icap-0.5.5.tar
+$ cd c_icap-0.5.5/
+$ ./configure --prefix=/usr/local/c-icap
+$ make
+$ sudo make install
 ```
 
 # Download and Build the c-icap Modules Source
@@ -27,13 +27,12 @@ from
 http://c-icap.sourceforge.net/download.html
 
 ```
-$> gunzip c_icap_modules-0.5.3.tar.gz
-$> tar -xvf c_icap_modules-0.5.3.tar
-$> cd c_icap_modules-0.5.3
-$> ./configure --with-c-icap=/usr/local/c-icap --prefix=/usr/local/c-icap
-
-$> make
-$> sudo make install
+$ gunzip c_icap_modules-0.5.3.tar.gz
+$ tar -xvf c_icap_modules-0.5.3.tar
+$ cd c_icap_modules-0.5.3
+$ ./configure --with-c-icap=/usr/local/c-icap --prefix=/usr/local/c-icap
+$ make
+$ sudo make install
 ```
 
 # Using the echo Service
