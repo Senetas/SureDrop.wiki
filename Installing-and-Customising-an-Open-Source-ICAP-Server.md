@@ -1,3 +1,16 @@
+# Configuring ICAP in SureDrop
+
+To configure ICAP in SureDrop is a 2-step process.
+
+1. Configure the ICAP server details in the Admin ICAP Dialog
+
+![image](https://user-images.githubusercontent.com/457335/61344602-27a18100-a895-11e9-915a-4f5c61ca3eae.png)
+
+2. Turn on ICAP for the relevant groups
+
+![image](https://user-images.githubusercontent.com/457335/61344655-5cadd380-a895-11e9-9fb4-9565447b3c60.png)
+
+
 # Install linux
 
 Install any version of linux, Ubuntu was used for this test
