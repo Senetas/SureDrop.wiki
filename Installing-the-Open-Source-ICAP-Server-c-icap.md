@@ -52,17 +52,10 @@ In the `svr_echo.c` file the `echo_check_preview_handler` method is the method t
 
 
 
-Running:
+# To Run the c-icap Service
 
-#debug
+## debug
 $> sudo /usr/local/c-icap/bin/c-icap -N -D -d 10
 
-#normal
+## normal
 $> sudo /usr/local/c-icap/bin/c-icap
-
-
-Add the module in at the end of the c-icap-conf:
-
-Include virus_scan.conf
-
-Edit the service alias to = “service”
