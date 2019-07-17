@@ -10,12 +10,13 @@ To configure ICAP in SureDrop is a 2-step process.
 
 ![image](https://user-images.githubusercontent.com/457335/61344655-5cadd380-a895-11e9-9fb4-9565447b3c60.png)
 
+# Installing an Open Source ICAP Server
 
-# Install linux
+## Install linux
 
 Install any version of linux, Ubuntu was used for this test
 
-# Download and Build the c-icap Main Binary Source
+## Download and Build the c-icap Main Binary Source
 
 Download:
 http://sourceforge.net/projects/c-icap/files/c-icap/0.5.x/c_icap-0.5.5.tar.gz/download
@@ -32,7 +33,7 @@ $ make
 $ sudo make install
 ```
 
-# Download and Build the c-icap Modules Source
+## Download and Build the c-icap Modules Source
 
 Download:
 http://sourceforge.net/projects/c-icap/files/c-icap-modules/0.5.x/c_icap_modules-0.5.3.tar.gz/download
@@ -48,7 +49,7 @@ $ make
 $ sudo make install
 ```
 
-# Using the echo Service
+## Using the echo Service
 
 c-icap comes with an echo service which can be used as a template for developing your own c-icap plugin modules.
 
@@ -61,13 +62,10 @@ https://sourceforge.net/p/c-icap/wiki/Developers/
 In the `svr_echo.c` file the `echo_check_preview_handler` method is the method that is used to check the first 1024 bytes of data.  To, for example, implement a magic number file check it would be possible to implement this check here and return a 204 if successful or a 4XX for a fail.
 
 
+## To Run the c-icap Service
 
-
-
-# To Run the c-icap Service
-
-## debug
+### debug
 $> sudo /usr/local/c-icap/bin/c-icap -N -D -d 10
 
-## normal
+### normal
 $> sudo /usr/local/c-icap/bin/c-icap
