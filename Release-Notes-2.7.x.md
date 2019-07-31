@@ -72,6 +72,30 @@
 
 - **Init screen** - The init screen now refreshes correctly after the init button is pressed.
 
+- **Update init screen** - It is now possible to update the defaults in the init screen from the admin page
+
+<hr>
+
+## Version 2.7.9 - 17th July 2019
+
+### Feature implemented
+
+- **ICAP Server** - SureDrop now supports installing and configuring an open source [ICAP](https://github.com/Senetas/SureDrop/wiki/Installing-and-Customising-an-Open-Source-ICAP-Server) server.
+
+<hr>
+
+## Version 2.7.10 - 25th July 2019
+
+### Defect resolved
+
+- **Default sorting of file table** - Between versions 1.2.18 and 2.7.9 we had lost the ability to sort the table containing files and folders correctly. This defect has now been fixed and now all folders are listed before files and they're all sorted alphabetically by default.
+
+<hr>
+
+## Version 2.7.11 - 26th July 2019
+
+### Defect resolved
+
 - **Browser Caching** - In some cased the browser cache would not allow the new version of SureDrop to be loaded in the browser. By default the Index.html page has now been set to _no-store_ via the http header which should prevent this from happening in the future.
 
 ```
@@ -81,6 +105,3 @@
 		}
 
 ```
-
-- **Update init screen** - It is now possible to update the defaults in the init screen from the admin page
-
