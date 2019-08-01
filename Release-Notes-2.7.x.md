@@ -105,3 +105,10 @@
 		}
 
 ```
+
+## Version 2.7.12 - 1st August 2019
+
+### Defects resolved
+
+- Resolved issue where sub-directories were incorrectly created one directory up when creating a new directory.
+- Resolved issue where the group list on the left did not refresh correctly
