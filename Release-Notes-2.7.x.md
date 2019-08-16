@@ -112,3 +112,15 @@
 
 - Resolved issue where sub-directories were incorrectly created one directory up when creating a new directory.
 - Resolved issue where the group list on the left did not refresh correctly
+
+## Version 2.7.13 - 16th August 2019
+
+### Defects resolved
+
+- Resolved XSS scripting vulnerability.
+- Resolved issue where forward and back slashes were interpreted incorrectly
+- Resolved issue where some documents were shown twice in the document list
+- Resolved issue where the group icons were not visible if disabled.
+- Resolved issue where add/remove users was displayed incorrectly for external windows groups
+
+
