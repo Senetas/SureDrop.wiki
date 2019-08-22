@@ -127,4 +127,14 @@
 - Resolved issue where the group icons were not visible if disabled.
 - Resolved issue where add/remove users was displayed incorrectly for external windows groups
 
+<hr>
 
+## Version 2.7.14 - 22nd August 2019
+
+### Defects resolved
+
+- Resolved multiple email alerts sent from sharing a folder or file
+- Email alerts are now only sent when a file a shared file is downloaded, and the filename is now highlighted.
+- Fixed an issue where some files did not display correctly when shared.
+- Fixed an issue where email file notifications showed the group GUID instead of the group name
+ 
