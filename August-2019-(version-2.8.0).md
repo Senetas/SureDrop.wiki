@@ -1,6 +1,4 @@
-# August 2019 (version 2.8.0)
-
-## List of changes for 2.8.0
+# List of changes for 2.8.0
 <hr>
 
 ## There is now a new button to access the dashboard
