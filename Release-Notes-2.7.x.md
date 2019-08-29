@@ -137,4 +137,21 @@
 - Email alerts are now only sent when a file a shared file is downloaded, and the filename is now highlighted.
 - Fixed an issue where some files did not display correctly when shared.
 - Fixed an issue where email file notifications showed the group GUID instead of the group name
- 
+
+<hr>
+
+## Version 2.7.15 - 26nd August 2019
+
+### Defects resolved
+
+- Resolved issue where certificates were not installed correctly
+
+<hr>
+
+## Version 2.7.16 - 29th August 2019
+
+### Defects resolved
+
+- Resolved issue where DNS hosts were not resolving correctly
+- Added option to reboot docker stack to create-suredrop
+- Added separate option to install a root ca to create-suredrop
