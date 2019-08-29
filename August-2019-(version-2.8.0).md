@@ -32,6 +32,25 @@ This will bring up a list of files.
 Clicking on a file will highlight it in its location.
 ![image](https://user-images.githubusercontent.com/457335/63983361-b4cd2c00-cb09-11e9-980c-408a07338acb.png)
 
+## ICAP has been added to the UX
+![image](https://user-images.githubusercontent.com/457335/63983543-826ffe80-cb0a-11e9-8db1-7ecbe8f66e11.png)
+
+![image](https://user-images.githubusercontent.com/457335/63983611-b6e3ba80-cb0a-11e9-92e9-726414587572.png)
+
+## A valid activation token is now required
+![image](https://user-images.githubusercontent.com/457335/63983701-1f329c00-cb0b-11e9-8c33-b9020da32ea1.png)
+
+## Shares that you have shared with someone are now visible and can be cancelled at any time. Also the number of times it has been opened is now visible.
+
+![image](https://user-images.githubusercontent.com/457335/63983739-5143fe00-cb0b-11e9-9190-e7c9d0076d66.png)
+
+Shares can also be search for between dates and can be filtered via keyword.
+
+## Audit logs can now be searched for between dates and filtered via a keyword
+![image](https://user-images.githubusercontent.com/457335/63983820-cd3e4600-cb0b-11e9-9d92-6f7b19cca8ab.png)
+
+## Recent document changes can now be searched for between dates and filtered by key word
+![image](https://user-images.githubusercontent.com/457335/63983870-01196b80-cb0c-11e9-8e77-a47a98d555b1.png)
 
 
 
