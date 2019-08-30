@@ -19,7 +19,7 @@ This will take you to a new view where you can see a summary dashboard as follow
 
 <hr>
 
-## The file actions have now also been moved here as well.  
+### The file actions have now also been moved here as well.  
 
 <hr>
 
@@ -27,7 +27,7 @@ This will take you to a new view where you can see a summary dashboard as follow
 
 <hr>
 
-## Download as Zip Now Available Again  
+### Download as Zip Now Available Again  
 
 <hr>
 
@@ -41,7 +41,7 @@ The options to use normal or strong encryption are now consolidated into the one
 
 <hr>
 
-## Search has been implemented  
+### Search has been implemented  
 
 <hr>
 
@@ -59,7 +59,7 @@ Clicking on a file will highlight it in its location.
 
 <hr>
 
-## ICAP has been added to the UX  
+### ICAP has been added to the UX  
 
 <hr>
 
@@ -69,7 +69,7 @@ Clicking on a file will highlight it in its location.
 
 <hr>
 
-## A valid activation token is now required  
+### A valid activation token is now required  
 
 <hr>
 
@@ -77,7 +77,7 @@ Clicking on a file will highlight it in its location.
 
 <hr>
 
-## Shares that you have shared with someone are now visible and can be cancelled at any time. Also the number of times it has been opened is now visible.  
+### Shares that you have shared with someone are now visible and can be cancelled at any time. Also the number of times it has been opened is now visible.  
 
 <hr>
 
@@ -87,7 +87,7 @@ Shares can also be search for between dates and can be filtered via keyword.
 
 <hr>
 
-## Audit logs can now be searched for between dates and filtered via a keyword  
+### Audit logs can now be searched for between dates and filtered via a keyword  
 
 <hr>
 
@@ -95,7 +95,7 @@ Shares can also be search for between dates and can be filtered via keyword.
 
 <hr>
 
-## Recent document changes can now be searched for between dates and filtered by key word  
+### Recent document changes can now be searched for between dates and filtered by key word  
 
 <hr>
 
