@@ -1,7 +1,7 @@
 # List of changes for 2.8.0
 
 
-## There is now a new button to access the dashboard  
+### There is now a new button to access the dashboard  
 
 ![image](https://user-images.githubusercontent.com/457335/63982552-3c18a080-cb06-11e9-86e3-f2239d7fe244.png)
 
@@ -11,7 +11,7 @@ This will take you to a new view where you can see a summary dashboard as follow
 
 <hr>
 
-## Select all has been implemented as a new button above the files  
+### Select all has been implemented as a new button above the files  
 
 <hr>
 
