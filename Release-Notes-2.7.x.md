@@ -155,3 +155,17 @@
 - Resolved issue where DNS hosts were not resolving correctly
 - Added option to reboot docker stack to create-suredrop
 - Added separate option to install a root ca to create-suredrop
+
+<hr>
+
+## Version 2.7.17 - 6th September 2019
+
+### Defects resolved
+
+- **Delete folder keeps folder structure** – create a new folder with the same name as a deleted folder and it used to show up all old subdirectories and files of the older one. Creating a new folder with the same name as a deleted or purged folder has now been restricted. Please ask your system administrator to recover the older folder.
+- **XSS filter removed ALL `&`** - we made it impossible to add a `&lt;` (good) but also broke `R&D` (unfortunate). Thus we have added the ability to use `&` in the secure group name and folder names. We still however don't allow `&` character in the company name and file name.
+- **Multiline group description** - it was impossible to add multiline descriptions for groups as pressing the `Enter` key used to close the modal window. We've corrected this and now the user can enter multiline descriptions using `Enter`. That means to close the modal window the user either needs to click on the submit buttons or press the `Esc` key.
+- **Downloading deleted files from shares** - SureDrop now doesn't allow downloading files which are not available (deleted / purged / processing / unavailable) from file share links. Deleted files can still be downloaded from within SureDrop if the user has appropriate permissions.
+- **Icons missing** - Few dropdown menu icons were missing from the `Bulk Actions` button in `Group Membership` section.
+- **Grammar in shared page** - The page for accessing shared files had a grammatical error. It used to say `the page will expire ...` for expired pages. This has been resolved and the new heading reads `This page expired ...`
+- **Failed to download shared files** - If file(s) were shared without the `Receive notifications` option selected, users couldn't download those files from the shared link. Clicking the file(s) would result in a JSON response `{"error":"Object reference not set to an instance of an object."}`. It was a coding error and has now been resolved.
