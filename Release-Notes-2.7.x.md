@@ -169,3 +169,4 @@
 - **Icons missing** - Few dropdown menu icons were missing from the `Bulk Actions` button in `Group Membership` section.
 - **Grammar in shared page** - The page for accessing shared files had a grammatical error. It used to say `the page will expire ...` for expired pages. This has been resolved and the new heading reads `This page expired ...`
 - **Failed to download shared files** - If file(s) were shared without the `Receive notifications` option selected, users couldn't download those files from the shared link. Clicking the file(s) would result in a JSON response `{"error":"Object reference not set to an instance of an object."}`. It was a coding error and has now been resolved.
+- **SureDrop Tour** - The `Show Tour` user preference is now a singleton object. It cancels (/removes) and existing tours before popping up the tour start confirmation dialog.
