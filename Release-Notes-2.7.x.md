@@ -173,7 +173,7 @@
 
 <hr>
 
-## Versions 2.7.18 and 2.7.19 - 11th September 2019
+## Version 2.7.19 - 11th September 2019
 
 ### Defects resolved
 
