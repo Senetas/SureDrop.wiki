@@ -173,16 +173,10 @@
 
 <hr>
 
-## Version 2.7.18 - 11th September 2019
+## Versions 2.7.18 and 2.7.19 - 11th September 2019
 
-### Defect resolved
+### Defects resolved
 
 - **Typing error** - Notification email said `The following file has been download`. This has now been changed to `The following file has been downloaded`.
-
-<hr>
-
-## Version 2.7.19 - 11th September 2019
-
-### Defect resolved
 
 - **Notification email** - Notification email recipient was incorrect. When a SureDrop user A shared a file with an external user B with the notification option turned on, then on downloading the shared file SureDrop was sending notification email to user B instead of A. This was a coding error which has been resolved.
