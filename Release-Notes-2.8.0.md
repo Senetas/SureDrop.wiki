@@ -49,7 +49,8 @@ You can watch the SureDrop [overview](https://www.youtube.com/watch?v=MQYQ9lCl60
 
 ### Dashboard
 
-![Dashboard](https://user-images.githubusercontent.com/44823602/68453525-dead7800-0249-11ea-9c97-a66045950286.gif)
+![Dashboard](https://user-images.githubusercontent.com/44823602/68453744-9e9ac500-024a-11ea-83a8-afc563e4e87e.gif)
+
 
 > WORK IN PROGRESS
 
