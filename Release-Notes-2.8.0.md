@@ -109,7 +109,7 @@ Based on the keyword entered in the search box, the system lists **all** files t
 
 ### Digital Rights Management
 ![image](https://user-images.githubusercontent.com/457335/63983701-1f329c00-cb0b-11e9-8c33-b9020da32ea1.png)
-SureDrop has now implement license activation as the first step towards its DRM capabilities. Users now need to install a valid license key for using SureDrop. The dashboard not only displays license information but also allows the administrators to edit license information for renewing licenses.
+We have implemented license activation as the first step towards its DRM capabilities. Users now need to install a valid license key for using SureDrop. The dashboard not only displays license information but also allows the administrators to edit license information for renewing licenses.
 
 ### ICAP
 SureDrop secure groups now supports ICAP integration from the GUI as shown below.
