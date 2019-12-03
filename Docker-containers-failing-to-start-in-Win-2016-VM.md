@@ -32,9 +32,10 @@ wget "https://suredrop-downloads.s3-ap-southeast-2.amazonaws.com/WindowsContaine
 
 9. In a powershell run the following commands:
 ```
-PS> stop-service docker
+PS> stop-service docker  
+
 PS> Get-ContainerNetwork | Remove-ContainerNetwork
-(Select all and ignore the error)
+    (Select all (A) and ignore the error)
 
 PS> start-service docker
 ```
