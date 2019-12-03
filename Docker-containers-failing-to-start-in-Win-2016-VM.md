@@ -26,9 +26,11 @@ netsh int ip reset
 ```
 wget "https://suredrop-downloads.s3-ap-southeast-2.amazonaws.com/WindowsContainerNetworking-LoggingAndCleanupAide.ps1" -outfile "WindowsContainerNetworking-LoggingAndCleanupAide.ps1"; ./WindowsContainerNetworking-LoggingAndCleanupAide.ps1 -Cleanup -ForceDeleteAllSwitches
 ```  
-6. ~~Restart the VM.~~
-7. Open `Device Manager` from `Control Panel` and expand `Network adapters`. **Uninstall all** network adapters.
-8. ~~Restart the VM.~~ 
+
+6. Open `Device Manager` from `Control Panel` and expand `Network adapters`. **Uninstall all** network adapters.
+7. Restart the VM. 
+
+8. Reset the static IP address on the network adapter
 
 9. In a powershell run the following commands:
 ```
@@ -37,6 +39,7 @@ PS> stop-service docker
 PS> Get-ContainerNetwork | Remove-ContainerNetwork
     (Select (Y))
 
+PS> Get-NetNat | Remove-NetNat
 ```
 
 10. Restart the VM.
