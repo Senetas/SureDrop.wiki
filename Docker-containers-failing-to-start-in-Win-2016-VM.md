@@ -26,27 +26,28 @@ netsh int ip reset
 ```
 wget "https://suredrop-downloads.s3-ap-southeast-2.amazonaws.com/WindowsContainerNetworking-LoggingAndCleanupAide.ps1" -outfile "WindowsContainerNetworking-LoggingAndCleanupAide.ps1"; ./WindowsContainerNetworking-LoggingAndCleanupAide.ps1 -Cleanup -ForceDeleteAllSwitches
 ```  
-6. Restart the VM.
-7. Open `Device Manager` from `Control Panel` and expand `Network adapters`. **Delete all** network adapters.
-8. Restart the VM. 
+6. ~~Restart the VM.~~
+7. Open `Device Manager` from `Control Panel` and expand `Network adapters`. **Uninstall all** network adapters.
+8. ~~Restart the VM.~~ 
 
 9. In a powershell run the following commands:
 ```
 PS> stop-service docker  
 
 PS> Get-ContainerNetwork | Remove-ContainerNetwork
-    (Select all (A) and ignore the error)
+    (Select (Y))
 
-PS> start-service docker
 ```
 
-10. Reinitialise the docker swarm with the command 
+10. Restart the VM.
+
+11. Reinitialise the docker swarm with the command 
 ```
 docker swarm init --advertise-addr [HOST-IP]
 ```
 where the `[HOST-IP]` is the static IP address of your VM.
 
-11. Run the command 
+12. Run the command 
 ```
 ./create-suredrop.bat answers.bat
 ```
