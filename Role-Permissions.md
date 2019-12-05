@@ -1,4 +1,5 @@
 _ACTION	|Feature	|Restricted	|Standard	|Power	|Admin	|Forensic
+:---: | :---:| :---:|:---:|:---:|
 V_ACCESS	|Access the system	|Yes	|Yes	|Yes	|Yes	|Yes
 V_DOCUMENTS	|View/Download Documents	|Member	|Member	|Member	|Yes	|Yes
 V_FOLDERS	View Folders	Member	Member	Member	Yes	Yes
