@@ -1,22 +1,2831 @@
-_ACTION	Feature	Restricted	Standard	Power	Admin	Forensic
-V_ACCESS	Access the system	Yes	Yes	Yes	Yes	Yes
-V_DOCUMENTS	View/Download Documents	Member	Member	Member	Yes	Yes
-V_FOLDERS	View Folders	Member	Member	Member	Yes	Yes
-G_DOCUMENTS	Search Document Groups for a File	Member	Member	Member	Yes	Yes
-V_USER	Access the system as a User	No	Yes	Yes	Yes	yes
-V_MEMBERS	See the Members in a Group	No	Member	Member	Yes	Yes
-E_DOCUMENTS	Add/Delete Files	No	Member	Member	Yes	Yes
-E_FOLDERS	Add/Delete Folders	No	Member	Member	Yes	Yes
-U_DOCUMENTS U_FOLDER	Undelete File/Folder	No	Member	Member	Yes	Yes
-S_DOCUMENTS	Share a File using the URL	No	Member	Member	Yes	Yes
-H_DOCUMENTS	See Previous Versions of a File	No	Member	Member	Yes	Yes
-V_POWER	Access the system as a power user	No	No	Yes	Yes	Yes
-E_GROUP_CREATE	Create Group	No	No	Yes	Yes	Yes
-E_GROUP_DELETE	Delete Group	No	No	Owner	Yes	Yes
-X_DOCUMENTS X_FOLDERS	Purge File/Folder	No	No	Owner	Yes	Yes
-E_USERS	Add a New User to the System	No	No	No	Yes	Yes
-E_GROUP_DETAILS	Edit Group Security Policies	No	No	Owner	Yes	Yes
-E_GROUP_MEMBERS	Add/Remove a Group Member	No	No	Owner	Yes	Yes
-V_ALL_GROUPS	See all the Groups in the System	No	No	No	Yes	Yes
-V_X_DOCUMENTS V_X_FOLDERS	View Purged File/Folder	No	No	No	No	Yes
-U_X_DOCUMENTS U_X_FOLDERS	UnPurge Purged File/Folder	No	No	No	No	Yes
+<html xmlns:v="urn:schemas-microsoft-com:vml"
+xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:w="urn:schemas-microsoft-com:office:word"
+xmlns:m="http://schemas.microsoft.com/office/2004/12/omml"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+<meta http-equiv=Content-Type content="text/html; charset=utf-8">
+<meta name=ProgId content=Word.Document>
+<meta name=Generator content="Microsoft Word 15">
+<meta name=Originator content="Microsoft Word 15">
+<link rel=File-List href="Feature%20List.fld/filelist.xml">
+<!--[if gte mso 9]><xml>
+ <o:DocumentProperties>
+  <o:Author>Rob</o:Author>
+  <o:LastAuthor>Rob</o:LastAuthor>
+  <o:Revision>2</o:Revision>
+  <o:TotalTime>66</o:TotalTime>
+  <o:LastPrinted>2017-03-20T05:22:00Z</o:LastPrinted>
+  <o:Created>2019-12-05T02:25:00Z</o:Created>
+  <o:LastSaved>2019-12-05T02:25:00Z</o:LastSaved>
+  <o:Pages>1</o:Pages>
+  <o:Words>199</o:Words>
+  <o:Characters>1137</o:Characters>
+  <o:Lines>9</o:Lines>
+  <o:Paragraphs>2</o:Paragraphs>
+  <o:CharactersWithSpaces>1334</o:CharactersWithSpaces>
+  <o:Version>16.00</o:Version>
+ </o:DocumentProperties>
+ <o:OfficeDocumentSettings>
+  <o:AllowPNG/>
+ </o:OfficeDocumentSettings>
+</xml><![endif]-->
+<link rel=themeData href="Feature%20List.fld/themedata.thmx">
+<link rel=colorSchemeMapping href="Feature%20List.fld/colorschememapping.xml">
+<!--[if gte mso 9]><xml>
+ <w:WordDocument>
+  <w:SpellingState>Clean</w:SpellingState>
+  <w:GrammarState>Clean</w:GrammarState>
+  <w:TrackMoves>false</w:TrackMoves>
+  <w:TrackFormatting/>
+  <w:PunctuationKerning/>
+  <w:DrawingGridHorizontalSpacing>6 pt</w:DrawingGridHorizontalSpacing>
+  <w:DisplayHorizontalDrawingGridEvery>2</w:DisplayHorizontalDrawingGridEvery>
+  <w:DisplayVerticalDrawingGridEvery>2</w:DisplayVerticalDrawingGridEvery>
+  <w:ValidateAgainstSchemas/>
+  <w:SaveIfXMLInvalid>false</w:SaveIfXMLInvalid>
+  <w:IgnoreMixedContent>false</w:IgnoreMixedContent>
+  <w:AlwaysShowPlaceholderText>false</w:AlwaysShowPlaceholderText>
+  <w:DoNotPromoteQF/>
+  <w:LidThemeOther>EN-GB</w:LidThemeOther>
+  <w:LidThemeAsian>X-NONE</w:LidThemeAsian>
+  <w:LidThemeComplexScript>X-NONE</w:LidThemeComplexScript>
+  <w:Compatibility>
+   <w:BreakWrappedTables/>
+   <w:SnapToGridInCell/>
+   <w:WrapTextWithPunct/>
+   <w:UseAsianBreakRules/>
+   <w:DontGrowAutofit/>
+   <w:SplitPgBreakAndParaMark/>
+   <w:EnableOpenTypeKerning/>
+   <w:DontFlipMirrorIndents/>
+   <w:OverrideTableStyleHps/>
+  </w:Compatibility>
+  <w:DoNotOptimizeForBrowser/>
+  <m:mathPr>
+   <m:mathFont m:val="Cambria Math"/>
+   <m:brkBin m:val="before"/>
+   <m:brkBinSub m:val="&#45;-"/>
+   <m:smallFrac m:val="off"/>
+   <m:dispDef/>
+   <m:lMargin m:val="0"/>
+   <m:rMargin m:val="0"/>
+   <m:defJc m:val="centerGroup"/>
+   <m:wrapIndent m:val="1440"/>
+   <m:intLim m:val="subSup"/>
+   <m:naryLim m:val="undOvr"/>
+  </m:mathPr></w:WordDocument>
+</xml><![endif]--><!--[if gte mso 9]><xml>
+ <w:LatentStyles DefLockedState="false" DefUnhideWhenUsed="false"
+  DefSemiHidden="false" DefQFormat="false" DefPriority="99"
+  LatentStyleCount="377">
+  <w:LsdException Locked="false" Priority="0" QFormat="true" Name="Normal"/>
+  <w:LsdException Locked="false" Priority="9" QFormat="true" Name="heading 1"/>
+  <w:LsdException Locked="false" Priority="9" SemiHidden="true"
+   UnhideWhenUsed="true" QFormat="true" Name="heading 2"/>
+  <w:LsdException Locked="false" Priority="9" SemiHidden="true"
+   UnhideWhenUsed="true" QFormat="true" Name="heading 3"/>
+  <w:LsdException Locked="false" Priority="9" SemiHidden="true"
+   UnhideWhenUsed="true" QFormat="true" Name="heading 4"/>
+  <w:LsdException Locked="false" Priority="9" SemiHidden="true"
+   UnhideWhenUsed="true" QFormat="true" Name="heading 5"/>
+  <w:LsdException Locked="false" Priority="9" SemiHidden="true"
+   UnhideWhenUsed="true" QFormat="true" Name="heading 6"/>
+  <w:LsdException Locked="false" Priority="9" SemiHidden="true"
+   UnhideWhenUsed="true" QFormat="true" Name="heading 7"/>
+  <w:LsdException Locked="false" Priority="9" SemiHidden="true"
+   UnhideWhenUsed="true" QFormat="true" Name="heading 8"/>
+  <w:LsdException Locked="false" Priority="9" SemiHidden="true"
+   UnhideWhenUsed="true" QFormat="true" Name="heading 9"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="index 1"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="index 2"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="index 3"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="index 4"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="index 5"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="index 6"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="index 7"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="index 8"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="index 9"/>
+  <w:LsdException Locked="false" Priority="39" SemiHidden="true"
+   UnhideWhenUsed="true" Name="toc 1"/>
+  <w:LsdException Locked="false" Priority="39" SemiHidden="true"
+   UnhideWhenUsed="true" Name="toc 2"/>
+  <w:LsdException Locked="false" Priority="39" SemiHidden="true"
+   UnhideWhenUsed="true" Name="toc 3"/>
+  <w:LsdException Locked="false" Priority="39" SemiHidden="true"
+   UnhideWhenUsed="true" Name="toc 4"/>
+  <w:LsdException Locked="false" Priority="39" SemiHidden="true"
+   UnhideWhenUsed="true" Name="toc 5"/>
+  <w:LsdException Locked="false" Priority="39" SemiHidden="true"
+   UnhideWhenUsed="true" Name="toc 6"/>
+  <w:LsdException Locked="false" Priority="39" SemiHidden="true"
+   UnhideWhenUsed="true" Name="toc 7"/>
+  <w:LsdException Locked="false" Priority="39" SemiHidden="true"
+   UnhideWhenUsed="true" Name="toc 8"/>
+  <w:LsdException Locked="false" Priority="39" SemiHidden="true"
+   UnhideWhenUsed="true" Name="toc 9"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Normal Indent"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="footnote text"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="annotation text"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="header"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="footer"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="index heading"/>
+  <w:LsdException Locked="false" Priority="35" SemiHidden="true"
+   UnhideWhenUsed="true" QFormat="true" Name="caption"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="table of figures"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="envelope address"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="envelope return"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="footnote reference"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="annotation reference"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="line number"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="page number"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="endnote reference"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="endnote text"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="table of authorities"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="macro"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="toa heading"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="List"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="List Bullet"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="List Number"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="List 2"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="List 3"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="List 4"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="List 5"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="List Bullet 2"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="List Bullet 3"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="List Bullet 4"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="List Bullet 5"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="List Number 2"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="List Number 3"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="List Number 4"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="List Number 5"/>
+  <w:LsdException Locked="false" Priority="10" QFormat="true" Name="Title"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Closing"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Signature"/>
+  <w:LsdException Locked="false" Priority="1" SemiHidden="true"
+   UnhideWhenUsed="true" Name="Default Paragraph Font"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Body Text"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Body Text Indent"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="List Continue"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="List Continue 2"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="List Continue 3"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="List Continue 4"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="List Continue 5"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Message Header"/>
+  <w:LsdException Locked="false" Priority="11" QFormat="true" Name="Subtitle"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Salutation"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Date"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Body Text First Indent"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Body Text First Indent 2"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Note Heading"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Body Text 2"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Body Text 3"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Body Text Indent 2"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Body Text Indent 3"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Block Text"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Hyperlink"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="FollowedHyperlink"/>
+  <w:LsdException Locked="false" Priority="22" QFormat="true" Name="Strong"/>
+  <w:LsdException Locked="false" Priority="20" QFormat="true" Name="Emphasis"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Document Map"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Plain Text"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="E-mail Signature"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="HTML Top of Form"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="HTML Bottom of Form"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Normal (Web)"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="HTML Acronym"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="HTML Address"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="HTML Cite"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="HTML Code"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="HTML Definition"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="HTML Keyboard"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="HTML Preformatted"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="HTML Sample"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="HTML Typewriter"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="HTML Variable"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Normal Table"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="annotation subject"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="No List"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Outline List 1"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Outline List 2"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Outline List 3"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table Simple 1"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table Simple 2"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table Simple 3"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table Classic 1"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table Classic 2"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table Classic 3"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table Classic 4"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table Colorful 1"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table Colorful 2"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table Colorful 3"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table Columns 1"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table Columns 2"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table Columns 3"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table Columns 4"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table Columns 5"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table Grid 1"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table Grid 2"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table Grid 3"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table Grid 4"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table Grid 5"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table Grid 6"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table Grid 7"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table Grid 8"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table List 1"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table List 2"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table List 3"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table List 4"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table List 5"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table List 6"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table List 7"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table List 8"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table 3D effects 1"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table 3D effects 2"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table 3D effects 3"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table Contemporary"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table Elegant"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table Professional"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table Subtle 1"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table Subtle 2"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table Web 1"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table Web 2"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table Web 3"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Balloon Text"/>
+  <w:LsdException Locked="false" Priority="39" Name="Table Grid"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table Theme"/>
+  <w:LsdException Locked="false" SemiHidden="true" Name="Placeholder Text"/>
+  <w:LsdException Locked="false" Priority="1" QFormat="true" Name="No Spacing"/>
+  <w:LsdException Locked="false" Priority="60" Name="Light Shading"/>
+  <w:LsdException Locked="false" Priority="61" Name="Light List"/>
+  <w:LsdException Locked="false" Priority="62" Name="Light Grid"/>
+  <w:LsdException Locked="false" Priority="63" Name="Medium Shading 1"/>
+  <w:LsdException Locked="false" Priority="64" Name="Medium Shading 2"/>
+  <w:LsdException Locked="false" Priority="65" Name="Medium List 1"/>
+  <w:LsdException Locked="false" Priority="66" Name="Medium List 2"/>
+  <w:LsdException Locked="false" Priority="67" Name="Medium Grid 1"/>
+  <w:LsdException Locked="false" Priority="68" Name="Medium Grid 2"/>
+  <w:LsdException Locked="false" Priority="69" Name="Medium Grid 3"/>
+  <w:LsdException Locked="false" Priority="70" Name="Dark List"/>
+  <w:LsdException Locked="false" Priority="71" Name="Colorful Shading"/>
+  <w:LsdException Locked="false" Priority="72" Name="Colorful List"/>
+  <w:LsdException Locked="false" Priority="73" Name="Colorful Grid"/>
+  <w:LsdException Locked="false" Priority="60" Name="Light Shading Accent 1"/>
+  <w:LsdException Locked="false" Priority="61" Name="Light List Accent 1"/>
+  <w:LsdException Locked="false" Priority="62" Name="Light Grid Accent 1"/>
+  <w:LsdException Locked="false" Priority="63" Name="Medium Shading 1 Accent 1"/>
+  <w:LsdException Locked="false" Priority="64" Name="Medium Shading 2 Accent 1"/>
+  <w:LsdException Locked="false" Priority="65" Name="Medium List 1 Accent 1"/>
+  <w:LsdException Locked="false" SemiHidden="true" Name="Revision"/>
+  <w:LsdException Locked="false" Priority="34" QFormat="true"
+   Name="List Paragraph"/>
+  <w:LsdException Locked="false" Priority="29" QFormat="true" Name="Quote"/>
+  <w:LsdException Locked="false" Priority="30" QFormat="true"
+   Name="Intense Quote"/>
+  <w:LsdException Locked="false" Priority="66" Name="Medium List 2 Accent 1"/>
+  <w:LsdException Locked="false" Priority="67" Name="Medium Grid 1 Accent 1"/>
+  <w:LsdException Locked="false" Priority="68" Name="Medium Grid 2 Accent 1"/>
+  <w:LsdException Locked="false" Priority="69" Name="Medium Grid 3 Accent 1"/>
+  <w:LsdException Locked="false" Priority="70" Name="Dark List Accent 1"/>
+  <w:LsdException Locked="false" Priority="71" Name="Colorful Shading Accent 1"/>
+  <w:LsdException Locked="false" Priority="72" Name="Colorful List Accent 1"/>
+  <w:LsdException Locked="false" Priority="73" Name="Colorful Grid Accent 1"/>
+  <w:LsdException Locked="false" Priority="60" Name="Light Shading Accent 2"/>
+  <w:LsdException Locked="false" Priority="61" Name="Light List Accent 2"/>
+  <w:LsdException Locked="false" Priority="62" Name="Light Grid Accent 2"/>
+  <w:LsdException Locked="false" Priority="63" Name="Medium Shading 1 Accent 2"/>
+  <w:LsdException Locked="false" Priority="64" Name="Medium Shading 2 Accent 2"/>
+  <w:LsdException Locked="false" Priority="65" Name="Medium List 1 Accent 2"/>
+  <w:LsdException Locked="false" Priority="66" Name="Medium List 2 Accent 2"/>
+  <w:LsdException Locked="false" Priority="67" Name="Medium Grid 1 Accent 2"/>
+  <w:LsdException Locked="false" Priority="68" Name="Medium Grid 2 Accent 2"/>
+  <w:LsdException Locked="false" Priority="69" Name="Medium Grid 3 Accent 2"/>
+  <w:LsdException Locked="false" Priority="70" Name="Dark List Accent 2"/>
+  <w:LsdException Locked="false" Priority="71" Name="Colorful Shading Accent 2"/>
+  <w:LsdException Locked="false" Priority="72" Name="Colorful List Accent 2"/>
+  <w:LsdException Locked="false" Priority="73" Name="Colorful Grid Accent 2"/>
+  <w:LsdException Locked="false" Priority="60" Name="Light Shading Accent 3"/>
+  <w:LsdException Locked="false" Priority="61" Name="Light List Accent 3"/>
+  <w:LsdException Locked="false" Priority="62" Name="Light Grid Accent 3"/>
+  <w:LsdException Locked="false" Priority="63" Name="Medium Shading 1 Accent 3"/>
+  <w:LsdException Locked="false" Priority="64" Name="Medium Shading 2 Accent 3"/>
+  <w:LsdException Locked="false" Priority="65" Name="Medium List 1 Accent 3"/>
+  <w:LsdException Locked="false" Priority="66" Name="Medium List 2 Accent 3"/>
+  <w:LsdException Locked="false" Priority="67" Name="Medium Grid 1 Accent 3"/>
+  <w:LsdException Locked="false" Priority="68" Name="Medium Grid 2 Accent 3"/>
+  <w:LsdException Locked="false" Priority="69" Name="Medium Grid 3 Accent 3"/>
+  <w:LsdException Locked="false" Priority="70" Name="Dark List Accent 3"/>
+  <w:LsdException Locked="false" Priority="71" Name="Colorful Shading Accent 3"/>
+  <w:LsdException Locked="false" Priority="72" Name="Colorful List Accent 3"/>
+  <w:LsdException Locked="false" Priority="73" Name="Colorful Grid Accent 3"/>
+  <w:LsdException Locked="false" Priority="60" Name="Light Shading Accent 4"/>
+  <w:LsdException Locked="false" Priority="61" Name="Light List Accent 4"/>
+  <w:LsdException Locked="false" Priority="62" Name="Light Grid Accent 4"/>
+  <w:LsdException Locked="false" Priority="63" Name="Medium Shading 1 Accent 4"/>
+  <w:LsdException Locked="false" Priority="64" Name="Medium Shading 2 Accent 4"/>
+  <w:LsdException Locked="false" Priority="65" Name="Medium List 1 Accent 4"/>
+  <w:LsdException Locked="false" Priority="66" Name="Medium List 2 Accent 4"/>
+  <w:LsdException Locked="false" Priority="67" Name="Medium Grid 1 Accent 4"/>
+  <w:LsdException Locked="false" Priority="68" Name="Medium Grid 2 Accent 4"/>
+  <w:LsdException Locked="false" Priority="69" Name="Medium Grid 3 Accent 4"/>
+  <w:LsdException Locked="false" Priority="70" Name="Dark List Accent 4"/>
+  <w:LsdException Locked="false" Priority="71" Name="Colorful Shading Accent 4"/>
+  <w:LsdException Locked="false" Priority="72" Name="Colorful List Accent 4"/>
+  <w:LsdException Locked="false" Priority="73" Name="Colorful Grid Accent 4"/>
+  <w:LsdException Locked="false" Priority="60" Name="Light Shading Accent 5"/>
+  <w:LsdException Locked="false" Priority="61" Name="Light List Accent 5"/>
+  <w:LsdException Locked="false" Priority="62" Name="Light Grid Accent 5"/>
+  <w:LsdException Locked="false" Priority="63" Name="Medium Shading 1 Accent 5"/>
+  <w:LsdException Locked="false" Priority="64" Name="Medium Shading 2 Accent 5"/>
+  <w:LsdException Locked="false" Priority="65" Name="Medium List 1 Accent 5"/>
+  <w:LsdException Locked="false" Priority="66" Name="Medium List 2 Accent 5"/>
+  <w:LsdException Locked="false" Priority="67" Name="Medium Grid 1 Accent 5"/>
+  <w:LsdException Locked="false" Priority="68" Name="Medium Grid 2 Accent 5"/>
+  <w:LsdException Locked="false" Priority="69" Name="Medium Grid 3 Accent 5"/>
+  <w:LsdException Locked="false" Priority="70" Name="Dark List Accent 5"/>
+  <w:LsdException Locked="false" Priority="71" Name="Colorful Shading Accent 5"/>
+  <w:LsdException Locked="false" Priority="72" Name="Colorful List Accent 5"/>
+  <w:LsdException Locked="false" Priority="73" Name="Colorful Grid Accent 5"/>
+  <w:LsdException Locked="false" Priority="60" Name="Light Shading Accent 6"/>
+  <w:LsdException Locked="false" Priority="61" Name="Light List Accent 6"/>
+  <w:LsdException Locked="false" Priority="62" Name="Light Grid Accent 6"/>
+  <w:LsdException Locked="false" Priority="63" Name="Medium Shading 1 Accent 6"/>
+  <w:LsdException Locked="false" Priority="64" Name="Medium Shading 2 Accent 6"/>
+  <w:LsdException Locked="false" Priority="65" Name="Medium List 1 Accent 6"/>
+  <w:LsdException Locked="false" Priority="66" Name="Medium List 2 Accent 6"/>
+  <w:LsdException Locked="false" Priority="67" Name="Medium Grid 1 Accent 6"/>
+  <w:LsdException Locked="false" Priority="68" Name="Medium Grid 2 Accent 6"/>
+  <w:LsdException Locked="false" Priority="69" Name="Medium Grid 3 Accent 6"/>
+  <w:LsdException Locked="false" Priority="70" Name="Dark List Accent 6"/>
+  <w:LsdException Locked="false" Priority="71" Name="Colorful Shading Accent 6"/>
+  <w:LsdException Locked="false" Priority="72" Name="Colorful List Accent 6"/>
+  <w:LsdException Locked="false" Priority="73" Name="Colorful Grid Accent 6"/>
+  <w:LsdException Locked="false" Priority="19" QFormat="true"
+   Name="Subtle Emphasis"/>
+  <w:LsdException Locked="false" Priority="21" QFormat="true"
+   Name="Intense Emphasis"/>
+  <w:LsdException Locked="false" Priority="31" QFormat="true"
+   Name="Subtle Reference"/>
+  <w:LsdException Locked="false" Priority="32" QFormat="true"
+   Name="Intense Reference"/>
+  <w:LsdException Locked="false" Priority="33" QFormat="true" Name="Book Title"/>
+  <w:LsdException Locked="false" Priority="37" SemiHidden="true"
+   UnhideWhenUsed="true" Name="Bibliography"/>
+  <w:LsdException Locked="false" Priority="39" SemiHidden="true"
+   UnhideWhenUsed="true" QFormat="true" Name="TOC Heading"/>
+  <w:LsdException Locked="false" Priority="41" Name="Plain Table 1"/>
+  <w:LsdException Locked="false" Priority="42" Name="Plain Table 2"/>
+  <w:LsdException Locked="false" Priority="43" Name="Plain Table 3"/>
+  <w:LsdException Locked="false" Priority="44" Name="Plain Table 4"/>
+  <w:LsdException Locked="false" Priority="45" Name="Plain Table 5"/>
+  <w:LsdException Locked="false" Priority="40" Name="Grid Table Light"/>
+  <w:LsdException Locked="false" Priority="46" Name="Grid Table 1 Light"/>
+  <w:LsdException Locked="false" Priority="47" Name="Grid Table 2"/>
+  <w:LsdException Locked="false" Priority="48" Name="Grid Table 3"/>
+  <w:LsdException Locked="false" Priority="49" Name="Grid Table 4"/>
+  <w:LsdException Locked="false" Priority="50" Name="Grid Table 5 Dark"/>
+  <w:LsdException Locked="false" Priority="51" Name="Grid Table 6 Colorful"/>
+  <w:LsdException Locked="false" Priority="52" Name="Grid Table 7 Colorful"/>
+  <w:LsdException Locked="false" Priority="46"
+   Name="Grid Table 1 Light Accent 1"/>
+  <w:LsdException Locked="false" Priority="47" Name="Grid Table 2 Accent 1"/>
+  <w:LsdException Locked="false" Priority="48" Name="Grid Table 3 Accent 1"/>
+  <w:LsdException Locked="false" Priority="49" Name="Grid Table 4 Accent 1"/>
+  <w:LsdException Locked="false" Priority="50" Name="Grid Table 5 Dark Accent 1"/>
+  <w:LsdException Locked="false" Priority="51"
+   Name="Grid Table 6 Colorful Accent 1"/>
+  <w:LsdException Locked="false" Priority="52"
+   Name="Grid Table 7 Colorful Accent 1"/>
+  <w:LsdException Locked="false" Priority="46"
+   Name="Grid Table 1 Light Accent 2"/>
+  <w:LsdException Locked="false" Priority="47" Name="Grid Table 2 Accent 2"/>
+  <w:LsdException Locked="false" Priority="48" Name="Grid Table 3 Accent 2"/>
+  <w:LsdException Locked="false" Priority="49" Name="Grid Table 4 Accent 2"/>
+  <w:LsdException Locked="false" Priority="50" Name="Grid Table 5 Dark Accent 2"/>
+  <w:LsdException Locked="false" Priority="51"
+   Name="Grid Table 6 Colorful Accent 2"/>
+  <w:LsdException Locked="false" Priority="52"
+   Name="Grid Table 7 Colorful Accent 2"/>
+  <w:LsdException Locked="false" Priority="46"
+   Name="Grid Table 1 Light Accent 3"/>
+  <w:LsdException Locked="false" Priority="47" Name="Grid Table 2 Accent 3"/>
+  <w:LsdException Locked="false" Priority="48" Name="Grid Table 3 Accent 3"/>
+  <w:LsdException Locked="false" Priority="49" Name="Grid Table 4 Accent 3"/>
+  <w:LsdException Locked="false" Priority="50" Name="Grid Table 5 Dark Accent 3"/>
+  <w:LsdException Locked="false" Priority="51"
+   Name="Grid Table 6 Colorful Accent 3"/>
+  <w:LsdException Locked="false" Priority="52"
+   Name="Grid Table 7 Colorful Accent 3"/>
+  <w:LsdException Locked="false" Priority="46"
+   Name="Grid Table 1 Light Accent 4"/>
+  <w:LsdException Locked="false" Priority="47" Name="Grid Table 2 Accent 4"/>
+  <w:LsdException Locked="false" Priority="48" Name="Grid Table 3 Accent 4"/>
+  <w:LsdException Locked="false" Priority="49" Name="Grid Table 4 Accent 4"/>
+  <w:LsdException Locked="false" Priority="50" Name="Grid Table 5 Dark Accent 4"/>
+  <w:LsdException Locked="false" Priority="51"
+   Name="Grid Table 6 Colorful Accent 4"/>
+  <w:LsdException Locked="false" Priority="52"
+   Name="Grid Table 7 Colorful Accent 4"/>
+  <w:LsdException Locked="false" Priority="46"
+   Name="Grid Table 1 Light Accent 5"/>
+  <w:LsdException Locked="false" Priority="47" Name="Grid Table 2 Accent 5"/>
+  <w:LsdException Locked="false" Priority="48" Name="Grid Table 3 Accent 5"/>
+  <w:LsdException Locked="false" Priority="49" Name="Grid Table 4 Accent 5"/>
+  <w:LsdException Locked="false" Priority="50" Name="Grid Table 5 Dark Accent 5"/>
+  <w:LsdException Locked="false" Priority="51"
+   Name="Grid Table 6 Colorful Accent 5"/>
+  <w:LsdException Locked="false" Priority="52"
+   Name="Grid Table 7 Colorful Accent 5"/>
+  <w:LsdException Locked="false" Priority="46"
+   Name="Grid Table 1 Light Accent 6"/>
+  <w:LsdException Locked="false" Priority="47" Name="Grid Table 2 Accent 6"/>
+  <w:LsdException Locked="false" Priority="48" Name="Grid Table 3 Accent 6"/>
+  <w:LsdException Locked="false" Priority="49" Name="Grid Table 4 Accent 6"/>
+  <w:LsdException Locked="false" Priority="50" Name="Grid Table 5 Dark Accent 6"/>
+  <w:LsdException Locked="false" Priority="51"
+   Name="Grid Table 6 Colorful Accent 6"/>
+  <w:LsdException Locked="false" Priority="52"
+   Name="Grid Table 7 Colorful Accent 6"/>
+  <w:LsdException Locked="false" Priority="46" Name="List Table 1 Light"/>
+  <w:LsdException Locked="false" Priority="47" Name="List Table 2"/>
+  <w:LsdException Locked="false" Priority="48" Name="List Table 3"/>
+  <w:LsdException Locked="false" Priority="49" Name="List Table 4"/>
+  <w:LsdException Locked="false" Priority="50" Name="List Table 5 Dark"/>
+  <w:LsdException Locked="false" Priority="51" Name="List Table 6 Colorful"/>
+  <w:LsdException Locked="false" Priority="52" Name="List Table 7 Colorful"/>
+  <w:LsdException Locked="false" Priority="46"
+   Name="List Table 1 Light Accent 1"/>
+  <w:LsdException Locked="false" Priority="47" Name="List Table 2 Accent 1"/>
+  <w:LsdException Locked="false" Priority="48" Name="List Table 3 Accent 1"/>
+  <w:LsdException Locked="false" Priority="49" Name="List Table 4 Accent 1"/>
+  <w:LsdException Locked="false" Priority="50" Name="List Table 5 Dark Accent 1"/>
+  <w:LsdException Locked="false" Priority="51"
+   Name="List Table 6 Colorful Accent 1"/>
+  <w:LsdException Locked="false" Priority="52"
+   Name="List Table 7 Colorful Accent 1"/>
+  <w:LsdException Locked="false" Priority="46"
+   Name="List Table 1 Light Accent 2"/>
+  <w:LsdException Locked="false" Priority="47" Name="List Table 2 Accent 2"/>
+  <w:LsdException Locked="false" Priority="48" Name="List Table 3 Accent 2"/>
+  <w:LsdException Locked="false" Priority="49" Name="List Table 4 Accent 2"/>
+  <w:LsdException Locked="false" Priority="50" Name="List Table 5 Dark Accent 2"/>
+  <w:LsdException Locked="false" Priority="51"
+   Name="List Table 6 Colorful Accent 2"/>
+  <w:LsdException Locked="false" Priority="52"
+   Name="List Table 7 Colorful Accent 2"/>
+  <w:LsdException Locked="false" Priority="46"
+   Name="List Table 1 Light Accent 3"/>
+  <w:LsdException Locked="false" Priority="47" Name="List Table 2 Accent 3"/>
+  <w:LsdException Locked="false" Priority="48" Name="List Table 3 Accent 3"/>
+  <w:LsdException Locked="false" Priority="49" Name="List Table 4 Accent 3"/>
+  <w:LsdException Locked="false" Priority="50" Name="List Table 5 Dark Accent 3"/>
+  <w:LsdException Locked="false" Priority="51"
+   Name="List Table 6 Colorful Accent 3"/>
+  <w:LsdException Locked="false" Priority="52"
+   Name="List Table 7 Colorful Accent 3"/>
+  <w:LsdException Locked="false" Priority="46"
+   Name="List Table 1 Light Accent 4"/>
+  <w:LsdException Locked="false" Priority="47" Name="List Table 2 Accent 4"/>
+  <w:LsdException Locked="false" Priority="48" Name="List Table 3 Accent 4"/>
+  <w:LsdException Locked="false" Priority="49" Name="List Table 4 Accent 4"/>
+  <w:LsdException Locked="false" Priority="50" Name="List Table 5 Dark Accent 4"/>
+  <w:LsdException Locked="false" Priority="51"
+   Name="List Table 6 Colorful Accent 4"/>
+  <w:LsdException Locked="false" Priority="52"
+   Name="List Table 7 Colorful Accent 4"/>
+  <w:LsdException Locked="false" Priority="46"
+   Name="List Table 1 Light Accent 5"/>
+  <w:LsdException Locked="false" Priority="47" Name="List Table 2 Accent 5"/>
+  <w:LsdException Locked="false" Priority="48" Name="List Table 3 Accent 5"/>
+  <w:LsdException Locked="false" Priority="49" Name="List Table 4 Accent 5"/>
+  <w:LsdException Locked="false" Priority="50" Name="List Table 5 Dark Accent 5"/>
+  <w:LsdException Locked="false" Priority="51"
+   Name="List Table 6 Colorful Accent 5"/>
+  <w:LsdException Locked="false" Priority="52"
+   Name="List Table 7 Colorful Accent 5"/>
+  <w:LsdException Locked="false" Priority="46"
+   Name="List Table 1 Light Accent 6"/>
+  <w:LsdException Locked="false" Priority="47" Name="List Table 2 Accent 6"/>
+  <w:LsdException Locked="false" Priority="48" Name="List Table 3 Accent 6"/>
+  <w:LsdException Locked="false" Priority="49" Name="List Table 4 Accent 6"/>
+  <w:LsdException Locked="false" Priority="50" Name="List Table 5 Dark Accent 6"/>
+  <w:LsdException Locked="false" Priority="51"
+   Name="List Table 6 Colorful Accent 6"/>
+  <w:LsdException Locked="false" Priority="52"
+   Name="List Table 7 Colorful Accent 6"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Mention"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Smart Hyperlink"/>
+ </w:LatentStyles>
+</xml><![endif]-->
+<style>
+<!--
+ /* Font Definitions */
+ @font-face
+	{font-family:"Cambria Math";
+	panose-1:2 4 5 3 5 4 6 3 2 4;
+	mso-font-charset:0;
+	mso-generic-font-family:roman;
+	mso-font-pitch:variable;
+	mso-font-signature:3 0 0 0 1 0;}
+@font-face
+	{font-family:Calibri;
+	panose-1:2 15 5 2 2 2 4 3 2 4;
+	mso-font-charset:0;
+	mso-generic-font-family:swiss;
+	mso-font-pitch:variable;
+	mso-font-signature:-536859905 -1073732485 9 0 511 0;}
+ /* Style Definitions */
+ p.MsoNormal, li.MsoNormal, div.MsoNormal
+	{mso-style-unhide:no;
+	mso-style-qformat:yes;
+	mso-style-parent:"";
+	margin:0cm;
+	margin-bottom:.0001pt;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Calibri",sans-serif;
+	mso-ascii-font-family:Calibri;
+	mso-ascii-theme-font:minor-latin;
+	mso-fareast-font-family:Calibri;
+	mso-fareast-theme-font:minor-latin;
+	mso-hansi-font-family:Calibri;
+	mso-hansi-theme-font:minor-latin;
+	mso-bidi-font-family:"Times New Roman";
+	mso-bidi-theme-font:minor-bidi;
+	mso-ansi-language:EN-GB;
+	mso-fareast-language:EN-US;}
+span.SpellE
+	{mso-style-name:"";
+	mso-spl-e:yes;}
+.MsoChpDefault
+	{mso-style-type:export-only;
+	mso-default-props:yes;
+	font-family:"Calibri",sans-serif;
+	mso-ascii-font-family:Calibri;
+	mso-ascii-theme-font:minor-latin;
+	mso-fareast-font-family:Calibri;
+	mso-fareast-theme-font:minor-latin;
+	mso-hansi-font-family:Calibri;
+	mso-hansi-theme-font:minor-latin;
+	mso-bidi-font-family:"Times New Roman";
+	mso-bidi-theme-font:minor-bidi;
+	mso-ansi-language:EN-GB;
+	mso-fareast-language:EN-US;}
+@page WordSection1
+	{size:595.0pt 841.0pt;
+	margin:72.0pt 72.0pt 72.0pt 72.0pt;
+	mso-header-margin:35.4pt;
+	mso-footer-margin:35.4pt;
+	mso-paper-source:0;}
+div.WordSection1
+	{page:WordSection1;}
+-->
+</style>
+<!--[if gte mso 10]>
+<style>
+ /* Style Definitions */
+ table.MsoNormalTable
+	{mso-style-name:"Table Normal";
+	mso-tstyle-rowband-size:0;
+	mso-tstyle-colband-size:0;
+	mso-style-noshow:yes;
+	mso-style-priority:99;
+	mso-style-parent:"";
+	mso-padding-alt:0cm 5.4pt 0cm 5.4pt;
+	mso-para-margin:0cm;
+	mso-para-margin-bottom:.0001pt;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Calibri",sans-serif;
+	mso-ascii-font-family:Calibri;
+	mso-ascii-theme-font:minor-latin;
+	mso-hansi-font-family:Calibri;
+	mso-hansi-theme-font:minor-latin;
+	mso-bidi-font-family:"Times New Roman";
+	mso-bidi-theme-font:minor-bidi;
+	mso-ansi-language:EN-GB;
+	mso-fareast-language:EN-US;}
+table.MsoTableGrid
+	{mso-style-name:"Table Grid";
+	mso-tstyle-rowband-size:0;
+	mso-tstyle-colband-size:0;
+	mso-style-priority:39;
+	mso-style-unhide:no;
+	border:solid windowtext 1.0pt;
+	mso-border-alt:solid windowtext .5pt;
+	mso-padding-alt:0cm 5.4pt 0cm 5.4pt;
+	mso-border-insideh:.5pt solid windowtext;
+	mso-border-insidev:.5pt solid windowtext;
+	mso-para-margin:0cm;
+	mso-para-margin-bottom:.0001pt;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Calibri",sans-serif;
+	mso-ascii-font-family:Calibri;
+	mso-ascii-theme-font:minor-latin;
+	mso-hansi-font-family:Calibri;
+	mso-hansi-theme-font:minor-latin;
+	mso-bidi-font-family:"Times New Roman";
+	mso-bidi-theme-font:minor-bidi;
+	mso-ansi-language:EN-GB;
+	mso-fareast-language:EN-US;}
+table.MsoTable15Grid1LightAccent1
+	{mso-style-name:"Grid Table 1 Light - Accent 1";
+	mso-tstyle-rowband-size:1;
+	mso-tstyle-colband-size:1;
+	mso-style-priority:46;
+	mso-style-unhide:no;
+	border:solid #B4C6E7 1.0pt;
+	mso-border-themecolor:accent1;
+	mso-border-themetint:102;
+	mso-border-alt:solid #B4C6E7 .5pt;
+	mso-border-themecolor:accent1;
+	mso-border-themetint:102;
+	mso-padding-alt:0cm 5.4pt 0cm 5.4pt;
+	mso-border-insideh:.5pt solid #B4C6E7;
+	mso-border-insideh-themecolor:accent1;
+	mso-border-insideh-themetint:102;
+	mso-border-insidev:.5pt solid #B4C6E7;
+	mso-border-insidev-themecolor:accent1;
+	mso-border-insidev-themetint:102;
+	mso-para-margin:0cm;
+	mso-para-margin-bottom:.0001pt;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Calibri",sans-serif;
+	mso-ascii-font-family:Calibri;
+	mso-ascii-theme-font:minor-latin;
+	mso-hansi-font-family:Calibri;
+	mso-hansi-theme-font:minor-latin;
+	mso-bidi-font-family:"Times New Roman";
+	mso-bidi-theme-font:minor-bidi;
+	mso-ansi-language:EN-GB;
+	mso-fareast-language:EN-US;}
+table.MsoTable15Grid1LightAccent1FirstRow
+	{mso-style-name:"Grid Table 1 Light - Accent 1";
+	mso-table-condition:first-row;
+	mso-style-priority:46;
+	mso-style-unhide:no;
+	mso-tstyle-border-bottom:1.5pt solid #8EAADB;
+	mso-tstyle-border-bottom-themecolor:accent1;
+	mso-tstyle-border-bottom-themetint:153;
+	mso-ansi-font-weight:bold;
+	mso-bidi-font-weight:bold;}
+table.MsoTable15Grid1LightAccent1LastRow
+	{mso-style-name:"Grid Table 1 Light - Accent 1";
+	mso-table-condition:last-row;
+	mso-style-priority:46;
+	mso-style-unhide:no;
+	mso-tstyle-border-top:.75pt double #8EAADB;
+	mso-tstyle-border-top-themecolor:accent1;
+	mso-tstyle-border-top-themetint:153;
+	mso-ansi-font-weight:bold;
+	mso-bidi-font-weight:bold;}
+table.MsoTable15Grid1LightAccent1FirstCol
+	{mso-style-name:"Grid Table 1 Light - Accent 1";
+	mso-table-condition:first-column;
+	mso-style-priority:46;
+	mso-style-unhide:no;
+	mso-ansi-font-weight:bold;
+	mso-bidi-font-weight:bold;}
+table.MsoTable15Grid1LightAccent1LastCol
+	{mso-style-name:"Grid Table 1 Light - Accent 1";
+	mso-table-condition:last-column;
+	mso-style-priority:46;
+	mso-style-unhide:no;
+	mso-ansi-font-weight:bold;
+	mso-bidi-font-weight:bold;}
+table.MsoTable15Grid2Accent1
+	{mso-style-name:"Grid Table 2 - Accent 1";
+	mso-tstyle-rowband-size:1;
+	mso-tstyle-colband-size:1;
+	mso-style-priority:47;
+	mso-style-unhide:no;
+	border-top:solid #8EAADB 1.0pt;
+	mso-border-top-themecolor:accent1;
+	mso-border-top-themetint:153;
+	border-left:none;
+	border-bottom:solid #8EAADB 1.0pt;
+	mso-border-bottom-themecolor:accent1;
+	mso-border-bottom-themetint:153;
+	border-right:none;
+	mso-border-top-alt:solid #8EAADB .25pt;
+	mso-border-top-themecolor:accent1;
+	mso-border-top-themetint:153;
+	mso-border-bottom-alt:solid #8EAADB .25pt;
+	mso-border-bottom-themecolor:accent1;
+	mso-border-bottom-themetint:153;
+	mso-padding-alt:0cm 5.4pt 0cm 5.4pt;
+	mso-border-insideh:.25pt solid #8EAADB;
+	mso-border-insideh-themecolor:accent1;
+	mso-border-insideh-themetint:153;
+	mso-border-insidev:.25pt solid #8EAADB;
+	mso-border-insidev-themecolor:accent1;
+	mso-border-insidev-themetint:153;
+	mso-para-margin:0cm;
+	mso-para-margin-bottom:.0001pt;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Calibri",sans-serif;
+	mso-ascii-font-family:Calibri;
+	mso-ascii-theme-font:minor-latin;
+	mso-hansi-font-family:Calibri;
+	mso-hansi-theme-font:minor-latin;
+	mso-bidi-font-family:"Times New Roman";
+	mso-bidi-theme-font:minor-bidi;
+	mso-ansi-language:EN-GB;
+	mso-fareast-language:EN-US;}
+table.MsoTable15Grid2Accent1FirstRow
+	{mso-style-name:"Grid Table 2 - Accent 1";
+	mso-table-condition:first-row;
+	mso-style-priority:47;
+	mso-style-unhide:no;
+	mso-tstyle-shading:white;
+	mso-tstyle-shading-themecolor:background1;
+	mso-tstyle-border-top:cell-none;
+	mso-tstyle-border-bottom:1.5pt solid #8EAADB;
+	mso-tstyle-border-bottom-themecolor:accent1;
+	mso-tstyle-border-bottom-themetint:153;
+	mso-tstyle-border-insideh:cell-none;
+	mso-tstyle-border-insidev:cell-none;
+	mso-ansi-font-weight:bold;
+	mso-bidi-font-weight:bold;}
+table.MsoTable15Grid2Accent1LastRow
+	{mso-style-name:"Grid Table 2 - Accent 1";
+	mso-table-condition:last-row;
+	mso-style-priority:47;
+	mso-style-unhide:no;
+	mso-tstyle-shading:white;
+	mso-tstyle-shading-themecolor:background1;
+	mso-tstyle-border-top:.75pt double #8EAADB;
+	mso-tstyle-border-top-themecolor:accent1;
+	mso-tstyle-border-top-themetint:153;
+	mso-tstyle-border-bottom:cell-none;
+	mso-tstyle-border-insideh:cell-none;
+	mso-tstyle-border-insidev:cell-none;
+	mso-ansi-font-weight:bold;
+	mso-bidi-font-weight:bold;}
+table.MsoTable15Grid2Accent1FirstCol
+	{mso-style-name:"Grid Table 2 - Accent 1";
+	mso-table-condition:first-column;
+	mso-style-priority:47;
+	mso-style-unhide:no;
+	mso-ansi-font-weight:bold;
+	mso-bidi-font-weight:bold;}
+table.MsoTable15Grid2Accent1LastCol
+	{mso-style-name:"Grid Table 2 - Accent 1";
+	mso-table-condition:last-column;
+	mso-style-priority:47;
+	mso-style-unhide:no;
+	mso-ansi-font-weight:bold;
+	mso-bidi-font-weight:bold;}
+table.MsoTable15Grid2Accent1OddColumn
+	{mso-style-name:"Grid Table 2 - Accent 1";
+	mso-table-condition:odd-column;
+	mso-style-priority:47;
+	mso-style-unhide:no;
+	mso-tstyle-shading:#D9E2F3;
+	mso-tstyle-shading-themecolor:accent1;
+	mso-tstyle-shading-themetint:51;}
+table.MsoTable15Grid2Accent1OddRow
+	{mso-style-name:"Grid Table 2 - Accent 1";
+	mso-table-condition:odd-row;
+	mso-style-priority:47;
+	mso-style-unhide:no;
+	mso-tstyle-shading:#D9E2F3;
+	mso-tstyle-shading-themecolor:accent1;
+	mso-tstyle-shading-themetint:51;}
+table.MsoTable15Grid4Accent1
+	{mso-style-name:"Grid Table 4 - Accent 1";
+	mso-tstyle-rowband-size:1;
+	mso-tstyle-colband-size:1;
+	mso-style-priority:49;
+	mso-style-unhide:no;
+	border:solid #8EAADB 1.0pt;
+	mso-border-themecolor:accent1;
+	mso-border-themetint:153;
+	mso-border-alt:solid #8EAADB .5pt;
+	mso-border-themecolor:accent1;
+	mso-border-themetint:153;
+	mso-padding-alt:0cm 5.4pt 0cm 5.4pt;
+	mso-border-insideh:.5pt solid #8EAADB;
+	mso-border-insideh-themecolor:accent1;
+	mso-border-insideh-themetint:153;
+	mso-border-insidev:.5pt solid #8EAADB;
+	mso-border-insidev-themecolor:accent1;
+	mso-border-insidev-themetint:153;
+	mso-para-margin:0cm;
+	mso-para-margin-bottom:.0001pt;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Calibri",sans-serif;
+	mso-ascii-font-family:Calibri;
+	mso-ascii-theme-font:minor-latin;
+	mso-hansi-font-family:Calibri;
+	mso-hansi-theme-font:minor-latin;
+	mso-bidi-font-family:"Times New Roman";
+	mso-bidi-theme-font:minor-bidi;
+	mso-ansi-language:EN-GB;
+	mso-fareast-language:EN-US;}
+table.MsoTable15Grid4Accent1FirstRow
+	{mso-style-name:"Grid Table 4 - Accent 1";
+	mso-table-condition:first-row;
+	mso-style-priority:49;
+	mso-style-unhide:no;
+	mso-tstyle-shading:#4472C4;
+	mso-tstyle-shading-themecolor:accent1;
+	mso-tstyle-border-top:.5pt solid #4472C4;
+	mso-tstyle-border-top-themecolor:accent1;
+	mso-tstyle-border-left:.5pt solid #4472C4;
+	mso-tstyle-border-left-themecolor:accent1;
+	mso-tstyle-border-bottom:.5pt solid #4472C4;
+	mso-tstyle-border-bottom-themecolor:accent1;
+	mso-tstyle-border-right:.5pt solid #4472C4;
+	mso-tstyle-border-right-themecolor:accent1;
+	mso-tstyle-border-insideh:cell-none;
+	mso-tstyle-border-insidev:cell-none;
+	color:white;
+	mso-themecolor:background1;
+	mso-ansi-font-weight:bold;
+	mso-bidi-font-weight:bold;}
+table.MsoTable15Grid4Accent1LastRow
+	{mso-style-name:"Grid Table 4 - Accent 1";
+	mso-table-condition:last-row;
+	mso-style-priority:49;
+	mso-style-unhide:no;
+	mso-tstyle-border-top:1.5pt double #4472C4;
+	mso-tstyle-border-top-themecolor:accent1;
+	mso-ansi-font-weight:bold;
+	mso-bidi-font-weight:bold;}
+table.MsoTable15Grid4Accent1FirstCol
+	{mso-style-name:"Grid Table 4 - Accent 1";
+	mso-table-condition:first-column;
+	mso-style-priority:49;
+	mso-style-unhide:no;
+	mso-ansi-font-weight:bold;
+	mso-bidi-font-weight:bold;}
+table.MsoTable15Grid4Accent1LastCol
+	{mso-style-name:"Grid Table 4 - Accent 1";
+	mso-table-condition:last-column;
+	mso-style-priority:49;
+	mso-style-unhide:no;
+	mso-ansi-font-weight:bold;
+	mso-bidi-font-weight:bold;}
+table.MsoTable15Grid4Accent1OddColumn
+	{mso-style-name:"Grid Table 4 - Accent 1";
+	mso-table-condition:odd-column;
+	mso-style-priority:49;
+	mso-style-unhide:no;
+	mso-tstyle-shading:#D9E2F3;
+	mso-tstyle-shading-themecolor:accent1;
+	mso-tstyle-shading-themetint:51;}
+table.MsoTable15Grid4Accent1OddRow
+	{mso-style-name:"Grid Table 4 - Accent 1";
+	mso-table-condition:odd-row;
+	mso-style-priority:49;
+	mso-style-unhide:no;
+	mso-tstyle-shading:#D9E2F3;
+	mso-tstyle-shading-themecolor:accent1;
+	mso-tstyle-shading-themetint:51;}
+</style>
+<![endif]--><!--[if gte mso 9]><xml>
+ <o:shapedefaults v:ext="edit" spidmax="1026"/>
+</xml><![endif]--><!--[if gte mso 9]><xml>
+ <o:shapelayout v:ext="edit">
+  <o:idmap v:ext="edit" data="1"/>
+ </o:shapelayout></xml><![endif]-->
+</head>
+
+<body lang=EN-AU style='tab-interval:36.0pt'>
+
+<div class=WordSection1>
+
+<table class=MsoTable15Grid4Accent1 border=1 cellspacing=0 cellpadding=0
+ width=736 style='width:552.05pt;margin-left:-47.8pt;border-collapse:collapse;
+ border:none;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:accent1;
+ mso-border-themetint:153;mso-yfti-tbllook:1184;mso-padding-alt:0cm 5.4pt 0cm 5.4pt'>
+ <tr style='mso-yfti-irow:-1;mso-yfti-firstrow:yes;mso-yfti-lastfirstrow:yes;
+  height:27.2pt'>
+  <td width=156 valign=top style='width:117.2pt;border:solid #4472C4 1.0pt;
+  mso-border-themecolor:accent1;border-right:none;mso-border-top-alt:solid #4472C4 .5pt;
+  mso-border-top-themecolor:accent1;mso-border-left-alt:solid #4472C4 .5pt;
+  mso-border-left-themecolor:accent1;mso-border-bottom-alt:solid #4472C4 .5pt;
+  mso-border-bottom-themecolor:accent1;background:#4472C4;mso-background-themecolor:
+  accent1;padding:0cm 5.4pt 0cm 5.4pt;height:27.2pt'>
+  <p class=MsoNormal align=right style='text-align:right;mso-yfti-cnfc:5'><b><span
+  lang=EN-GB style='color:white;mso-themecolor:background1'>_ACTION<o:p></o:p></span></b></p>
+  </td>
+  <td width=178 valign=top style='width:133.8pt;border-top:solid #4472C4 1.0pt;
+  mso-border-top-themecolor:accent1;border-left:none;border-bottom:solid #4472C4 1.0pt;
+  mso-border-bottom-themecolor:accent1;border-right:none;mso-border-top-alt:
+  solid #4472C4 .5pt;mso-border-top-themecolor:accent1;mso-border-bottom-alt:
+  solid #4472C4 .5pt;mso-border-bottom-themecolor:accent1;background:#4472C4;
+  mso-background-themecolor:accent1;padding:0cm 5.4pt 0cm 5.4pt;height:27.2pt'>
+  <p class=MsoNormal align=right style='text-align:right;mso-yfti-cnfc:1'><b><span
+  lang=EN-GB style='color:white;mso-themecolor:background1'>Feature<o:p></o:p></span></b></p>
+  </td>
+  <td width=94 valign=top style='width:70.2pt;border-top:solid #4472C4 1.0pt;
+  mso-border-top-themecolor:accent1;border-left:none;border-bottom:solid #4472C4 1.0pt;
+  mso-border-bottom-themecolor:accent1;border-right:none;mso-border-top-alt:
+  solid #4472C4 .5pt;mso-border-top-themecolor:accent1;mso-border-bottom-alt:
+  solid #4472C4 .5pt;mso-border-bottom-themecolor:accent1;background:#4472C4;
+  mso-background-themecolor:accent1;padding:0cm 5.4pt 0cm 5.4pt;height:27.2pt'>
+  <p class=MsoNormal align=center style='text-align:center;mso-yfti-cnfc:1'><b><span
+  lang=EN-GB style='color:white;mso-themecolor:background1'>Restricted<o:p></o:p></span></b></p>
+  </td>
+  <td width=86 valign=top style='width:64.85pt;border-top:solid #4472C4 1.0pt;
+  mso-border-top-themecolor:accent1;border-left:none;border-bottom:solid #4472C4 1.0pt;
+  mso-border-bottom-themecolor:accent1;border-right:none;mso-border-top-alt:
+  solid #4472C4 .5pt;mso-border-top-themecolor:accent1;mso-border-bottom-alt:
+  solid #4472C4 .5pt;mso-border-bottom-themecolor:accent1;background:#4472C4;
+  mso-background-themecolor:accent1;padding:0cm 5.4pt 0cm 5.4pt;height:27.2pt'>
+  <p class=MsoNormal align=center style='text-align:center;mso-yfti-cnfc:1'><b><span
+  lang=EN-GB style='color:white;mso-themecolor:background1'>Standard<o:p></o:p></span></b></p>
+  </td>
+  <td width=72 valign=top style='width:54.05pt;border-top:solid #4472C4 1.0pt;
+  mso-border-top-themecolor:accent1;border-left:none;border-bottom:solid #4472C4 1.0pt;
+  mso-border-bottom-themecolor:accent1;border-right:none;mso-border-top-alt:
+  solid #4472C4 .5pt;mso-border-top-themecolor:accent1;mso-border-bottom-alt:
+  solid #4472C4 .5pt;mso-border-bottom-themecolor:accent1;background:#4472C4;
+  mso-background-themecolor:accent1;padding:0cm 5.4pt 0cm 5.4pt;height:27.2pt'>
+  <p class=MsoNormal align=center style='text-align:center;mso-yfti-cnfc:1'><b><span
+  lang=EN-GB style='color:white;mso-themecolor:background1'>Power<o:p></o:p></span></b></p>
+  </td>
+  <td width=68 valign=top style='width:50.85pt;border-top:solid #4472C4 1.0pt;
+  mso-border-top-themecolor:accent1;border-left:none;border-bottom:solid #4472C4 1.0pt;
+  mso-border-bottom-themecolor:accent1;border-right:none;mso-border-top-alt:
+  solid #4472C4 .5pt;mso-border-top-themecolor:accent1;mso-border-bottom-alt:
+  solid #4472C4 .5pt;mso-border-bottom-themecolor:accent1;background:#4472C4;
+  mso-background-themecolor:accent1;padding:0cm 5.4pt 0cm 5.4pt;height:27.2pt'>
+  <p class=MsoNormal align=center style='text-align:center;mso-yfti-cnfc:1'><b><span
+  lang=EN-GB style='color:white;mso-themecolor:background1'>Admin<o:p></o:p></span></b></p>
+  </td>
+  <td width=81 valign=top style='width:61.1pt;border:solid #4472C4 1.0pt;
+  mso-border-themecolor:accent1;border-left:none;mso-border-top-alt:solid #4472C4 .5pt;
+  mso-border-top-themecolor:accent1;mso-border-bottom-alt:solid #4472C4 .5pt;
+  mso-border-bottom-themecolor:accent1;mso-border-right-alt:solid #4472C4 .5pt;
+  mso-border-right-themecolor:accent1;background:#4472C4;mso-background-themecolor:
+  accent1;padding:0cm 5.4pt 0cm 5.4pt;height:27.2pt'>
+  <p class=MsoNormal align=center style='text-align:center;mso-yfti-cnfc:1'><b><span
+  lang=EN-GB style='color:white;mso-themecolor:background1'>Forensic<o:p></o:p></span></b></p>
+  </td>
+ </tr>
+ <tr style='mso-yfti-irow:0;height:24.7pt'>
+  <td width=156 valign=top style='width:117.2pt;border:solid #8EAADB 1.0pt;
+  mso-border-themecolor:accent1;mso-border-themetint:153;border-top:none;
+  mso-border-top-alt:solid #8EAADB .5pt;mso-border-top-themecolor:accent1;
+  mso-border-top-themetint:153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:
+  accent1;mso-border-themetint:153;background:#D9E2F3;mso-background-themecolor:
+  accent1;mso-background-themetint:51;padding:0cm 5.4pt 0cm 5.4pt;height:24.7pt'>
+  <p class=MsoNormal align=right style='text-align:right;mso-yfti-cnfc:68'><b><span
+  lang=EN-GB style='color:black;mso-color-alt:windowtext'>V_ACCESS</span><span
+  lang=EN-GB><o:p></o:p></span></b></p>
+  </td>
+  <td width=178 valign=top style='width:133.8pt;border-top:none;border-left:
+  none;border-bottom:solid #8EAADB 1.0pt;mso-border-bottom-themecolor:accent1;
+  mso-border-bottom-themetint:153;border-right:solid #8EAADB 1.0pt;mso-border-right-themecolor:
+  accent1;mso-border-right-themetint:153;mso-border-top-alt:solid #8EAADB .5pt;
+  mso-border-top-themecolor:accent1;mso-border-top-themetint:153;mso-border-left-alt:
+  solid #8EAADB .5pt;mso-border-left-themecolor:accent1;mso-border-left-themetint:
+  153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:accent1;
+  mso-border-themetint:153;background:#D9E2F3;mso-background-themecolor:accent1;
+  mso-background-themetint:51;padding:0cm 5.4pt 0cm 5.4pt;height:24.7pt'>
+  <p class=MsoNormal align=right style='text-align:right;mso-yfti-cnfc:64'><span
+  lang=EN-GB style='color:black;mso-color-alt:windowtext'>Access the system</span></p>
+  </td>
+  <td width=94 valign=top style='width:70.2pt;border-top:none;border-left:none;
+  border-bottom:solid #8EAADB 1.0pt;mso-border-bottom-themecolor:accent1;
+  mso-border-bottom-themetint:153;border-right:solid #8EAADB 1.0pt;mso-border-right-themecolor:
+  accent1;mso-border-right-themetint:153;mso-border-top-alt:solid #4472C4 .5pt;
+  mso-border-top-themecolor:accent1;mso-border-left-alt:solid #8EAADB .5pt;
+  mso-border-left-themecolor:accent1;mso-border-left-themetint:153;mso-border-alt:
+  solid #8EAADB .5pt;mso-border-themecolor:accent1;mso-border-themetint:153;
+  mso-border-top-alt:solid #4472C4 .5pt;mso-border-top-themecolor:accent1;
+  background:#C5E0B3;mso-background-themecolor:accent6;mso-background-themetint:
+  102;padding:0cm 5.4pt 0cm 5.4pt;height:24.7pt'>
+  <p class=MsoNormal align=center style='text-align:center;mso-yfti-cnfc:64'><span
+  lang=EN-GB style='color:black;mso-color-alt:windowtext'>Yes</span></p>
+  </td>
+  <td width=86 valign=top style='width:64.85pt;border-top:none;border-left:
+  none;border-bottom:solid #8EAADB 1.0pt;mso-border-bottom-themecolor:accent1;
+  mso-border-bottom-themetint:153;border-right:solid #8EAADB 1.0pt;mso-border-right-themecolor:
+  accent1;mso-border-right-themetint:153;mso-border-top-alt:solid #8EAADB .5pt;
+  mso-border-top-themecolor:accent1;mso-border-top-themetint:153;mso-border-left-alt:
+  solid #8EAADB .5pt;mso-border-left-themecolor:accent1;mso-border-left-themetint:
+  153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:accent1;
+  mso-border-themetint:153;background:#C5E0B3;mso-background-themecolor:accent6;
+  mso-background-themetint:102;padding:0cm 5.4pt 0cm 5.4pt;height:24.7pt'>
+  <p class=MsoNormal align=center style='text-align:center;mso-yfti-cnfc:64'><span
+  lang=EN-GB style='color:black;mso-color-alt:windowtext'>Yes</span></p>
+  </td>
+  <td width=72 valign=top style='width:54.05pt;border-top:none;border-left:
+  none;border-bottom:solid #8EAADB 1.0pt;mso-border-bottom-themecolor:accent1;
+  mso-border-bottom-themetint:153;border-right:solid #8EAADB 1.0pt;mso-border-right-themecolor:
+  accent1;mso-border-right-themetint:153;mso-border-top-alt:solid #8EAADB .5pt;
+  mso-border-top-themecolor:accent1;mso-border-top-themetint:153;mso-border-left-alt:
+  solid #8EAADB .5pt;mso-border-left-themecolor:accent1;mso-border-left-themetint:
+  153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:accent1;
+  mso-border-themetint:153;background:#C5E0B3;mso-background-themecolor:accent6;
+  mso-background-themetint:102;padding:0cm 5.4pt 0cm 5.4pt;height:24.7pt'>
+  <p class=MsoNormal align=center style='text-align:center;mso-yfti-cnfc:64'><span
+  lang=EN-GB style='color:black;mso-color-alt:windowtext'>Yes</span></p>
+  </td>
+  <td width=68 valign=top style='width:50.85pt;border-top:none;border-left:
+  none;border-bottom:solid #8EAADB 1.0pt;mso-border-bottom-themecolor:accent1;
+  mso-border-bottom-themetint:153;border-right:solid #8EAADB 1.0pt;mso-border-right-themecolor:
+  accent1;mso-border-right-themetint:153;mso-border-top-alt:solid #8EAADB .5pt;
+  mso-border-top-themecolor:accent1;mso-border-top-themetint:153;mso-border-left-alt:
+  solid #8EAADB .5pt;mso-border-left-themecolor:accent1;mso-border-left-themetint:
+  153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:accent1;
+  mso-border-themetint:153;background:#C5E0B3;mso-background-themecolor:accent6;
+  mso-background-themetint:102;padding:0cm 5.4pt 0cm 5.4pt;height:24.7pt'>
+  <p class=MsoNormal align=center style='text-align:center;mso-yfti-cnfc:64'><span
+  lang=EN-GB style='color:black;mso-color-alt:windowtext'>Yes</span></p>
+  </td>
+  <td width=81 valign=top style='width:61.1pt;border-top:none;border-left:none;
+  border-bottom:solid #8EAADB 1.0pt;mso-border-bottom-themecolor:accent1;
+  mso-border-bottom-themetint:153;border-right:solid #8EAADB 1.0pt;mso-border-right-themecolor:
+  accent1;mso-border-right-themetint:153;mso-border-top-alt:solid #8EAADB .5pt;
+  mso-border-top-themecolor:accent1;mso-border-top-themetint:153;mso-border-left-alt:
+  solid #8EAADB .5pt;mso-border-left-themecolor:accent1;mso-border-left-themetint:
+  153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:accent1;
+  mso-border-themetint:153;background:#C5E0B3;mso-background-themecolor:accent6;
+  mso-background-themetint:102;padding:0cm 5.4pt 0cm 5.4pt;height:24.7pt'>
+  <p class=MsoNormal align=center style='text-align:center;mso-yfti-cnfc:64'><span
+  lang=EN-GB style='color:black;mso-color-alt:windowtext'>Yes</span></p>
+  </td>
+ </tr>
+ <tr style='mso-yfti-irow:1;height:24.7pt'>
+  <td width=156 valign=top style='width:117.2pt;border:solid #8EAADB 1.0pt;
+  mso-border-themecolor:accent1;mso-border-themetint:153;border-top:none;
+  mso-border-top-alt:solid #8EAADB .5pt;mso-border-top-themecolor:accent1;
+  mso-border-top-themetint:153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:
+  accent1;mso-border-themetint:153;padding:0cm 5.4pt 0cm 5.4pt;height:24.7pt'>
+  <p class=MsoNormal align=right style='text-align:right;mso-yfti-cnfc:4'><b><span
+  lang=EN-GB>V_DOCUMENTS<o:p></o:p></span></b></p>
+  </td>
+  <td width=178 valign=top style='width:133.8pt;border-top:none;border-left:
+  none;border-bottom:solid #8EAADB 1.0pt;mso-border-bottom-themecolor:accent1;
+  mso-border-bottom-themetint:153;border-right:solid #8EAADB 1.0pt;mso-border-right-themecolor:
+  accent1;mso-border-right-themetint:153;mso-border-top-alt:solid #8EAADB .5pt;
+  mso-border-top-themecolor:accent1;mso-border-top-themetint:153;mso-border-left-alt:
+  solid #8EAADB .5pt;mso-border-left-themecolor:accent1;mso-border-left-themetint:
+  153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:accent1;
+  mso-border-themetint:153;padding:0cm 5.4pt 0cm 5.4pt;height:24.7pt'>
+  <p class=MsoNormal align=right style='text-align:right'><span lang=EN-GB>View/Download
+  Documents</span></p>
+  </td>
+  <td width=94 valign=top style='width:70.2pt;border-top:none;border-left:none;
+  border-bottom:solid #8EAADB 1.0pt;mso-border-bottom-themecolor:accent1;
+  mso-border-bottom-themetint:153;border-right:solid #8EAADB 1.0pt;mso-border-right-themecolor:
+  accent1;mso-border-right-themetint:153;mso-border-top-alt:solid #4472C4 .5pt;
+  mso-border-top-themecolor:accent1;mso-border-left-alt:solid #8EAADB .5pt;
+  mso-border-left-themecolor:accent1;mso-border-left-themetint:153;mso-border-alt:
+  solid #8EAADB .5pt;mso-border-themecolor:accent1;mso-border-themetint:153;
+  mso-border-top-alt:solid #4472C4 .5pt;mso-border-top-themecolor:accent1;
+  background:#C5E0B3;mso-background-themecolor:accent6;mso-background-themetint:
+  102;padding:0cm 5.4pt 0cm 5.4pt;height:24.7pt'>
+  <p class=MsoNormal align=center style='text-align:center'><span lang=EN-GB
+  style='color:black;mso-color-alt:windowtext'>Member</span></p>
+  </td>
+  <td width=86 valign=top style='width:64.85pt;border-top:none;border-left:
+  none;border-bottom:solid #8EAADB 1.0pt;mso-border-bottom-themecolor:accent1;
+  mso-border-bottom-themetint:153;border-right:solid #8EAADB 1.0pt;mso-border-right-themecolor:
+  accent1;mso-border-right-themetint:153;mso-border-top-alt:solid #8EAADB .5pt;
+  mso-border-top-themecolor:accent1;mso-border-top-themetint:153;mso-border-left-alt:
+  solid #8EAADB .5pt;mso-border-left-themecolor:accent1;mso-border-left-themetint:
+  153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:accent1;
+  mso-border-themetint:153;background:#C5E0B3;mso-background-themecolor:accent6;
+  mso-background-themetint:102;padding:0cm 5.4pt 0cm 5.4pt;height:24.7pt'>
+  <p class=MsoNormal align=center style='text-align:center'><span lang=EN-GB
+  style='color:black;mso-color-alt:windowtext'>Member</span></p>
+  </td>
+  <td width=72 valign=top style='width:54.05pt;border-top:none;border-left:
+  none;border-bottom:solid #8EAADB 1.0pt;mso-border-bottom-themecolor:accent1;
+  mso-border-bottom-themetint:153;border-right:solid #8EAADB 1.0pt;mso-border-right-themecolor:
+  accent1;mso-border-right-themetint:153;mso-border-top-alt:solid #8EAADB .5pt;
+  mso-border-top-themecolor:accent1;mso-border-top-themetint:153;mso-border-left-alt:
+  solid #8EAADB .5pt;mso-border-left-themecolor:accent1;mso-border-left-themetint:
+  153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:accent1;
+  mso-border-themetint:153;background:#C5E0B3;mso-background-themecolor:accent6;
+  mso-background-themetint:102;padding:0cm 5.4pt 0cm 5.4pt;height:24.7pt'>
+  <p class=MsoNormal align=center style='text-align:center'><span lang=EN-GB
+  style='color:black;mso-color-alt:windowtext'>Member</span></p>
+  </td>
+  <td width=68 valign=top style='width:50.85pt;border-top:none;border-left:
+  none;border-bottom:solid #8EAADB 1.0pt;mso-border-bottom-themecolor:accent1;
+  mso-border-bottom-themetint:153;border-right:solid #8EAADB 1.0pt;mso-border-right-themecolor:
+  accent1;mso-border-right-themetint:153;mso-border-top-alt:solid #8EAADB .5pt;
+  mso-border-top-themecolor:accent1;mso-border-top-themetint:153;mso-border-left-alt:
+  solid #8EAADB .5pt;mso-border-left-themecolor:accent1;mso-border-left-themetint:
+  153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:accent1;
+  mso-border-themetint:153;background:#C5E0B3;mso-background-themecolor:accent6;
+  mso-background-themetint:102;padding:0cm 5.4pt 0cm 5.4pt;height:24.7pt'>
+  <p class=MsoNormal align=center style='text-align:center'><span lang=EN-GB
+  style='color:black;mso-color-alt:windowtext'>Yes</span></p>
+  </td>
+  <td width=81 valign=top style='width:61.1pt;border-top:none;border-left:none;
+  border-bottom:solid #8EAADB 1.0pt;mso-border-bottom-themecolor:accent1;
+  mso-border-bottom-themetint:153;border-right:solid #8EAADB 1.0pt;mso-border-right-themecolor:
+  accent1;mso-border-right-themetint:153;mso-border-top-alt:solid #8EAADB .5pt;
+  mso-border-top-themecolor:accent1;mso-border-top-themetint:153;mso-border-left-alt:
+  solid #8EAADB .5pt;mso-border-left-themecolor:accent1;mso-border-left-themetint:
+  153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:accent1;
+  mso-border-themetint:153;background:#C5E0B3;mso-background-themecolor:accent6;
+  mso-background-themetint:102;padding:0cm 5.4pt 0cm 5.4pt;height:24.7pt'>
+  <p class=MsoNormal align=center style='text-align:center'><span lang=EN-GB
+  style='color:black;mso-color-alt:windowtext'>Yes</span></p>
+  </td>
+ </tr>
+ <tr style='mso-yfti-irow:2;height:24.7pt'>
+  <td width=156 valign=top style='width:117.2pt;border:solid #8EAADB 1.0pt;
+  mso-border-themecolor:accent1;mso-border-themetint:153;border-top:none;
+  mso-border-top-alt:solid #8EAADB .5pt;mso-border-top-themecolor:accent1;
+  mso-border-top-themetint:153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:
+  accent1;mso-border-themetint:153;background:#D9E2F3;mso-background-themecolor:
+  accent1;mso-background-themetint:51;padding:0cm 5.4pt 0cm 5.4pt;height:24.7pt'>
+  <p class=MsoNormal align=right style='text-align:right;mso-yfti-cnfc:68'><b><span
+  lang=EN-GB style='color:black;mso-color-alt:windowtext'>V_FOLDERS</span><span
+  lang=EN-GB><o:p></o:p></span></b></p>
+  </td>
+  <td width=178 valign=top style='width:133.8pt;border-top:none;border-left:
+  none;border-bottom:solid #8EAADB 1.0pt;mso-border-bottom-themecolor:accent1;
+  mso-border-bottom-themetint:153;border-right:solid #8EAADB 1.0pt;mso-border-right-themecolor:
+  accent1;mso-border-right-themetint:153;mso-border-top-alt:solid #8EAADB .5pt;
+  mso-border-top-themecolor:accent1;mso-border-top-themetint:153;mso-border-left-alt:
+  solid #8EAADB .5pt;mso-border-left-themecolor:accent1;mso-border-left-themetint:
+  153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:accent1;
+  mso-border-themetint:153;background:#D9E2F3;mso-background-themecolor:accent1;
+  mso-background-themetint:51;padding:0cm 5.4pt 0cm 5.4pt;height:24.7pt'>
+  <p class=MsoNormal align=right style='text-align:right;mso-yfti-cnfc:64'><span
+  lang=EN-GB style='color:black;mso-color-alt:windowtext'>View Folders</span></p>
+  </td>
+  <td width=94 valign=top style='width:70.2pt;border-top:none;border-left:none;
+  border-bottom:solid #8EAADB 1.0pt;mso-border-bottom-themecolor:accent1;
+  mso-border-bottom-themetint:153;border-right:solid #8EAADB 1.0pt;mso-border-right-themecolor:
+  accent1;mso-border-right-themetint:153;mso-border-top-alt:solid #4472C4 .5pt;
+  mso-border-top-themecolor:accent1;mso-border-left-alt:solid #8EAADB .5pt;
+  mso-border-left-themecolor:accent1;mso-border-left-themetint:153;mso-border-alt:
+  solid #8EAADB .5pt;mso-border-themecolor:accent1;mso-border-themetint:153;
+  mso-border-top-alt:solid #4472C4 .5pt;mso-border-top-themecolor:accent1;
+  background:#C5E0B3;mso-background-themecolor:accent6;mso-background-themetint:
+  102;padding:0cm 5.4pt 0cm 5.4pt;height:24.7pt'>
+  <p class=MsoNormal align=center style='text-align:center;mso-yfti-cnfc:64'><span
+  lang=EN-GB style='color:black;mso-color-alt:windowtext'>Member</span></p>
+  </td>
+  <td width=86 valign=top style='width:64.85pt;border-top:none;border-left:
+  none;border-bottom:solid #8EAADB 1.0pt;mso-border-bottom-themecolor:accent1;
+  mso-border-bottom-themetint:153;border-right:solid #8EAADB 1.0pt;mso-border-right-themecolor:
+  accent1;mso-border-right-themetint:153;mso-border-top-alt:solid #8EAADB .5pt;
+  mso-border-top-themecolor:accent1;mso-border-top-themetint:153;mso-border-left-alt:
+  solid #8EAADB .5pt;mso-border-left-themecolor:accent1;mso-border-left-themetint:
+  153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:accent1;
+  mso-border-themetint:153;background:#C5E0B3;mso-background-themecolor:accent6;
+  mso-background-themetint:102;padding:0cm 5.4pt 0cm 5.4pt;height:24.7pt'>
+  <p class=MsoNormal align=center style='text-align:center;mso-yfti-cnfc:64'><span
+  lang=EN-GB style='color:black;mso-color-alt:windowtext'>Member</span></p>
+  </td>
+  <td width=72 valign=top style='width:54.05pt;border-top:none;border-left:
+  none;border-bottom:solid #8EAADB 1.0pt;mso-border-bottom-themecolor:accent1;
+  mso-border-bottom-themetint:153;border-right:solid #8EAADB 1.0pt;mso-border-right-themecolor:
+  accent1;mso-border-right-themetint:153;mso-border-top-alt:solid #8EAADB .5pt;
+  mso-border-top-themecolor:accent1;mso-border-top-themetint:153;mso-border-left-alt:
+  solid #8EAADB .5pt;mso-border-left-themecolor:accent1;mso-border-left-themetint:
+  153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:accent1;
+  mso-border-themetint:153;background:#C5E0B3;mso-background-themecolor:accent6;
+  mso-background-themetint:102;padding:0cm 5.4pt 0cm 5.4pt;height:24.7pt'>
+  <p class=MsoNormal align=center style='text-align:center;mso-yfti-cnfc:64'><span
+  lang=EN-GB style='color:black;mso-color-alt:windowtext'>Member</span></p>
+  </td>
+  <td width=68 valign=top style='width:50.85pt;border-top:none;border-left:
+  none;border-bottom:solid #8EAADB 1.0pt;mso-border-bottom-themecolor:accent1;
+  mso-border-bottom-themetint:153;border-right:solid #8EAADB 1.0pt;mso-border-right-themecolor:
+  accent1;mso-border-right-themetint:153;mso-border-top-alt:solid #8EAADB .5pt;
+  mso-border-top-themecolor:accent1;mso-border-top-themetint:153;mso-border-left-alt:
+  solid #8EAADB .5pt;mso-border-left-themecolor:accent1;mso-border-left-themetint:
+  153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:accent1;
+  mso-border-themetint:153;background:#C5E0B3;mso-background-themecolor:accent6;
+  mso-background-themetint:102;padding:0cm 5.4pt 0cm 5.4pt;height:24.7pt'>
+  <p class=MsoNormal align=center style='text-align:center;mso-yfti-cnfc:64'><span
+  lang=EN-GB style='color:black;mso-color-alt:windowtext'>Yes</span></p>
+  </td>
+  <td width=81 valign=top style='width:61.1pt;border-top:none;border-left:none;
+  border-bottom:solid #8EAADB 1.0pt;mso-border-bottom-themecolor:accent1;
+  mso-border-bottom-themetint:153;border-right:solid #8EAADB 1.0pt;mso-border-right-themecolor:
+  accent1;mso-border-right-themetint:153;mso-border-top-alt:solid #8EAADB .5pt;
+  mso-border-top-themecolor:accent1;mso-border-top-themetint:153;mso-border-left-alt:
+  solid #8EAADB .5pt;mso-border-left-themecolor:accent1;mso-border-left-themetint:
+  153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:accent1;
+  mso-border-themetint:153;background:#C5E0B3;mso-background-themecolor:accent6;
+  mso-background-themetint:102;padding:0cm 5.4pt 0cm 5.4pt;height:24.7pt'>
+  <p class=MsoNormal align=center style='text-align:center;mso-yfti-cnfc:64'><span
+  lang=EN-GB style='color:black;mso-color-alt:windowtext'>Yes</span></p>
+  </td>
+ </tr>
+ <tr style='mso-yfti-irow:3;height:24.7pt'>
+  <td width=156 valign=top style='width:117.2pt;border:solid #8EAADB 1.0pt;
+  mso-border-themecolor:accent1;mso-border-themetint:153;border-top:none;
+  mso-border-top-alt:solid #8EAADB .5pt;mso-border-top-themecolor:accent1;
+  mso-border-top-themetint:153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:
+  accent1;mso-border-themetint:153;padding:0cm 5.4pt 0cm 5.4pt;height:24.7pt'>
+  <p class=MsoNormal align=right style='text-align:right;mso-yfti-cnfc:4'><b><span
+  lang=EN-GB>G_DOCUMENTS<o:p></o:p></span></b></p>
+  </td>
+  <td width=178 valign=top style='width:133.8pt;border-top:none;border-left:
+  none;border-bottom:solid #8EAADB 1.0pt;mso-border-bottom-themecolor:accent1;
+  mso-border-bottom-themetint:153;border-right:solid #8EAADB 1.0pt;mso-border-right-themecolor:
+  accent1;mso-border-right-themetint:153;mso-border-top-alt:solid #8EAADB .5pt;
+  mso-border-top-themecolor:accent1;mso-border-top-themetint:153;mso-border-left-alt:
+  solid #8EAADB .5pt;mso-border-left-themecolor:accent1;mso-border-left-themetint:
+  153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:accent1;
+  mso-border-themetint:153;padding:0cm 5.4pt 0cm 5.4pt;height:24.7pt'>
+  <p class=MsoNormal align=right style='text-align:right'><span lang=EN-GB>Search
+  Document Groups for a File</span></p>
+  </td>
+  <td width=94 valign=top style='width:70.2pt;border-top:none;border-left:none;
+  border-bottom:solid #8EAADB 1.0pt;mso-border-bottom-themecolor:accent1;
+  mso-border-bottom-themetint:153;border-right:solid #8EAADB 1.0pt;mso-border-right-themecolor:
+  accent1;mso-border-right-themetint:153;mso-border-top-alt:solid #4472C4 .5pt;
+  mso-border-top-themecolor:accent1;mso-border-left-alt:solid #8EAADB .5pt;
+  mso-border-left-themecolor:accent1;mso-border-left-themetint:153;mso-border-alt:
+  solid #8EAADB .5pt;mso-border-themecolor:accent1;mso-border-themetint:153;
+  mso-border-top-alt:solid #4472C4 .5pt;mso-border-top-themecolor:accent1;
+  background:#C5E0B3;mso-background-themecolor:accent6;mso-background-themetint:
+  102;padding:0cm 5.4pt 0cm 5.4pt;height:24.7pt'>
+  <p class=MsoNormal align=center style='text-align:center'><span lang=EN-GB
+  style='color:black;mso-color-alt:windowtext'>Member</span></p>
+  </td>
+  <td width=86 valign=top style='width:64.85pt;border-top:none;border-left:
+  none;border-bottom:solid #8EAADB 1.0pt;mso-border-bottom-themecolor:accent1;
+  mso-border-bottom-themetint:153;border-right:solid #8EAADB 1.0pt;mso-border-right-themecolor:
+  accent1;mso-border-right-themetint:153;mso-border-top-alt:solid #8EAADB .5pt;
+  mso-border-top-themecolor:accent1;mso-border-top-themetint:153;mso-border-left-alt:
+  solid #8EAADB .5pt;mso-border-left-themecolor:accent1;mso-border-left-themetint:
+  153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:accent1;
+  mso-border-themetint:153;background:#C5E0B3;mso-background-themecolor:accent6;
+  mso-background-themetint:102;padding:0cm 5.4pt 0cm 5.4pt;height:24.7pt'>
+  <p class=MsoNormal align=center style='text-align:center'><span lang=EN-GB
+  style='color:black;mso-color-alt:windowtext'>Member</span></p>
+  </td>
+  <td width=72 valign=top style='width:54.05pt;border-top:none;border-left:
+  none;border-bottom:solid #8EAADB 1.0pt;mso-border-bottom-themecolor:accent1;
+  mso-border-bottom-themetint:153;border-right:solid #8EAADB 1.0pt;mso-border-right-themecolor:
+  accent1;mso-border-right-themetint:153;mso-border-top-alt:solid #8EAADB .5pt;
+  mso-border-top-themecolor:accent1;mso-border-top-themetint:153;mso-border-left-alt:
+  solid #8EAADB .5pt;mso-border-left-themecolor:accent1;mso-border-left-themetint:
+  153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:accent1;
+  mso-border-themetint:153;background:#C5E0B3;mso-background-themecolor:accent6;
+  mso-background-themetint:102;padding:0cm 5.4pt 0cm 5.4pt;height:24.7pt'>
+  <p class=MsoNormal align=center style='text-align:center'><span lang=EN-GB
+  style='color:black;mso-color-alt:windowtext'>Member</span></p>
+  </td>
+  <td width=68 valign=top style='width:50.85pt;border-top:none;border-left:
+  none;border-bottom:solid #8EAADB 1.0pt;mso-border-bottom-themecolor:accent1;
+  mso-border-bottom-themetint:153;border-right:solid #8EAADB 1.0pt;mso-border-right-themecolor:
+  accent1;mso-border-right-themetint:153;mso-border-top-alt:solid #8EAADB .5pt;
+  mso-border-top-themecolor:accent1;mso-border-top-themetint:153;mso-border-left-alt:
+  solid #8EAADB .5pt;mso-border-left-themecolor:accent1;mso-border-left-themetint:
+  153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:accent1;
+  mso-border-themetint:153;background:#C5E0B3;mso-background-themecolor:accent6;
+  mso-background-themetint:102;padding:0cm 5.4pt 0cm 5.4pt;height:24.7pt'>
+  <p class=MsoNormal align=center style='text-align:center'><span lang=EN-GB
+  style='color:black;mso-color-alt:windowtext'>Yes</span></p>
+  </td>
+  <td width=81 valign=top style='width:61.1pt;border-top:none;border-left:none;
+  border-bottom:solid #8EAADB 1.0pt;mso-border-bottom-themecolor:accent1;
+  mso-border-bottom-themetint:153;border-right:solid #8EAADB 1.0pt;mso-border-right-themecolor:
+  accent1;mso-border-right-themetint:153;mso-border-top-alt:solid #8EAADB .5pt;
+  mso-border-top-themecolor:accent1;mso-border-top-themetint:153;mso-border-left-alt:
+  solid #8EAADB .5pt;mso-border-left-themecolor:accent1;mso-border-left-themetint:
+  153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:accent1;
+  mso-border-themetint:153;background:#C5E0B3;mso-background-themecolor:accent6;
+  mso-background-themetint:102;padding:0cm 5.4pt 0cm 5.4pt;height:24.7pt'>
+  <p class=MsoNormal align=center style='text-align:center'><span lang=EN-GB
+  style='color:black;mso-color-alt:windowtext'>Yes</span></p>
+  </td>
+ </tr>
+ <tr style='mso-yfti-irow:4;height:24.7pt'>
+  <td width=156 valign=top style='width:117.2pt;border:solid #8EAADB 1.0pt;
+  mso-border-themecolor:accent1;mso-border-themetint:153;border-top:none;
+  mso-border-top-alt:solid #8EAADB .5pt;mso-border-top-themecolor:accent1;
+  mso-border-top-themetint:153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:
+  accent1;mso-border-themetint:153;background:#D9E2F3;mso-background-themecolor:
+  accent1;mso-background-themetint:51;padding:0cm 5.4pt 0cm 5.4pt;height:24.7pt'>
+  <p class=MsoNormal align=right style='text-align:right;mso-yfti-cnfc:68'><b><span
+  lang=EN-GB style='color:black;mso-color-alt:windowtext'>V_USER</span><span
+  lang=EN-GB><o:p></o:p></span></b></p>
+  </td>
+  <td width=178 valign=top style='width:133.8pt;border-top:none;border-left:
+  none;border-bottom:solid #8EAADB 1.0pt;mso-border-bottom-themecolor:accent1;
+  mso-border-bottom-themetint:153;border-right:solid #8EAADB 1.0pt;mso-border-right-themecolor:
+  accent1;mso-border-right-themetint:153;mso-border-top-alt:solid #8EAADB .5pt;
+  mso-border-top-themecolor:accent1;mso-border-top-themetint:153;mso-border-left-alt:
+  solid #8EAADB .5pt;mso-border-left-themecolor:accent1;mso-border-left-themetint:
+  153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:accent1;
+  mso-border-themetint:153;background:#D9E2F3;mso-background-themecolor:accent1;
+  mso-background-themetint:51;padding:0cm 5.4pt 0cm 5.4pt;height:24.7pt'>
+  <p class=MsoNormal align=right style='text-align:right;mso-yfti-cnfc:64'><span
+  lang=EN-GB style='color:black;mso-color-alt:windowtext'>Access the system as
+  a User</span></p>
+  </td>
+  <td width=94 valign=top style='width:70.2pt;border-top:none;border-left:none;
+  border-bottom:solid #8EAADB 1.0pt;mso-border-bottom-themecolor:accent1;
+  mso-border-bottom-themetint:153;border-right:solid #8EAADB 1.0pt;mso-border-right-themecolor:
+  accent1;mso-border-right-themetint:153;mso-border-top-alt:solid #8EAADB .5pt;
+  mso-border-top-themecolor:accent1;mso-border-top-themetint:153;mso-border-left-alt:
+  solid #8EAADB .5pt;mso-border-left-themecolor:accent1;mso-border-left-themetint:
+  153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:accent1;
+  mso-border-themetint:153;background:#D9E2F3;mso-background-themecolor:accent1;
+  mso-background-themetint:51;padding:0cm 5.4pt 0cm 5.4pt;height:24.7pt'>
+  <p class=MsoNormal align=center style='text-align:center;mso-yfti-cnfc:64'><span
+  lang=EN-GB style='color:black;mso-color-alt:windowtext'>No</span></p>
+  </td>
+  <td width=86 valign=top style='width:64.85pt;border-top:none;border-left:
+  none;border-bottom:solid #8EAADB 1.0pt;mso-border-bottom-themecolor:accent1;
+  mso-border-bottom-themetint:153;border-right:solid #8EAADB 1.0pt;mso-border-right-themecolor:
+  accent1;mso-border-right-themetint:153;mso-border-top-alt:solid #8EAADB .5pt;
+  mso-border-top-themecolor:accent1;mso-border-top-themetint:153;mso-border-left-alt:
+  solid #8EAADB .5pt;mso-border-left-themecolor:accent1;mso-border-left-themetint:
+  153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:accent1;
+  mso-border-themetint:153;background:#C5E0B3;mso-background-themecolor:accent6;
+  mso-background-themetint:102;padding:0cm 5.4pt 0cm 5.4pt;height:24.7pt'>
+  <p class=MsoNormal align=center style='text-align:center;mso-yfti-cnfc:64'><span
+  lang=EN-GB style='color:black;mso-color-alt:windowtext'>Yes</span></p>
+  </td>
+  <td width=72 valign=top style='width:54.05pt;border-top:none;border-left:
+  none;border-bottom:solid #8EAADB 1.0pt;mso-border-bottom-themecolor:accent1;
+  mso-border-bottom-themetint:153;border-right:solid #8EAADB 1.0pt;mso-border-right-themecolor:
+  accent1;mso-border-right-themetint:153;mso-border-top-alt:solid #8EAADB .5pt;
+  mso-border-top-themecolor:accent1;mso-border-top-themetint:153;mso-border-left-alt:
+  solid #8EAADB .5pt;mso-border-left-themecolor:accent1;mso-border-left-themetint:
+  153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:accent1;
+  mso-border-themetint:153;background:#C5E0B3;mso-background-themecolor:accent6;
+  mso-background-themetint:102;padding:0cm 5.4pt 0cm 5.4pt;height:24.7pt'>
+  <p class=MsoNormal align=center style='text-align:center;mso-yfti-cnfc:64'><span
+  lang=EN-GB style='color:black;mso-color-alt:windowtext'>Yes</span></p>
+  </td>
+  <td width=68 valign=top style='width:50.85pt;border-top:none;border-left:
+  none;border-bottom:solid #8EAADB 1.0pt;mso-border-bottom-themecolor:accent1;
+  mso-border-bottom-themetint:153;border-right:solid #8EAADB 1.0pt;mso-border-right-themecolor:
+  accent1;mso-border-right-themetint:153;mso-border-top-alt:solid #8EAADB .5pt;
+  mso-border-top-themecolor:accent1;mso-border-top-themetint:153;mso-border-left-alt:
+  solid #8EAADB .5pt;mso-border-left-themecolor:accent1;mso-border-left-themetint:
+  153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:accent1;
+  mso-border-themetint:153;background:#C5E0B3;mso-background-themecolor:accent6;
+  mso-background-themetint:102;padding:0cm 5.4pt 0cm 5.4pt;height:24.7pt'>
+  <p class=MsoNormal align=center style='text-align:center;mso-yfti-cnfc:64'><span
+  lang=EN-GB style='color:black;mso-color-alt:windowtext'>Yes</span></p>
+  </td>
+  <td width=81 valign=top style='width:61.1pt;border-top:none;border-left:none;
+  border-bottom:solid #8EAADB 1.0pt;mso-border-bottom-themecolor:accent1;
+  mso-border-bottom-themetint:153;border-right:solid #8EAADB 1.0pt;mso-border-right-themecolor:
+  accent1;mso-border-right-themetint:153;mso-border-top-alt:solid #8EAADB .5pt;
+  mso-border-top-themecolor:accent1;mso-border-top-themetint:153;mso-border-left-alt:
+  solid #8EAADB .5pt;mso-border-left-themecolor:accent1;mso-border-left-themetint:
+  153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:accent1;
+  mso-border-themetint:153;background:#C5E0B3;mso-background-themecolor:accent6;
+  mso-background-themetint:102;padding:0cm 5.4pt 0cm 5.4pt;height:24.7pt'>
+  <p class=MsoNormal align=center style='text-align:center;mso-yfti-cnfc:64'><span
+  lang=EN-GB style='color:black;mso-color-alt:windowtext'>yes</span></p>
+  </td>
+ </tr>
+ <tr style='mso-yfti-irow:5;height:24.7pt'>
+  <td width=156 valign=top style='width:117.2pt;border:solid #8EAADB 1.0pt;
+  mso-border-themecolor:accent1;mso-border-themetint:153;border-top:none;
+  mso-border-top-alt:solid #8EAADB .5pt;mso-border-top-themecolor:accent1;
+  mso-border-top-themetint:153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:
+  accent1;mso-border-themetint:153;padding:0cm 5.4pt 0cm 5.4pt;height:24.7pt'>
+  <p class=MsoNormal align=right style='text-align:right;mso-yfti-cnfc:4'><b><span
+  lang=EN-GB>V_MEMBERS<o:p></o:p></span></b></p>
+  </td>
+  <td width=178 valign=top style='width:133.8pt;border-top:none;border-left:
+  none;border-bottom:solid #8EAADB 1.0pt;mso-border-bottom-themecolor:accent1;
+  mso-border-bottom-themetint:153;border-right:solid #8EAADB 1.0pt;mso-border-right-themecolor:
+  accent1;mso-border-right-themetint:153;mso-border-top-alt:solid #8EAADB .5pt;
+  mso-border-top-themecolor:accent1;mso-border-top-themetint:153;mso-border-left-alt:
+  solid #8EAADB .5pt;mso-border-left-themecolor:accent1;mso-border-left-themetint:
+  153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:accent1;
+  mso-border-themetint:153;padding:0cm 5.4pt 0cm 5.4pt;height:24.7pt'>
+  <p class=MsoNormal align=right style='text-align:right'><span lang=EN-GB>See
+  the Members in a Group</span></p>
+  </td>
+  <td width=94 valign=top style='width:70.2pt;border-top:none;border-left:none;
+  border-bottom:solid #8EAADB 1.0pt;mso-border-bottom-themecolor:accent1;
+  mso-border-bottom-themetint:153;border-right:solid #8EAADB 1.0pt;mso-border-right-themecolor:
+  accent1;mso-border-right-themetint:153;mso-border-top-alt:solid #8EAADB .5pt;
+  mso-border-top-themecolor:accent1;mso-border-top-themetint:153;mso-border-left-alt:
+  solid #8EAADB .5pt;mso-border-left-themecolor:accent1;mso-border-left-themetint:
+  153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:accent1;
+  mso-border-themetint:153;padding:0cm 5.4pt 0cm 5.4pt;height:24.7pt'>
+  <p class=MsoNormal align=center style='text-align:center'><span lang=EN-GB>No</span></p>
+  </td>
+  <td width=86 valign=top style='width:64.85pt;border-top:none;border-left:
+  none;border-bottom:solid #8EAADB 1.0pt;mso-border-bottom-themecolor:accent1;
+  mso-border-bottom-themetint:153;border-right:solid #8EAADB 1.0pt;mso-border-right-themecolor:
+  accent1;mso-border-right-themetint:153;mso-border-top-alt:solid #8EAADB .5pt;
+  mso-border-top-themecolor:accent1;mso-border-top-themetint:153;mso-border-left-alt:
+  solid #8EAADB .5pt;mso-border-left-themecolor:accent1;mso-border-left-themetint:
+  153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:accent1;
+  mso-border-themetint:153;background:#C5E0B3;mso-background-themecolor:accent6;
+  mso-background-themetint:102;padding:0cm 5.4pt 0cm 5.4pt;height:24.7pt'>
+  <p class=MsoNormal align=center style='text-align:center'><span lang=EN-GB
+  style='color:black;mso-color-alt:windowtext'>Member</span></p>
+  </td>
+  <td width=72 valign=top style='width:54.05pt;border-top:none;border-left:
+  none;border-bottom:solid #8EAADB 1.0pt;mso-border-bottom-themecolor:accent1;
+  mso-border-bottom-themetint:153;border-right:solid #8EAADB 1.0pt;mso-border-right-themecolor:
+  accent1;mso-border-right-themetint:153;mso-border-top-alt:solid #8EAADB .5pt;
+  mso-border-top-themecolor:accent1;mso-border-top-themetint:153;mso-border-left-alt:
+  solid #8EAADB .5pt;mso-border-left-themecolor:accent1;mso-border-left-themetint:
+  153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:accent1;
+  mso-border-themetint:153;background:#C5E0B3;mso-background-themecolor:accent6;
+  mso-background-themetint:102;padding:0cm 5.4pt 0cm 5.4pt;height:24.7pt'>
+  <p class=MsoNormal align=center style='text-align:center'><span lang=EN-GB
+  style='color:black;mso-color-alt:windowtext'>Member</span></p>
+  </td>
+  <td width=68 valign=top style='width:50.85pt;border-top:none;border-left:
+  none;border-bottom:solid #8EAADB 1.0pt;mso-border-bottom-themecolor:accent1;
+  mso-border-bottom-themetint:153;border-right:solid #8EAADB 1.0pt;mso-border-right-themecolor:
+  accent1;mso-border-right-themetint:153;mso-border-top-alt:solid #8EAADB .5pt;
+  mso-border-top-themecolor:accent1;mso-border-top-themetint:153;mso-border-left-alt:
+  solid #8EAADB .5pt;mso-border-left-themecolor:accent1;mso-border-left-themetint:
+  153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:accent1;
+  mso-border-themetint:153;background:#C5E0B3;mso-background-themecolor:accent6;
+  mso-background-themetint:102;padding:0cm 5.4pt 0cm 5.4pt;height:24.7pt'>
+  <p class=MsoNormal align=center style='text-align:center'><span lang=EN-GB
+  style='color:black;mso-color-alt:windowtext'>Yes</span></p>
+  </td>
+  <td width=81 valign=top style='width:61.1pt;border-top:none;border-left:none;
+  border-bottom:solid #8EAADB 1.0pt;mso-border-bottom-themecolor:accent1;
+  mso-border-bottom-themetint:153;border-right:solid #8EAADB 1.0pt;mso-border-right-themecolor:
+  accent1;mso-border-right-themetint:153;mso-border-top-alt:solid #8EAADB .5pt;
+  mso-border-top-themecolor:accent1;mso-border-top-themetint:153;mso-border-left-alt:
+  solid #8EAADB .5pt;mso-border-left-themecolor:accent1;mso-border-left-themetint:
+  153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:accent1;
+  mso-border-themetint:153;background:#C5E0B3;mso-background-themecolor:accent6;
+  mso-background-themetint:102;padding:0cm 5.4pt 0cm 5.4pt;height:24.7pt'>
+  <p class=MsoNormal align=center style='text-align:center'><span lang=EN-GB
+  style='color:black;mso-color-alt:windowtext'>Yes</span></p>
+  </td>
+ </tr>
+ <tr style='mso-yfti-irow:6;height:24.7pt'>
+  <td width=156 valign=top style='width:117.2pt;border:solid #8EAADB 1.0pt;
+  mso-border-themecolor:accent1;mso-border-themetint:153;border-top:none;
+  mso-border-top-alt:solid #8EAADB .5pt;mso-border-top-themecolor:accent1;
+  mso-border-top-themetint:153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:
+  accent1;mso-border-themetint:153;background:#D9E2F3;mso-background-themecolor:
+  accent1;mso-background-themetint:51;padding:0cm 5.4pt 0cm 5.4pt;height:24.7pt'>
+  <p class=MsoNormal align=right style='text-align:right;mso-yfti-cnfc:68'><b><span
+  lang=EN-GB style='color:black;mso-color-alt:windowtext'>E_DOCUMENTS</span><span
+  lang=EN-GB><o:p></o:p></span></b></p>
+  </td>
+  <td width=178 valign=top style='width:133.8pt;border-top:none;border-left:
+  none;border-bottom:solid #8EAADB 1.0pt;mso-border-bottom-themecolor:accent1;
+  mso-border-bottom-themetint:153;border-right:solid #8EAADB 1.0pt;mso-border-right-themecolor:
+  accent1;mso-border-right-themetint:153;mso-border-top-alt:solid #8EAADB .5pt;
+  mso-border-top-themecolor:accent1;mso-border-top-themetint:153;mso-border-left-alt:
+  solid #8EAADB .5pt;mso-border-left-themecolor:accent1;mso-border-left-themetint:
+  153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:accent1;
+  mso-border-themetint:153;background:#D9E2F3;mso-background-themecolor:accent1;
+  mso-background-themetint:51;padding:0cm 5.4pt 0cm 5.4pt;height:24.7pt'>
+  <p class=MsoNormal align=right style='text-align:right;mso-yfti-cnfc:64'><span
+  lang=EN-GB style='color:black;mso-color-alt:windowtext'>Add/Delete Files</span></p>
+  </td>
+  <td width=94 valign=top style='width:70.2pt;border-top:none;border-left:none;
+  border-bottom:solid #8EAADB 1.0pt;mso-border-bottom-themecolor:accent1;
+  mso-border-bottom-themetint:153;border-right:solid #8EAADB 1.0pt;mso-border-right-themecolor:
+  accent1;mso-border-right-themetint:153;mso-border-top-alt:solid #8EAADB .5pt;
+  mso-border-top-themecolor:accent1;mso-border-top-themetint:153;mso-border-left-alt:
+  solid #8EAADB .5pt;mso-border-left-themecolor:accent1;mso-border-left-themetint:
+  153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:accent1;
+  mso-border-themetint:153;background:#D9E2F3;mso-background-themecolor:accent1;
+  mso-background-themetint:51;padding:0cm 5.4pt 0cm 5.4pt;height:24.7pt'>
+  <p class=MsoNormal align=center style='text-align:center;mso-yfti-cnfc:64'><span
+  lang=EN-GB style='color:black;mso-color-alt:windowtext'>No</span></p>
+  </td>
+  <td width=86 valign=top style='width:64.85pt;border-top:none;border-left:
+  none;border-bottom:solid #8EAADB 1.0pt;mso-border-bottom-themecolor:accent1;
+  mso-border-bottom-themetint:153;border-right:solid #8EAADB 1.0pt;mso-border-right-themecolor:
+  accent1;mso-border-right-themetint:153;mso-border-top-alt:solid #4472C4 .5pt;
+  mso-border-top-themecolor:accent1;mso-border-left-alt:solid #8EAADB .5pt;
+  mso-border-left-themecolor:accent1;mso-border-left-themetint:153;mso-border-alt:
+  solid #8EAADB .5pt;mso-border-themecolor:accent1;mso-border-themetint:153;
+  mso-border-top-alt:solid #4472C4 .5pt;mso-border-top-themecolor:accent1;
+  background:#C5E0B3;mso-background-themecolor:accent6;mso-background-themetint:
+  102;padding:0cm 5.4pt 0cm 5.4pt;height:24.7pt'>
+  <p class=MsoNormal align=center style='text-align:center;mso-yfti-cnfc:64'><span
+  lang=EN-GB style='color:black;mso-color-alt:windowtext'>Member</span></p>
+  </td>
+  <td width=72 valign=top style='width:54.05pt;border-top:none;border-left:
+  none;border-bottom:solid #8EAADB 1.0pt;mso-border-bottom-themecolor:accent1;
+  mso-border-bottom-themetint:153;border-right:solid #8EAADB 1.0pt;mso-border-right-themecolor:
+  accent1;mso-border-right-themetint:153;mso-border-top-alt:solid #4472C4 .5pt;
+  mso-border-top-themecolor:accent1;mso-border-left-alt:solid #8EAADB .5pt;
+  mso-border-left-themecolor:accent1;mso-border-left-themetint:153;mso-border-alt:
+  solid #8EAADB .5pt;mso-border-themecolor:accent1;mso-border-themetint:153;
+  mso-border-top-alt:solid #4472C4 .5pt;mso-border-top-themecolor:accent1;
+  background:#C5E0B3;mso-background-themecolor:accent6;mso-background-themetint:
+  102;padding:0cm 5.4pt 0cm 5.4pt;height:24.7pt'>
+  <p class=MsoNormal align=center style='text-align:center;mso-yfti-cnfc:64'><span
+  lang=EN-GB style='color:black;mso-color-alt:windowtext'>Member</span></p>
+  </td>
+  <td width=68 valign=top style='width:50.85pt;border-top:none;border-left:
+  none;border-bottom:solid #8EAADB 1.0pt;mso-border-bottom-themecolor:accent1;
+  mso-border-bottom-themetint:153;border-right:solid #8EAADB 1.0pt;mso-border-right-themecolor:
+  accent1;mso-border-right-themetint:153;mso-border-top-alt:solid #4472C4 .5pt;
+  mso-border-top-themecolor:accent1;mso-border-left-alt:solid #8EAADB .5pt;
+  mso-border-left-themecolor:accent1;mso-border-left-themetint:153;mso-border-alt:
+  solid #8EAADB .5pt;mso-border-themecolor:accent1;mso-border-themetint:153;
+  mso-border-top-alt:solid #4472C4 .5pt;mso-border-top-themecolor:accent1;
+  background:#C5E0B3;mso-background-themecolor:accent6;mso-background-themetint:
+  102;padding:0cm 5.4pt 0cm 5.4pt;height:24.7pt'>
+  <p class=MsoNormal align=center style='text-align:center;mso-yfti-cnfc:64'><span
+  lang=EN-GB style='color:black;mso-color-alt:windowtext'>Yes</span></p>
+  </td>
+  <td width=81 valign=top style='width:61.1pt;border-top:none;border-left:none;
+  border-bottom:solid #8EAADB 1.0pt;mso-border-bottom-themecolor:accent1;
+  mso-border-bottom-themetint:153;border-right:solid #8EAADB 1.0pt;mso-border-right-themecolor:
+  accent1;mso-border-right-themetint:153;mso-border-top-alt:solid #4472C4 .5pt;
+  mso-border-top-themecolor:accent1;mso-border-left-alt:solid #8EAADB .5pt;
+  mso-border-left-themecolor:accent1;mso-border-left-themetint:153;mso-border-alt:
+  solid #8EAADB .5pt;mso-border-themecolor:accent1;mso-border-themetint:153;
+  mso-border-top-alt:solid #4472C4 .5pt;mso-border-top-themecolor:accent1;
+  background:#C5E0B3;mso-background-themecolor:accent6;mso-background-themetint:
+  102;padding:0cm 5.4pt 0cm 5.4pt;height:24.7pt'>
+  <p class=MsoNormal align=center style='text-align:center;mso-yfti-cnfc:64'><span
+  lang=EN-GB style='color:black;mso-color-alt:windowtext'>Yes</span></p>
+  </td>
+ </tr>
+ <tr style='mso-yfti-irow:7;height:24.7pt'>
+  <td width=156 valign=top style='width:117.2pt;border:solid #8EAADB 1.0pt;
+  mso-border-themecolor:accent1;mso-border-themetint:153;border-top:none;
+  mso-border-top-alt:solid #8EAADB .5pt;mso-border-top-themecolor:accent1;
+  mso-border-top-themetint:153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:
+  accent1;mso-border-themetint:153;padding:0cm 5.4pt 0cm 5.4pt;height:24.7pt'>
+  <p class=MsoNormal align=right style='text-align:right;mso-yfti-cnfc:4'><b><span
+  lang=EN-GB>E_FOLDERS<o:p></o:p></span></b></p>
+  </td>
+  <td width=178 valign=top style='width:133.8pt;border-top:none;border-left:
+  none;border-bottom:solid #8EAADB 1.0pt;mso-border-bottom-themecolor:accent1;
+  mso-border-bottom-themetint:153;border-right:solid #8EAADB 1.0pt;mso-border-right-themecolor:
+  accent1;mso-border-right-themetint:153;mso-border-top-alt:solid #8EAADB .5pt;
+  mso-border-top-themecolor:accent1;mso-border-top-themetint:153;mso-border-left-alt:
+  solid #8EAADB .5pt;mso-border-left-themecolor:accent1;mso-border-left-themetint:
+  153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:accent1;
+  mso-border-themetint:153;padding:0cm 5.4pt 0cm 5.4pt;height:24.7pt'>
+  <p class=MsoNormal align=right style='text-align:right'><span lang=EN-GB>Add/Delete
+  Folders</span></p>
+  </td>
+  <td width=94 valign=top style='width:70.2pt;border-top:none;border-left:none;
+  border-bottom:solid #8EAADB 1.0pt;mso-border-bottom-themecolor:accent1;
+  mso-border-bottom-themetint:153;border-right:solid #8EAADB 1.0pt;mso-border-right-themecolor:
+  accent1;mso-border-right-themetint:153;mso-border-top-alt:solid #8EAADB .5pt;
+  mso-border-top-themecolor:accent1;mso-border-top-themetint:153;mso-border-left-alt:
+  solid #8EAADB .5pt;mso-border-left-themecolor:accent1;mso-border-left-themetint:
+  153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:accent1;
+  mso-border-themetint:153;padding:0cm 5.4pt 0cm 5.4pt;height:24.7pt'>
+  <p class=MsoNormal align=center style='text-align:center'><span lang=EN-GB>No</span></p>
+  </td>
+  <td width=86 valign=top style='width:64.85pt;border-top:none;border-left:
+  none;border-bottom:solid #8EAADB 1.0pt;mso-border-bottom-themecolor:accent1;
+  mso-border-bottom-themetint:153;border-right:solid #8EAADB 1.0pt;mso-border-right-themecolor:
+  accent1;mso-border-right-themetint:153;mso-border-top-alt:solid #8EAADB .5pt;
+  mso-border-top-themecolor:accent1;mso-border-top-themetint:153;mso-border-left-alt:
+  solid #8EAADB .5pt;mso-border-left-themecolor:accent1;mso-border-left-themetint:
+  153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:accent1;
+  mso-border-themetint:153;background:#C5E0B3;mso-background-themecolor:accent6;
+  mso-background-themetint:102;padding:0cm 5.4pt 0cm 5.4pt;height:24.7pt'>
+  <p class=MsoNormal align=center style='text-align:center'><span lang=EN-GB
+  style='color:black;mso-color-alt:windowtext'>Member</span></p>
+  </td>
+  <td width=72 valign=top style='width:54.05pt;border-top:none;border-left:
+  none;border-bottom:solid #8EAADB 1.0pt;mso-border-bottom-themecolor:accent1;
+  mso-border-bottom-themetint:153;border-right:solid #8EAADB 1.0pt;mso-border-right-themecolor:
+  accent1;mso-border-right-themetint:153;mso-border-top-alt:solid #8EAADB .5pt;
+  mso-border-top-themecolor:accent1;mso-border-top-themetint:153;mso-border-left-alt:
+  solid #8EAADB .5pt;mso-border-left-themecolor:accent1;mso-border-left-themetint:
+  153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:accent1;
+  mso-border-themetint:153;background:#C5E0B3;mso-background-themecolor:accent6;
+  mso-background-themetint:102;padding:0cm 5.4pt 0cm 5.4pt;height:24.7pt'>
+  <p class=MsoNormal align=center style='text-align:center'><span lang=EN-GB
+  style='color:black;mso-color-alt:windowtext'>Member</span></p>
+  </td>
+  <td width=68 valign=top style='width:50.85pt;border-top:none;border-left:
+  none;border-bottom:solid #8EAADB 1.0pt;mso-border-bottom-themecolor:accent1;
+  mso-border-bottom-themetint:153;border-right:solid #8EAADB 1.0pt;mso-border-right-themecolor:
+  accent1;mso-border-right-themetint:153;mso-border-top-alt:solid #8EAADB .5pt;
+  mso-border-top-themecolor:accent1;mso-border-top-themetint:153;mso-border-left-alt:
+  solid #8EAADB .5pt;mso-border-left-themecolor:accent1;mso-border-left-themetint:
+  153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:accent1;
+  mso-border-themetint:153;background:#C5E0B3;mso-background-themecolor:accent6;
+  mso-background-themetint:102;padding:0cm 5.4pt 0cm 5.4pt;height:24.7pt'>
+  <p class=MsoNormal align=center style='text-align:center'><span lang=EN-GB
+  style='color:black;mso-color-alt:windowtext'>Yes</span></p>
+  </td>
+  <td width=81 valign=top style='width:61.1pt;border-top:none;border-left:none;
+  border-bottom:solid #8EAADB 1.0pt;mso-border-bottom-themecolor:accent1;
+  mso-border-bottom-themetint:153;border-right:solid #8EAADB 1.0pt;mso-border-right-themecolor:
+  accent1;mso-border-right-themetint:153;mso-border-top-alt:solid #8EAADB .5pt;
+  mso-border-top-themecolor:accent1;mso-border-top-themetint:153;mso-border-left-alt:
+  solid #8EAADB .5pt;mso-border-left-themecolor:accent1;mso-border-left-themetint:
+  153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:accent1;
+  mso-border-themetint:153;background:#C5E0B3;mso-background-themecolor:accent6;
+  mso-background-themetint:102;padding:0cm 5.4pt 0cm 5.4pt;height:24.7pt'>
+  <p class=MsoNormal align=center style='text-align:center'><span lang=EN-GB
+  style='color:black;mso-color-alt:windowtext'>Yes</span></p>
+  </td>
+ </tr>
+ <tr style='mso-yfti-irow:8;height:29.1pt'>
+  <td width=156 valign=top style='width:117.2pt;border:solid #8EAADB 1.0pt;
+  mso-border-themecolor:accent1;mso-border-themetint:153;border-top:none;
+  mso-border-top-alt:solid #8EAADB .5pt;mso-border-top-themecolor:accent1;
+  mso-border-top-themetint:153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:
+  accent1;mso-border-themetint:153;background:#D9E2F3;mso-background-themecolor:
+  accent1;mso-background-themetint:51;padding:0cm 5.4pt 0cm 5.4pt;height:29.1pt'>
+  <p class=MsoNormal align=right style='text-align:right;mso-yfti-cnfc:68'><b><span
+  lang=EN-GB style='color:black;mso-color-alt:windowtext'>U_DOCUMENTS U_FOLDER</span><span
+  lang=EN-GB><o:p></o:p></span></b></p>
+  </td>
+  <td width=178 valign=top style='width:133.8pt;border-top:none;border-left:
+  none;border-bottom:solid #8EAADB 1.0pt;mso-border-bottom-themecolor:accent1;
+  mso-border-bottom-themetint:153;border-right:solid #8EAADB 1.0pt;mso-border-right-themecolor:
+  accent1;mso-border-right-themetint:153;mso-border-top-alt:solid #8EAADB .5pt;
+  mso-border-top-themecolor:accent1;mso-border-top-themetint:153;mso-border-left-alt:
+  solid #8EAADB .5pt;mso-border-left-themecolor:accent1;mso-border-left-themetint:
+  153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:accent1;
+  mso-border-themetint:153;background:#D9E2F3;mso-background-themecolor:accent1;
+  mso-background-themetint:51;padding:0cm 5.4pt 0cm 5.4pt;height:29.1pt'>
+  <p class=MsoNormal align=right style='text-align:right;mso-yfti-cnfc:64'><span
+  lang=EN-GB style='color:black;mso-color-alt:windowtext'>Undelete File/Folder</span></p>
+  </td>
+  <td width=94 valign=top style='width:70.2pt;border-top:none;border-left:none;
+  border-bottom:solid #8EAADB 1.0pt;mso-border-bottom-themecolor:accent1;
+  mso-border-bottom-themetint:153;border-right:solid #8EAADB 1.0pt;mso-border-right-themecolor:
+  accent1;mso-border-right-themetint:153;mso-border-top-alt:solid #8EAADB .5pt;
+  mso-border-top-themecolor:accent1;mso-border-top-themetint:153;mso-border-left-alt:
+  solid #8EAADB .5pt;mso-border-left-themecolor:accent1;mso-border-left-themetint:
+  153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:accent1;
+  mso-border-themetint:153;background:#D9E2F3;mso-background-themecolor:accent1;
+  mso-background-themetint:51;padding:0cm 5.4pt 0cm 5.4pt;height:29.1pt'>
+  <p class=MsoNormal align=center style='text-align:center;mso-yfti-cnfc:64'><span
+  lang=EN-GB style='color:black;mso-color-alt:windowtext'>No</span></p>
+  </td>
+  <td width=86 valign=top style='width:64.85pt;border-top:none;border-left:
+  none;border-bottom:solid #8EAADB 1.0pt;mso-border-bottom-themecolor:accent1;
+  mso-border-bottom-themetint:153;border-right:solid #8EAADB 1.0pt;mso-border-right-themecolor:
+  accent1;mso-border-right-themetint:153;mso-border-top-alt:solid #8EAADB .5pt;
+  mso-border-top-themecolor:accent1;mso-border-top-themetint:153;mso-border-left-alt:
+  solid #8EAADB .5pt;mso-border-left-themecolor:accent1;mso-border-left-themetint:
+  153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:accent1;
+  mso-border-themetint:153;background:#C5E0B3;mso-background-themecolor:accent6;
+  mso-background-themetint:102;padding:0cm 5.4pt 0cm 5.4pt;height:29.1pt'>
+  <p class=MsoNormal align=center style='text-align:center;mso-yfti-cnfc:64'><span
+  lang=EN-GB style='color:black;mso-color-alt:windowtext'>Member</span></p>
+  </td>
+  <td width=72 valign=top style='width:54.05pt;border-top:none;border-left:
+  none;border-bottom:solid #8EAADB 1.0pt;mso-border-bottom-themecolor:accent1;
+  mso-border-bottom-themetint:153;border-right:solid #8EAADB 1.0pt;mso-border-right-themecolor:
+  accent1;mso-border-right-themetint:153;mso-border-top-alt:solid #8EAADB .5pt;
+  mso-border-top-themecolor:accent1;mso-border-top-themetint:153;mso-border-left-alt:
+  solid #8EAADB .5pt;mso-border-left-themecolor:accent1;mso-border-left-themetint:
+  153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:accent1;
+  mso-border-themetint:153;background:#C5E0B3;mso-background-themecolor:accent6;
+  mso-background-themetint:102;padding:0cm 5.4pt 0cm 5.4pt;height:29.1pt'>
+  <p class=MsoNormal align=center style='text-align:center;mso-yfti-cnfc:64'><span
+  lang=EN-GB style='color:black;mso-color-alt:windowtext'>Member</span></p>
+  </td>
+  <td width=68 valign=top style='width:50.85pt;border-top:none;border-left:
+  none;border-bottom:solid #8EAADB 1.0pt;mso-border-bottom-themecolor:accent1;
+  mso-border-bottom-themetint:153;border-right:solid #8EAADB 1.0pt;mso-border-right-themecolor:
+  accent1;mso-border-right-themetint:153;mso-border-top-alt:solid #8EAADB .5pt;
+  mso-border-top-themecolor:accent1;mso-border-top-themetint:153;mso-border-left-alt:
+  solid #8EAADB .5pt;mso-border-left-themecolor:accent1;mso-border-left-themetint:
+  153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:accent1;
+  mso-border-themetint:153;background:#C5E0B3;mso-background-themecolor:accent6;
+  mso-background-themetint:102;padding:0cm 5.4pt 0cm 5.4pt;height:29.1pt'>
+  <p class=MsoNormal align=center style='text-align:center;mso-yfti-cnfc:64'><span
+  lang=EN-GB style='color:black;mso-color-alt:windowtext'>Yes</span></p>
+  </td>
+  <td width=81 valign=top style='width:61.1pt;border-top:none;border-left:none;
+  border-bottom:solid #8EAADB 1.0pt;mso-border-bottom-themecolor:accent1;
+  mso-border-bottom-themetint:153;border-right:solid #8EAADB 1.0pt;mso-border-right-themecolor:
+  accent1;mso-border-right-themetint:153;mso-border-top-alt:solid #8EAADB .5pt;
+  mso-border-top-themecolor:accent1;mso-border-top-themetint:153;mso-border-left-alt:
+  solid #8EAADB .5pt;mso-border-left-themecolor:accent1;mso-border-left-themetint:
+  153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:accent1;
+  mso-border-themetint:153;background:#C5E0B3;mso-background-themecolor:accent6;
+  mso-background-themetint:102;padding:0cm 5.4pt 0cm 5.4pt;height:29.1pt'>
+  <p class=MsoNormal align=center style='text-align:center;mso-yfti-cnfc:64'><span
+  lang=EN-GB style='color:black;mso-color-alt:windowtext'>Yes</span></p>
+  </td>
+ </tr>
+ <tr style='mso-yfti-irow:9;height:24.7pt'>
+  <td width=156 valign=top style='width:117.2pt;border:solid #8EAADB 1.0pt;
+  mso-border-themecolor:accent1;mso-border-themetint:153;border-top:none;
+  mso-border-top-alt:solid #8EAADB .5pt;mso-border-top-themecolor:accent1;
+  mso-border-top-themetint:153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:
+  accent1;mso-border-themetint:153;padding:0cm 5.4pt 0cm 5.4pt;height:24.7pt'>
+  <p class=MsoNormal align=right style='text-align:right;mso-yfti-cnfc:4'><b><span
+  lang=EN-GB>S_DOCUMENTS<o:p></o:p></span></b></p>
+  </td>
+  <td width=178 valign=top style='width:133.8pt;border-top:none;border-left:
+  none;border-bottom:solid #8EAADB 1.0pt;mso-border-bottom-themecolor:accent1;
+  mso-border-bottom-themetint:153;border-right:solid #8EAADB 1.0pt;mso-border-right-themecolor:
+  accent1;mso-border-right-themetint:153;mso-border-top-alt:solid #8EAADB .5pt;
+  mso-border-top-themecolor:accent1;mso-border-top-themetint:153;mso-border-left-alt:
+  solid #8EAADB .5pt;mso-border-left-themecolor:accent1;mso-border-left-themetint:
+  153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:accent1;
+  mso-border-themetint:153;padding:0cm 5.4pt 0cm 5.4pt;height:24.7pt'>
+  <p class=MsoNormal align=right style='text-align:right'><span lang=EN-GB>Share
+  a File using the URL</span></p>
+  </td>
+  <td width=94 valign=top style='width:70.2pt;border-top:none;border-left:none;
+  border-bottom:solid #8EAADB 1.0pt;mso-border-bottom-themecolor:accent1;
+  mso-border-bottom-themetint:153;border-right:solid #8EAADB 1.0pt;mso-border-right-themecolor:
+  accent1;mso-border-right-themetint:153;mso-border-top-alt:solid #8EAADB .5pt;
+  mso-border-top-themecolor:accent1;mso-border-top-themetint:153;mso-border-left-alt:
+  solid #8EAADB .5pt;mso-border-left-themecolor:accent1;mso-border-left-themetint:
+  153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:accent1;
+  mso-border-themetint:153;padding:0cm 5.4pt 0cm 5.4pt;height:24.7pt'>
+  <p class=MsoNormal align=center style='text-align:center'><span lang=EN-GB>No</span></p>
+  </td>
+  <td width=86 valign=top style='width:64.85pt;border-top:none;border-left:
+  none;border-bottom:solid #8EAADB 1.0pt;mso-border-bottom-themecolor:accent1;
+  mso-border-bottom-themetint:153;border-right:solid #8EAADB 1.0pt;mso-border-right-themecolor:
+  accent1;mso-border-right-themetint:153;mso-border-top-alt:solid #8EAADB .5pt;
+  mso-border-top-themecolor:accent1;mso-border-top-themetint:153;mso-border-left-alt:
+  solid #8EAADB .5pt;mso-border-left-themecolor:accent1;mso-border-left-themetint:
+  153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:accent1;
+  mso-border-themetint:153;background:#C5E0B3;mso-background-themecolor:accent6;
+  mso-background-themetint:102;padding:0cm 5.4pt 0cm 5.4pt;height:24.7pt'>
+  <p class=MsoNormal align=center style='text-align:center'><span lang=EN-GB
+  style='color:black;mso-color-alt:windowtext'>Member</span></p>
+  </td>
+  <td width=72 valign=top style='width:54.05pt;border-top:none;border-left:
+  none;border-bottom:solid #8EAADB 1.0pt;mso-border-bottom-themecolor:accent1;
+  mso-border-bottom-themetint:153;border-right:solid #8EAADB 1.0pt;mso-border-right-themecolor:
+  accent1;mso-border-right-themetint:153;mso-border-top-alt:solid #8EAADB .5pt;
+  mso-border-top-themecolor:accent1;mso-border-top-themetint:153;mso-border-left-alt:
+  solid #8EAADB .5pt;mso-border-left-themecolor:accent1;mso-border-left-themetint:
+  153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:accent1;
+  mso-border-themetint:153;background:#C5E0B3;mso-background-themecolor:accent6;
+  mso-background-themetint:102;padding:0cm 5.4pt 0cm 5.4pt;height:24.7pt'>
+  <p class=MsoNormal align=center style='text-align:center'><span lang=EN-GB
+  style='color:black;mso-color-alt:windowtext'>Member</span></p>
+  </td>
+  <td width=68 valign=top style='width:50.85pt;border-top:none;border-left:
+  none;border-bottom:solid #8EAADB 1.0pt;mso-border-bottom-themecolor:accent1;
+  mso-border-bottom-themetint:153;border-right:solid #8EAADB 1.0pt;mso-border-right-themecolor:
+  accent1;mso-border-right-themetint:153;mso-border-top-alt:solid #8EAADB .5pt;
+  mso-border-top-themecolor:accent1;mso-border-top-themetint:153;mso-border-left-alt:
+  solid #8EAADB .5pt;mso-border-left-themecolor:accent1;mso-border-left-themetint:
+  153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:accent1;
+  mso-border-themetint:153;background:#C5E0B3;mso-background-themecolor:accent6;
+  mso-background-themetint:102;padding:0cm 5.4pt 0cm 5.4pt;height:24.7pt'>
+  <p class=MsoNormal align=center style='text-align:center'><span lang=EN-GB
+  style='color:black;mso-color-alt:windowtext'>Yes</span></p>
+  </td>
+  <td width=81 valign=top style='width:61.1pt;border-top:none;border-left:none;
+  border-bottom:solid #8EAADB 1.0pt;mso-border-bottom-themecolor:accent1;
+  mso-border-bottom-themetint:153;border-right:solid #8EAADB 1.0pt;mso-border-right-themecolor:
+  accent1;mso-border-right-themetint:153;mso-border-top-alt:solid #8EAADB .5pt;
+  mso-border-top-themecolor:accent1;mso-border-top-themetint:153;mso-border-left-alt:
+  solid #8EAADB .5pt;mso-border-left-themecolor:accent1;mso-border-left-themetint:
+  153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:accent1;
+  mso-border-themetint:153;background:#C5E0B3;mso-background-themecolor:accent6;
+  mso-background-themetint:102;padding:0cm 5.4pt 0cm 5.4pt;height:24.7pt'>
+  <p class=MsoNormal align=center style='text-align:center'><span lang=EN-GB
+  style='color:black;mso-color-alt:windowtext'>Yes</span></p>
+  </td>
+ </tr>
+ <tr style='mso-yfti-irow:10;height:24.7pt'>
+  <td width=156 valign=top style='width:117.2pt;border:solid #8EAADB 1.0pt;
+  mso-border-themecolor:accent1;mso-border-themetint:153;border-top:none;
+  mso-border-top-alt:solid #8EAADB .5pt;mso-border-top-themecolor:accent1;
+  mso-border-top-themetint:153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:
+  accent1;mso-border-themetint:153;background:#D9E2F3;mso-background-themecolor:
+  accent1;mso-background-themetint:51;padding:0cm 5.4pt 0cm 5.4pt;height:24.7pt'>
+  <p class=MsoNormal align=right style='text-align:right;mso-yfti-cnfc:68'><b><span
+  lang=EN-GB style='color:black;mso-color-alt:windowtext'>H_DOCUMENTS</span><span
+  lang=EN-GB><o:p></o:p></span></b></p>
+  </td>
+  <td width=178 valign=top style='width:133.8pt;border-top:none;border-left:
+  none;border-bottom:solid #8EAADB 1.0pt;mso-border-bottom-themecolor:accent1;
+  mso-border-bottom-themetint:153;border-right:solid #8EAADB 1.0pt;mso-border-right-themecolor:
+  accent1;mso-border-right-themetint:153;mso-border-top-alt:solid #8EAADB .5pt;
+  mso-border-top-themecolor:accent1;mso-border-top-themetint:153;mso-border-left-alt:
+  solid #8EAADB .5pt;mso-border-left-themecolor:accent1;mso-border-left-themetint:
+  153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:accent1;
+  mso-border-themetint:153;background:#D9E2F3;mso-background-themecolor:accent1;
+  mso-background-themetint:51;padding:0cm 5.4pt 0cm 5.4pt;height:24.7pt'>
+  <p class=MsoNormal align=right style='text-align:right;mso-yfti-cnfc:64'><span
+  lang=EN-GB style='color:black;mso-color-alt:windowtext'>See Previous Versions
+  of a File</span></p>
+  </td>
+  <td width=94 valign=top style='width:70.2pt;border-top:none;border-left:none;
+  border-bottom:solid #8EAADB 1.0pt;mso-border-bottom-themecolor:accent1;
+  mso-border-bottom-themetint:153;border-right:solid #8EAADB 1.0pt;mso-border-right-themecolor:
+  accent1;mso-border-right-themetint:153;mso-border-top-alt:solid #8EAADB .5pt;
+  mso-border-top-themecolor:accent1;mso-border-top-themetint:153;mso-border-left-alt:
+  solid #8EAADB .5pt;mso-border-left-themecolor:accent1;mso-border-left-themetint:
+  153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:accent1;
+  mso-border-themetint:153;background:#D9E2F3;mso-background-themecolor:accent1;
+  mso-background-themetint:51;padding:0cm 5.4pt 0cm 5.4pt;height:24.7pt'>
+  <p class=MsoNormal align=center style='text-align:center;mso-yfti-cnfc:64'><span
+  lang=EN-GB style='color:black;mso-color-alt:windowtext'>No</span></p>
+  </td>
+  <td width=86 valign=top style='width:64.85pt;border-top:none;border-left:
+  none;border-bottom:solid #8EAADB 1.0pt;mso-border-bottom-themecolor:accent1;
+  mso-border-bottom-themetint:153;border-right:solid #8EAADB 1.0pt;mso-border-right-themecolor:
+  accent1;mso-border-right-themetint:153;mso-border-top-alt:solid #8EAADB .5pt;
+  mso-border-top-themecolor:accent1;mso-border-top-themetint:153;mso-border-left-alt:
+  solid #8EAADB .5pt;mso-border-left-themecolor:accent1;mso-border-left-themetint:
+  153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:accent1;
+  mso-border-themetint:153;background:#C5E0B3;mso-background-themecolor:accent6;
+  mso-background-themetint:102;padding:0cm 5.4pt 0cm 5.4pt;height:24.7pt'>
+  <p class=MsoNormal align=center style='text-align:center;mso-yfti-cnfc:64'><span
+  lang=EN-GB style='color:black;mso-color-alt:windowtext'>Member</span></p>
+  </td>
+  <td width=72 valign=top style='width:54.05pt;border-top:none;border-left:
+  none;border-bottom:solid #8EAADB 1.0pt;mso-border-bottom-themecolor:accent1;
+  mso-border-bottom-themetint:153;border-right:solid #8EAADB 1.0pt;mso-border-right-themecolor:
+  accent1;mso-border-right-themetint:153;mso-border-top-alt:solid #8EAADB .5pt;
+  mso-border-top-themecolor:accent1;mso-border-top-themetint:153;mso-border-left-alt:
+  solid #8EAADB .5pt;mso-border-left-themecolor:accent1;mso-border-left-themetint:
+  153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:accent1;
+  mso-border-themetint:153;background:#C5E0B3;mso-background-themecolor:accent6;
+  mso-background-themetint:102;padding:0cm 5.4pt 0cm 5.4pt;height:24.7pt'>
+  <p class=MsoNormal align=center style='text-align:center;mso-yfti-cnfc:64'><span
+  lang=EN-GB style='color:black;mso-color-alt:windowtext'>Member</span></p>
+  </td>
+  <td width=68 valign=top style='width:50.85pt;border-top:none;border-left:
+  none;border-bottom:solid #8EAADB 1.0pt;mso-border-bottom-themecolor:accent1;
+  mso-border-bottom-themetint:153;border-right:solid #8EAADB 1.0pt;mso-border-right-themecolor:
+  accent1;mso-border-right-themetint:153;mso-border-top-alt:solid #8EAADB .5pt;
+  mso-border-top-themecolor:accent1;mso-border-top-themetint:153;mso-border-left-alt:
+  solid #8EAADB .5pt;mso-border-left-themecolor:accent1;mso-border-left-themetint:
+  153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:accent1;
+  mso-border-themetint:153;background:#C5E0B3;mso-background-themecolor:accent6;
+  mso-background-themetint:102;padding:0cm 5.4pt 0cm 5.4pt;height:24.7pt'>
+  <p class=MsoNormal align=center style='text-align:center;mso-yfti-cnfc:64'><span
+  lang=EN-GB style='color:black;mso-color-alt:windowtext'>Yes</span></p>
+  </td>
+  <td width=81 valign=top style='width:61.1pt;border-top:none;border-left:none;
+  border-bottom:solid #8EAADB 1.0pt;mso-border-bottom-themecolor:accent1;
+  mso-border-bottom-themetint:153;border-right:solid #8EAADB 1.0pt;mso-border-right-themecolor:
+  accent1;mso-border-right-themetint:153;mso-border-top-alt:solid #8EAADB .5pt;
+  mso-border-top-themecolor:accent1;mso-border-top-themetint:153;mso-border-left-alt:
+  solid #8EAADB .5pt;mso-border-left-themecolor:accent1;mso-border-left-themetint:
+  153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:accent1;
+  mso-border-themetint:153;background:#C5E0B3;mso-background-themecolor:accent6;
+  mso-background-themetint:102;padding:0cm 5.4pt 0cm 5.4pt;height:24.7pt'>
+  <p class=MsoNormal align=center style='text-align:center;mso-yfti-cnfc:64'><span
+  lang=EN-GB style='color:black;mso-color-alt:windowtext'>Yes</span></p>
+  </td>
+ </tr>
+ <tr style='mso-yfti-irow:11;height:24.7pt'>
+  <td width=156 valign=top style='width:117.2pt;border:solid #8EAADB 1.0pt;
+  mso-border-themecolor:accent1;mso-border-themetint:153;border-top:none;
+  mso-border-top-alt:solid #8EAADB .5pt;mso-border-top-themecolor:accent1;
+  mso-border-top-themetint:153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:
+  accent1;mso-border-themetint:153;padding:0cm 5.4pt 0cm 5.4pt;height:24.7pt'>
+  <p class=MsoNormal align=right style='text-align:right;mso-yfti-cnfc:4'><b><span
+  lang=EN-GB>V_POWER<o:p></o:p></span></b></p>
+  </td>
+  <td width=178 valign=top style='width:133.8pt;border-top:none;border-left:
+  none;border-bottom:solid #8EAADB 1.0pt;mso-border-bottom-themecolor:accent1;
+  mso-border-bottom-themetint:153;border-right:solid #8EAADB 1.0pt;mso-border-right-themecolor:
+  accent1;mso-border-right-themetint:153;mso-border-top-alt:solid #8EAADB .5pt;
+  mso-border-top-themecolor:accent1;mso-border-top-themetint:153;mso-border-left-alt:
+  solid #8EAADB .5pt;mso-border-left-themecolor:accent1;mso-border-left-themetint:
+  153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:accent1;
+  mso-border-themetint:153;padding:0cm 5.4pt 0cm 5.4pt;height:24.7pt'>
+  <p class=MsoNormal align=right style='text-align:right'><span lang=EN-GB>Access
+  the system as a power user</span></p>
+  </td>
+  <td width=94 valign=top style='width:70.2pt;border-top:none;border-left:none;
+  border-bottom:solid #8EAADB 1.0pt;mso-border-bottom-themecolor:accent1;
+  mso-border-bottom-themetint:153;border-right:solid #8EAADB 1.0pt;mso-border-right-themecolor:
+  accent1;mso-border-right-themetint:153;mso-border-top-alt:solid #8EAADB .5pt;
+  mso-border-top-themecolor:accent1;mso-border-top-themetint:153;mso-border-left-alt:
+  solid #8EAADB .5pt;mso-border-left-themecolor:accent1;mso-border-left-themetint:
+  153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:accent1;
+  mso-border-themetint:153;padding:0cm 5.4pt 0cm 5.4pt;height:24.7pt'>
+  <p class=MsoNormal align=center style='text-align:center'><span lang=EN-GB>No</span></p>
+  </td>
+  <td width=86 valign=top style='width:64.85pt;border-top:none;border-left:
+  none;border-bottom:solid #8EAADB 1.0pt;mso-border-bottom-themecolor:accent1;
+  mso-border-bottom-themetint:153;border-right:solid #8EAADB 1.0pt;mso-border-right-themecolor:
+  accent1;mso-border-right-themetint:153;mso-border-top-alt:solid #8EAADB .5pt;
+  mso-border-top-themecolor:accent1;mso-border-top-themetint:153;mso-border-left-alt:
+  solid #8EAADB .5pt;mso-border-left-themecolor:accent1;mso-border-left-themetint:
+  153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:accent1;
+  mso-border-themetint:153;padding:0cm 5.4pt 0cm 5.4pt;height:24.7pt'>
+  <p class=MsoNormal align=center style='text-align:center'><span lang=EN-GB>No</span></p>
+  </td>
+  <td width=72 valign=top style='width:54.05pt;border-top:none;border-left:
+  none;border-bottom:solid #8EAADB 1.0pt;mso-border-bottom-themecolor:accent1;
+  mso-border-bottom-themetint:153;border-right:solid #8EAADB 1.0pt;mso-border-right-themecolor:
+  accent1;mso-border-right-themetint:153;mso-border-top-alt:solid #8EAADB .5pt;
+  mso-border-top-themecolor:accent1;mso-border-top-themetint:153;mso-border-left-alt:
+  solid #8EAADB .5pt;mso-border-left-themecolor:accent1;mso-border-left-themetint:
+  153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:accent1;
+  mso-border-themetint:153;background:#C5E0B3;mso-background-themecolor:accent6;
+  mso-background-themetint:102;padding:0cm 5.4pt 0cm 5.4pt;height:24.7pt'>
+  <p class=MsoNormal align=center style='text-align:center'><span lang=EN-GB
+  style='color:black;mso-color-alt:windowtext'>Yes</span></p>
+  </td>
+  <td width=68 valign=top style='width:50.85pt;border-top:none;border-left:
+  none;border-bottom:solid #8EAADB 1.0pt;mso-border-bottom-themecolor:accent1;
+  mso-border-bottom-themetint:153;border-right:solid #8EAADB 1.0pt;mso-border-right-themecolor:
+  accent1;mso-border-right-themetint:153;mso-border-top-alt:solid #8EAADB .5pt;
+  mso-border-top-themecolor:accent1;mso-border-top-themetint:153;mso-border-left-alt:
+  solid #8EAADB .5pt;mso-border-left-themecolor:accent1;mso-border-left-themetint:
+  153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:accent1;
+  mso-border-themetint:153;background:#C5E0B3;mso-background-themecolor:accent6;
+  mso-background-themetint:102;padding:0cm 5.4pt 0cm 5.4pt;height:24.7pt'>
+  <p class=MsoNormal align=center style='text-align:center'><span lang=EN-GB
+  style='color:black;mso-color-alt:windowtext'>Yes</span></p>
+  </td>
+  <td width=81 valign=top style='width:61.1pt;border-top:none;border-left:none;
+  border-bottom:solid #8EAADB 1.0pt;mso-border-bottom-themecolor:accent1;
+  mso-border-bottom-themetint:153;border-right:solid #8EAADB 1.0pt;mso-border-right-themecolor:
+  accent1;mso-border-right-themetint:153;mso-border-top-alt:solid #8EAADB .5pt;
+  mso-border-top-themecolor:accent1;mso-border-top-themetint:153;mso-border-left-alt:
+  solid #8EAADB .5pt;mso-border-left-themecolor:accent1;mso-border-left-themetint:
+  153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:accent1;
+  mso-border-themetint:153;background:#C5E0B3;mso-background-themecolor:accent6;
+  mso-background-themetint:102;padding:0cm 5.4pt 0cm 5.4pt;height:24.7pt'>
+  <p class=MsoNormal align=center style='text-align:center'><span lang=EN-GB
+  style='color:black;mso-color-alt:windowtext'>Yes</span></p>
+  </td>
+ </tr>
+ <tr style='mso-yfti-irow:12;height:24.7pt'>
+  <td width=156 valign=top style='width:117.2pt;border:solid #8EAADB 1.0pt;
+  mso-border-themecolor:accent1;mso-border-themetint:153;border-top:none;
+  mso-border-top-alt:solid #8EAADB .5pt;mso-border-top-themecolor:accent1;
+  mso-border-top-themetint:153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:
+  accent1;mso-border-themetint:153;background:#D9E2F3;mso-background-themecolor:
+  accent1;mso-background-themetint:51;padding:0cm 5.4pt 0cm 5.4pt;height:24.7pt'>
+  <p class=MsoNormal align=right style='text-align:right;mso-yfti-cnfc:68'><b><span
+  lang=EN-GB style='color:black;mso-color-alt:windowtext'>E_GROUP_CREATE</span><span
+  lang=EN-GB><o:p></o:p></span></b></p>
+  </td>
+  <td width=178 valign=top style='width:133.8pt;border-top:none;border-left:
+  none;border-bottom:solid #8EAADB 1.0pt;mso-border-bottom-themecolor:accent1;
+  mso-border-bottom-themetint:153;border-right:solid #8EAADB 1.0pt;mso-border-right-themecolor:
+  accent1;mso-border-right-themetint:153;mso-border-top-alt:solid #8EAADB .5pt;
+  mso-border-top-themecolor:accent1;mso-border-top-themetint:153;mso-border-left-alt:
+  solid #8EAADB .5pt;mso-border-left-themecolor:accent1;mso-border-left-themetint:
+  153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:accent1;
+  mso-border-themetint:153;background:#D9E2F3;mso-background-themecolor:accent1;
+  mso-background-themetint:51;padding:0cm 5.4pt 0cm 5.4pt;height:24.7pt'>
+  <p class=MsoNormal align=right style='text-align:right;mso-yfti-cnfc:64'><span
+  lang=EN-GB style='color:black;mso-color-alt:windowtext'>Create Group</span></p>
+  </td>
+  <td width=94 valign=top style='width:70.2pt;border-top:none;border-left:none;
+  border-bottom:solid #8EAADB 1.0pt;mso-border-bottom-themecolor:accent1;
+  mso-border-bottom-themetint:153;border-right:solid #8EAADB 1.0pt;mso-border-right-themecolor:
+  accent1;mso-border-right-themetint:153;mso-border-top-alt:solid #8EAADB .5pt;
+  mso-border-top-themecolor:accent1;mso-border-top-themetint:153;mso-border-left-alt:
+  solid #8EAADB .5pt;mso-border-left-themecolor:accent1;mso-border-left-themetint:
+  153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:accent1;
+  mso-border-themetint:153;background:#D9E2F3;mso-background-themecolor:accent1;
+  mso-background-themetint:51;padding:0cm 5.4pt 0cm 5.4pt;height:24.7pt'>
+  <p class=MsoNormal align=center style='text-align:center;mso-yfti-cnfc:64'><span
+  lang=EN-GB style='color:black;mso-color-alt:windowtext'>No</span></p>
+  </td>
+  <td width=86 valign=top style='width:64.85pt;border-top:none;border-left:
+  none;border-bottom:solid #8EAADB 1.0pt;mso-border-bottom-themecolor:accent1;
+  mso-border-bottom-themetint:153;border-right:solid #8EAADB 1.0pt;mso-border-right-themecolor:
+  accent1;mso-border-right-themetint:153;mso-border-top-alt:solid #8EAADB .5pt;
+  mso-border-top-themecolor:accent1;mso-border-top-themetint:153;mso-border-left-alt:
+  solid #8EAADB .5pt;mso-border-left-themecolor:accent1;mso-border-left-themetint:
+  153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:accent1;
+  mso-border-themetint:153;background:#D9E2F3;mso-background-themecolor:accent1;
+  mso-background-themetint:51;padding:0cm 5.4pt 0cm 5.4pt;height:24.7pt'>
+  <p class=MsoNormal align=center style='text-align:center;mso-yfti-cnfc:64'><span
+  lang=EN-GB style='color:black;mso-color-alt:windowtext'>No</span></p>
+  </td>
+  <td width=72 valign=top style='width:54.05pt;border-top:none;border-left:
+  none;border-bottom:solid #8EAADB 1.0pt;mso-border-bottom-themecolor:accent1;
+  mso-border-bottom-themetint:153;border-right:solid #8EAADB 1.0pt;mso-border-right-themecolor:
+  accent1;mso-border-right-themetint:153;mso-border-top-alt:solid #8EAADB .5pt;
+  mso-border-top-themecolor:accent1;mso-border-top-themetint:153;mso-border-left-alt:
+  solid #8EAADB .5pt;mso-border-left-themecolor:accent1;mso-border-left-themetint:
+  153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:accent1;
+  mso-border-themetint:153;background:#C5E0B3;mso-background-themecolor:accent6;
+  mso-background-themetint:102;padding:0cm 5.4pt 0cm 5.4pt;height:24.7pt'>
+  <p class=MsoNormal align=center style='text-align:center;mso-yfti-cnfc:64'><span
+  lang=EN-GB style='color:black;mso-color-alt:windowtext'>Yes</span></p>
+  </td>
+  <td width=68 valign=top style='width:50.85pt;border-top:none;border-left:
+  none;border-bottom:solid #8EAADB 1.0pt;mso-border-bottom-themecolor:accent1;
+  mso-border-bottom-themetint:153;border-right:solid #8EAADB 1.0pt;mso-border-right-themecolor:
+  accent1;mso-border-right-themetint:153;mso-border-top-alt:solid #8EAADB .5pt;
+  mso-border-top-themecolor:accent1;mso-border-top-themetint:153;mso-border-left-alt:
+  solid #8EAADB .5pt;mso-border-left-themecolor:accent1;mso-border-left-themetint:
+  153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:accent1;
+  mso-border-themetint:153;background:#C5E0B3;mso-background-themecolor:accent6;
+  mso-background-themetint:102;padding:0cm 5.4pt 0cm 5.4pt;height:24.7pt'>
+  <p class=MsoNormal align=center style='text-align:center;mso-yfti-cnfc:64'><span
+  lang=EN-GB style='color:black;mso-color-alt:windowtext'>Yes</span></p>
+  </td>
+  <td width=81 valign=top style='width:61.1pt;border-top:none;border-left:none;
+  border-bottom:solid #8EAADB 1.0pt;mso-border-bottom-themecolor:accent1;
+  mso-border-bottom-themetint:153;border-right:solid #8EAADB 1.0pt;mso-border-right-themecolor:
+  accent1;mso-border-right-themetint:153;mso-border-top-alt:solid #8EAADB .5pt;
+  mso-border-top-themecolor:accent1;mso-border-top-themetint:153;mso-border-left-alt:
+  solid #8EAADB .5pt;mso-border-left-themecolor:accent1;mso-border-left-themetint:
+  153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:accent1;
+  mso-border-themetint:153;background:#C5E0B3;mso-background-themecolor:accent6;
+  mso-background-themetint:102;padding:0cm 5.4pt 0cm 5.4pt;height:24.7pt'>
+  <p class=MsoNormal align=center style='text-align:center;mso-yfti-cnfc:64'><span
+  lang=EN-GB style='color:black;mso-color-alt:windowtext'>Yes</span></p>
+  </td>
+ </tr>
+ <tr style='mso-yfti-irow:13;height:24.7pt'>
+  <td width=156 valign=top style='width:117.2pt;border:solid #8EAADB 1.0pt;
+  mso-border-themecolor:accent1;mso-border-themetint:153;border-top:none;
+  mso-border-top-alt:solid #8EAADB .5pt;mso-border-top-themecolor:accent1;
+  mso-border-top-themetint:153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:
+  accent1;mso-border-themetint:153;padding:0cm 5.4pt 0cm 5.4pt;height:24.7pt'>
+  <p class=MsoNormal align=right style='text-align:right;mso-yfti-cnfc:4'><b><span
+  lang=EN-GB>E_GROUP_DELETE<o:p></o:p></span></b></p>
+  </td>
+  <td width=178 valign=top style='width:133.8pt;border-top:none;border-left:
+  none;border-bottom:solid #8EAADB 1.0pt;mso-border-bottom-themecolor:accent1;
+  mso-border-bottom-themetint:153;border-right:solid #8EAADB 1.0pt;mso-border-right-themecolor:
+  accent1;mso-border-right-themetint:153;mso-border-top-alt:solid #8EAADB .5pt;
+  mso-border-top-themecolor:accent1;mso-border-top-themetint:153;mso-border-left-alt:
+  solid #8EAADB .5pt;mso-border-left-themecolor:accent1;mso-border-left-themetint:
+  153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:accent1;
+  mso-border-themetint:153;padding:0cm 5.4pt 0cm 5.4pt;height:24.7pt'>
+  <p class=MsoNormal align=right style='text-align:right'><span lang=EN-GB>Delete
+  Group</span></p>
+  </td>
+  <td width=94 valign=top style='width:70.2pt;border-top:none;border-left:none;
+  border-bottom:solid #8EAADB 1.0pt;mso-border-bottom-themecolor:accent1;
+  mso-border-bottom-themetint:153;border-right:solid #8EAADB 1.0pt;mso-border-right-themecolor:
+  accent1;mso-border-right-themetint:153;mso-border-top-alt:solid #8EAADB .5pt;
+  mso-border-top-themecolor:accent1;mso-border-top-themetint:153;mso-border-left-alt:
+  solid #8EAADB .5pt;mso-border-left-themecolor:accent1;mso-border-left-themetint:
+  153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:accent1;
+  mso-border-themetint:153;padding:0cm 5.4pt 0cm 5.4pt;height:24.7pt'>
+  <p class=MsoNormal align=center style='text-align:center'><span lang=EN-GB>No</span></p>
+  </td>
+  <td width=86 valign=top style='width:64.85pt;border-top:none;border-left:
+  none;border-bottom:solid #8EAADB 1.0pt;mso-border-bottom-themecolor:accent1;
+  mso-border-bottom-themetint:153;border-right:solid #8EAADB 1.0pt;mso-border-right-themecolor:
+  accent1;mso-border-right-themetint:153;mso-border-top-alt:solid #8EAADB .5pt;
+  mso-border-top-themecolor:accent1;mso-border-top-themetint:153;mso-border-left-alt:
+  solid #8EAADB .5pt;mso-border-left-themecolor:accent1;mso-border-left-themetint:
+  153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:accent1;
+  mso-border-themetint:153;padding:0cm 5.4pt 0cm 5.4pt;height:24.7pt'>
+  <p class=MsoNormal align=center style='text-align:center'><span lang=EN-GB>No</span></p>
+  </td>
+  <td width=72 valign=top style='width:54.05pt;border-top:none;border-left:
+  none;border-bottom:solid #8EAADB 1.0pt;mso-border-bottom-themecolor:accent1;
+  mso-border-bottom-themetint:153;border-right:solid #8EAADB 1.0pt;mso-border-right-themecolor:
+  accent1;mso-border-right-themetint:153;mso-border-top-alt:solid #8EAADB .5pt;
+  mso-border-top-themecolor:accent1;mso-border-top-themetint:153;mso-border-left-alt:
+  solid #8EAADB .5pt;mso-border-left-themecolor:accent1;mso-border-left-themetint:
+  153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:accent1;
+  mso-border-themetint:153;background:#C5E0B3;mso-background-themecolor:accent6;
+  mso-background-themetint:102;padding:0cm 5.4pt 0cm 5.4pt;height:24.7pt'>
+  <p class=MsoNormal align=center style='text-align:center'><span lang=EN-GB
+  style='color:black;mso-color-alt:windowtext'>Owner</span></p>
+  </td>
+  <td width=68 valign=top style='width:50.85pt;border-top:none;border-left:
+  none;border-bottom:solid #8EAADB 1.0pt;mso-border-bottom-themecolor:accent1;
+  mso-border-bottom-themetint:153;border-right:solid #8EAADB 1.0pt;mso-border-right-themecolor:
+  accent1;mso-border-right-themetint:153;mso-border-top-alt:solid #8EAADB .5pt;
+  mso-border-top-themecolor:accent1;mso-border-top-themetint:153;mso-border-left-alt:
+  solid #8EAADB .5pt;mso-border-left-themecolor:accent1;mso-border-left-themetint:
+  153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:accent1;
+  mso-border-themetint:153;background:#C5E0B3;mso-background-themecolor:accent6;
+  mso-background-themetint:102;padding:0cm 5.4pt 0cm 5.4pt;height:24.7pt'>
+  <p class=MsoNormal align=center style='text-align:center'><span lang=EN-GB
+  style='color:black;mso-color-alt:windowtext'>Yes</span></p>
+  </td>
+  <td width=81 valign=top style='width:61.1pt;border-top:none;border-left:none;
+  border-bottom:solid #8EAADB 1.0pt;mso-border-bottom-themecolor:accent1;
+  mso-border-bottom-themetint:153;border-right:solid #8EAADB 1.0pt;mso-border-right-themecolor:
+  accent1;mso-border-right-themetint:153;mso-border-top-alt:solid #8EAADB .5pt;
+  mso-border-top-themecolor:accent1;mso-border-top-themetint:153;mso-border-left-alt:
+  solid #8EAADB .5pt;mso-border-left-themecolor:accent1;mso-border-left-themetint:
+  153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:accent1;
+  mso-border-themetint:153;background:#C5E0B3;mso-background-themecolor:accent6;
+  mso-background-themetint:102;padding:0cm 5.4pt 0cm 5.4pt;height:24.7pt'>
+  <p class=MsoNormal align=center style='text-align:center'><span lang=EN-GB
+  style='color:black;mso-color-alt:windowtext'>Yes</span></p>
+  </td>
+ </tr>
+ <tr style='mso-yfti-irow:14;height:22.7pt'>
+  <td width=156 valign=top style='width:117.2pt;border:solid #8EAADB 1.0pt;
+  mso-border-themecolor:accent1;mso-border-themetint:153;border-top:none;
+  mso-border-top-alt:solid #8EAADB .5pt;mso-border-top-themecolor:accent1;
+  mso-border-top-themetint:153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:
+  accent1;mso-border-themetint:153;background:#D9E2F3;mso-background-themecolor:
+  accent1;mso-background-themetint:51;padding:0cm 5.4pt 0cm 5.4pt;height:22.7pt'>
+  <p class=MsoNormal align=right style='text-align:right;mso-yfti-cnfc:68'><b><span
+  lang=EN-GB style='color:black;mso-color-alt:windowtext'>X_DOCUMENTS X_FOLDERS</span><span
+  lang=EN-GB><o:p></o:p></span></b></p>
+  </td>
+  <td width=178 valign=top style='width:133.8pt;border-top:none;border-left:
+  none;border-bottom:solid #8EAADB 1.0pt;mso-border-bottom-themecolor:accent1;
+  mso-border-bottom-themetint:153;border-right:solid #8EAADB 1.0pt;mso-border-right-themecolor:
+  accent1;mso-border-right-themetint:153;mso-border-top-alt:solid #8EAADB .5pt;
+  mso-border-top-themecolor:accent1;mso-border-top-themetint:153;mso-border-left-alt:
+  solid #8EAADB .5pt;mso-border-left-themecolor:accent1;mso-border-left-themetint:
+  153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:accent1;
+  mso-border-themetint:153;background:#D9E2F3;mso-background-themecolor:accent1;
+  mso-background-themetint:51;padding:0cm 5.4pt 0cm 5.4pt;height:22.7pt'>
+  <p class=MsoNormal align=right style='text-align:right;mso-yfti-cnfc:64'><span
+  lang=EN-GB style='color:black;mso-color-alt:windowtext'>Purge File/Folder</span></p>
+  </td>
+  <td width=94 valign=top style='width:70.2pt;border-top:none;border-left:none;
+  border-bottom:solid #8EAADB 1.0pt;mso-border-bottom-themecolor:accent1;
+  mso-border-bottom-themetint:153;border-right:solid #8EAADB 1.0pt;mso-border-right-themecolor:
+  accent1;mso-border-right-themetint:153;mso-border-top-alt:solid #8EAADB .5pt;
+  mso-border-top-themecolor:accent1;mso-border-top-themetint:153;mso-border-left-alt:
+  solid #8EAADB .5pt;mso-border-left-themecolor:accent1;mso-border-left-themetint:
+  153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:accent1;
+  mso-border-themetint:153;background:#D9E2F3;mso-background-themecolor:accent1;
+  mso-background-themetint:51;padding:0cm 5.4pt 0cm 5.4pt;height:22.7pt'>
+  <p class=MsoNormal align=center style='text-align:center;mso-yfti-cnfc:64'><span
+  lang=EN-GB style='color:black;mso-color-alt:windowtext'>No</span></p>
+  </td>
+  <td width=86 valign=top style='width:64.85pt;border-top:none;border-left:
+  none;border-bottom:solid #8EAADB 1.0pt;mso-border-bottom-themecolor:accent1;
+  mso-border-bottom-themetint:153;border-right:solid #8EAADB 1.0pt;mso-border-right-themecolor:
+  accent1;mso-border-right-themetint:153;mso-border-top-alt:solid #8EAADB .5pt;
+  mso-border-top-themecolor:accent1;mso-border-top-themetint:153;mso-border-left-alt:
+  solid #8EAADB .5pt;mso-border-left-themecolor:accent1;mso-border-left-themetint:
+  153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:accent1;
+  mso-border-themetint:153;background:#D9E2F3;mso-background-themecolor:accent1;
+  mso-background-themetint:51;padding:0cm 5.4pt 0cm 5.4pt;height:22.7pt'>
+  <p class=MsoNormal align=center style='text-align:center;mso-yfti-cnfc:64'><span
+  lang=EN-GB style='color:black;mso-color-alt:windowtext'>No</span></p>
+  </td>
+  <td width=72 valign=top style='width:54.05pt;border-top:none;border-left:
+  none;border-bottom:solid #8EAADB 1.0pt;mso-border-bottom-themecolor:accent1;
+  mso-border-bottom-themetint:153;border-right:solid #8EAADB 1.0pt;mso-border-right-themecolor:
+  accent1;mso-border-right-themetint:153;mso-border-top-alt:solid #8EAADB .5pt;
+  mso-border-top-themecolor:accent1;mso-border-top-themetint:153;mso-border-left-alt:
+  solid #8EAADB .5pt;mso-border-left-themecolor:accent1;mso-border-left-themetint:
+  153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:accent1;
+  mso-border-themetint:153;background:#C5E0B3;mso-background-themecolor:accent6;
+  mso-background-themetint:102;padding:0cm 5.4pt 0cm 5.4pt;height:22.7pt'>
+  <p class=MsoNormal align=center style='text-align:center;mso-yfti-cnfc:64'><span
+  lang=EN-GB style='color:black;mso-color-alt:windowtext'>Owner</span></p>
+  </td>
+  <td width=68 valign=top style='width:50.85pt;border-top:none;border-left:
+  none;border-bottom:solid #8EAADB 1.0pt;mso-border-bottom-themecolor:accent1;
+  mso-border-bottom-themetint:153;border-right:solid #8EAADB 1.0pt;mso-border-right-themecolor:
+  accent1;mso-border-right-themetint:153;mso-border-top-alt:solid #8EAADB .5pt;
+  mso-border-top-themecolor:accent1;mso-border-top-themetint:153;mso-border-left-alt:
+  solid #8EAADB .5pt;mso-border-left-themecolor:accent1;mso-border-left-themetint:
+  153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:accent1;
+  mso-border-themetint:153;background:#C5E0B3;mso-background-themecolor:accent6;
+  mso-background-themetint:102;padding:0cm 5.4pt 0cm 5.4pt;height:22.7pt'>
+  <p class=MsoNormal align=center style='text-align:center;mso-yfti-cnfc:64'><span
+  lang=EN-GB style='color:black;mso-color-alt:windowtext'>Yes</span></p>
+  </td>
+  <td width=81 valign=top style='width:61.1pt;border-top:none;border-left:none;
+  border-bottom:solid #8EAADB 1.0pt;mso-border-bottom-themecolor:accent1;
+  mso-border-bottom-themetint:153;border-right:solid #8EAADB 1.0pt;mso-border-right-themecolor:
+  accent1;mso-border-right-themetint:153;mso-border-top-alt:solid #8EAADB .5pt;
+  mso-border-top-themecolor:accent1;mso-border-top-themetint:153;mso-border-left-alt:
+  solid #8EAADB .5pt;mso-border-left-themecolor:accent1;mso-border-left-themetint:
+  153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:accent1;
+  mso-border-themetint:153;background:#C5E0B3;mso-background-themecolor:accent6;
+  mso-background-themetint:102;padding:0cm 5.4pt 0cm 5.4pt;height:22.7pt'>
+  <p class=MsoNormal align=center style='text-align:center;mso-yfti-cnfc:64'><span
+  lang=EN-GB style='color:black;mso-color-alt:windowtext'>Yes</span></p>
+  </td>
+ </tr>
+ <tr style='mso-yfti-irow:15;height:24.7pt'>
+  <td width=156 valign=top style='width:117.2pt;border:solid #8EAADB 1.0pt;
+  mso-border-themecolor:accent1;mso-border-themetint:153;border-top:none;
+  mso-border-top-alt:solid #8EAADB .5pt;mso-border-top-themecolor:accent1;
+  mso-border-top-themetint:153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:
+  accent1;mso-border-themetint:153;padding:0cm 5.4pt 0cm 5.4pt;height:24.7pt'>
+  <p class=MsoNormal align=right style='text-align:right;mso-yfti-cnfc:4'><b><span
+  lang=EN-GB>E_USERS<o:p></o:p></span></b></p>
+  </td>
+  <td width=178 valign=top style='width:133.8pt;border-top:none;border-left:
+  none;border-bottom:solid #8EAADB 1.0pt;mso-border-bottom-themecolor:accent1;
+  mso-border-bottom-themetint:153;border-right:solid #8EAADB 1.0pt;mso-border-right-themecolor:
+  accent1;mso-border-right-themetint:153;mso-border-top-alt:solid #8EAADB .5pt;
+  mso-border-top-themecolor:accent1;mso-border-top-themetint:153;mso-border-left-alt:
+  solid #8EAADB .5pt;mso-border-left-themecolor:accent1;mso-border-left-themetint:
+  153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:accent1;
+  mso-border-themetint:153;padding:0cm 5.4pt 0cm 5.4pt;height:24.7pt'>
+  <p class=MsoNormal align=right style='text-align:right'><span lang=EN-GB>Add
+  a New User to the System</span></p>
+  </td>
+  <td width=94 valign=top style='width:70.2pt;border-top:none;border-left:none;
+  border-bottom:solid #8EAADB 1.0pt;mso-border-bottom-themecolor:accent1;
+  mso-border-bottom-themetint:153;border-right:solid #8EAADB 1.0pt;mso-border-right-themecolor:
+  accent1;mso-border-right-themetint:153;mso-border-top-alt:solid #8EAADB .5pt;
+  mso-border-top-themecolor:accent1;mso-border-top-themetint:153;mso-border-left-alt:
+  solid #8EAADB .5pt;mso-border-left-themecolor:accent1;mso-border-left-themetint:
+  153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:accent1;
+  mso-border-themetint:153;padding:0cm 5.4pt 0cm 5.4pt;height:24.7pt'>
+  <p class=MsoNormal align=center style='text-align:center'><span lang=EN-GB>No</span></p>
+  </td>
+  <td width=86 valign=top style='width:64.85pt;border-top:none;border-left:
+  none;border-bottom:solid #8EAADB 1.0pt;mso-border-bottom-themecolor:accent1;
+  mso-border-bottom-themetint:153;border-right:solid #8EAADB 1.0pt;mso-border-right-themecolor:
+  accent1;mso-border-right-themetint:153;mso-border-top-alt:solid #8EAADB .5pt;
+  mso-border-top-themecolor:accent1;mso-border-top-themetint:153;mso-border-left-alt:
+  solid #8EAADB .5pt;mso-border-left-themecolor:accent1;mso-border-left-themetint:
+  153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:accent1;
+  mso-border-themetint:153;padding:0cm 5.4pt 0cm 5.4pt;height:24.7pt'>
+  <p class=MsoNormal align=center style='text-align:center'><span lang=EN-GB>No</span></p>
+  </td>
+  <td width=72 valign=top style='width:54.05pt;border-top:none;border-left:
+  none;border-bottom:solid #8EAADB 1.0pt;mso-border-bottom-themecolor:accent1;
+  mso-border-bottom-themetint:153;border-right:solid #8EAADB 1.0pt;mso-border-right-themecolor:
+  accent1;mso-border-right-themetint:153;mso-border-top-alt:solid #8EAADB .5pt;
+  mso-border-top-themecolor:accent1;mso-border-top-themetint:153;mso-border-left-alt:
+  solid #8EAADB .5pt;mso-border-left-themecolor:accent1;mso-border-left-themetint:
+  153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:accent1;
+  mso-border-themetint:153;background:#C5E0B3;mso-background-themecolor:accent6;
+  mso-background-themetint:102;padding:0cm 5.4pt 0cm 5.4pt;height:24.7pt'>
+  <p class=MsoNormal align=center style='text-align:center'><span lang=EN-GB
+  style='color:black;mso-color-alt:windowtext'>No</span></p>
+  </td>
+  <td width=68 valign=top style='width:50.85pt;border-top:none;border-left:
+  none;border-bottom:solid #8EAADB 1.0pt;mso-border-bottom-themecolor:accent1;
+  mso-border-bottom-themetint:153;border-right:solid #8EAADB 1.0pt;mso-border-right-themecolor:
+  accent1;mso-border-right-themetint:153;mso-border-top-alt:solid #8EAADB .5pt;
+  mso-border-top-themecolor:accent1;mso-border-top-themetint:153;mso-border-left-alt:
+  solid #8EAADB .5pt;mso-border-left-themecolor:accent1;mso-border-left-themetint:
+  153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:accent1;
+  mso-border-themetint:153;background:#C5E0B3;mso-background-themecolor:accent6;
+  mso-background-themetint:102;padding:0cm 5.4pt 0cm 5.4pt;height:24.7pt'>
+  <p class=MsoNormal align=center style='text-align:center'><span lang=EN-GB
+  style='color:black;mso-color-alt:windowtext'>Yes</span></p>
+  </td>
+  <td width=81 valign=top style='width:61.1pt;border-top:none;border-left:none;
+  border-bottom:solid #8EAADB 1.0pt;mso-border-bottom-themecolor:accent1;
+  mso-border-bottom-themetint:153;border-right:solid #8EAADB 1.0pt;mso-border-right-themecolor:
+  accent1;mso-border-right-themetint:153;mso-border-top-alt:solid #8EAADB .5pt;
+  mso-border-top-themecolor:accent1;mso-border-top-themetint:153;mso-border-left-alt:
+  solid #8EAADB .5pt;mso-border-left-themecolor:accent1;mso-border-left-themetint:
+  153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:accent1;
+  mso-border-themetint:153;background:#C5E0B3;mso-background-themecolor:accent6;
+  mso-background-themetint:102;padding:0cm 5.4pt 0cm 5.4pt;height:24.7pt'>
+  <p class=MsoNormal align=center style='text-align:center'><span lang=EN-GB
+  style='color:black;mso-color-alt:windowtext'>Yes</span></p>
+  </td>
+ </tr>
+ <tr style='mso-yfti-irow:16;height:24.7pt'>
+  <td width=156 valign=top style='width:117.2pt;border:solid #8EAADB 1.0pt;
+  mso-border-themecolor:accent1;mso-border-themetint:153;border-top:none;
+  mso-border-top-alt:solid #8EAADB .5pt;mso-border-top-themecolor:accent1;
+  mso-border-top-themetint:153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:
+  accent1;mso-border-themetint:153;background:#D9E2F3;mso-background-themecolor:
+  accent1;mso-background-themetint:51;padding:0cm 5.4pt 0cm 5.4pt;height:24.7pt'>
+  <p class=MsoNormal align=right style='text-align:right;mso-yfti-cnfc:68'><b><span
+  lang=EN-GB style='color:black;mso-color-alt:windowtext'>E_GROUP_DETAILS</span><span
+  lang=EN-GB><o:p></o:p></span></b></p>
+  </td>
+  <td width=178 valign=top style='width:133.8pt;border-top:none;border-left:
+  none;border-bottom:solid #8EAADB 1.0pt;mso-border-bottom-themecolor:accent1;
+  mso-border-bottom-themetint:153;border-right:solid #8EAADB 1.0pt;mso-border-right-themecolor:
+  accent1;mso-border-right-themetint:153;mso-border-top-alt:solid #8EAADB .5pt;
+  mso-border-top-themecolor:accent1;mso-border-top-themetint:153;mso-border-left-alt:
+  solid #8EAADB .5pt;mso-border-left-themecolor:accent1;mso-border-left-themetint:
+  153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:accent1;
+  mso-border-themetint:153;background:#D9E2F3;mso-background-themecolor:accent1;
+  mso-background-themetint:51;padding:0cm 5.4pt 0cm 5.4pt;height:24.7pt'>
+  <p class=MsoNormal align=right style='text-align:right;mso-yfti-cnfc:64'><span
+  lang=EN-GB style='color:black;mso-color-alt:windowtext'>Edit Group Security
+  Policies</span></p>
+  </td>
+  <td width=94 valign=top style='width:70.2pt;border-top:none;border-left:none;
+  border-bottom:solid #8EAADB 1.0pt;mso-border-bottom-themecolor:accent1;
+  mso-border-bottom-themetint:153;border-right:solid #8EAADB 1.0pt;mso-border-right-themecolor:
+  accent1;mso-border-right-themetint:153;mso-border-top-alt:solid #8EAADB .5pt;
+  mso-border-top-themecolor:accent1;mso-border-top-themetint:153;mso-border-left-alt:
+  solid #8EAADB .5pt;mso-border-left-themecolor:accent1;mso-border-left-themetint:
+  153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:accent1;
+  mso-border-themetint:153;background:#D9E2F3;mso-background-themecolor:accent1;
+  mso-background-themetint:51;padding:0cm 5.4pt 0cm 5.4pt;height:24.7pt'>
+  <p class=MsoNormal align=center style='text-align:center;mso-yfti-cnfc:64'><span
+  lang=EN-GB style='color:black;mso-color-alt:windowtext'>No</span></p>
+  </td>
+  <td width=86 valign=top style='width:64.85pt;border-top:none;border-left:
+  none;border-bottom:solid #8EAADB 1.0pt;mso-border-bottom-themecolor:accent1;
+  mso-border-bottom-themetint:153;border-right:solid #8EAADB 1.0pt;mso-border-right-themecolor:
+  accent1;mso-border-right-themetint:153;mso-border-top-alt:solid #8EAADB .5pt;
+  mso-border-top-themecolor:accent1;mso-border-top-themetint:153;mso-border-left-alt:
+  solid #8EAADB .5pt;mso-border-left-themecolor:accent1;mso-border-left-themetint:
+  153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:accent1;
+  mso-border-themetint:153;background:#D9E2F3;mso-background-themecolor:accent1;
+  mso-background-themetint:51;padding:0cm 5.4pt 0cm 5.4pt;height:24.7pt'>
+  <p class=MsoNormal align=center style='text-align:center;mso-yfti-cnfc:64'><span
+  lang=EN-GB style='color:black;mso-color-alt:windowtext'>No</span></p>
+  </td>
+  <td width=72 valign=top style='width:54.05pt;border-top:none;border-left:
+  none;border-bottom:solid #8EAADB 1.0pt;mso-border-bottom-themecolor:accent1;
+  mso-border-bottom-themetint:153;border-right:solid #8EAADB 1.0pt;mso-border-right-themecolor:
+  accent1;mso-border-right-themetint:153;mso-border-top-alt:solid #8EAADB .5pt;
+  mso-border-top-themecolor:accent1;mso-border-top-themetint:153;mso-border-left-alt:
+  solid #8EAADB .5pt;mso-border-left-themecolor:accent1;mso-border-left-themetint:
+  153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:accent1;
+  mso-border-themetint:153;background:#C5E0B3;mso-background-themecolor:accent6;
+  mso-background-themetint:102;padding:0cm 5.4pt 0cm 5.4pt;height:24.7pt'>
+  <p class=MsoNormal align=center style='text-align:center;mso-yfti-cnfc:64'><span
+  lang=EN-GB style='color:black;mso-color-alt:windowtext'>Owner</span></p>
+  </td>
+  <td width=68 valign=top style='width:50.85pt;border-top:none;border-left:
+  none;border-bottom:solid #8EAADB 1.0pt;mso-border-bottom-themecolor:accent1;
+  mso-border-bottom-themetint:153;border-right:solid #8EAADB 1.0pt;mso-border-right-themecolor:
+  accent1;mso-border-right-themetint:153;mso-border-top-alt:solid #8EAADB .5pt;
+  mso-border-top-themecolor:accent1;mso-border-top-themetint:153;mso-border-left-alt:
+  solid #8EAADB .5pt;mso-border-left-themecolor:accent1;mso-border-left-themetint:
+  153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:accent1;
+  mso-border-themetint:153;background:#C5E0B3;mso-background-themecolor:accent6;
+  mso-background-themetint:102;padding:0cm 5.4pt 0cm 5.4pt;height:24.7pt'>
+  <p class=MsoNormal align=center style='text-align:center;mso-yfti-cnfc:64'><span
+  lang=EN-GB style='color:black;mso-color-alt:windowtext'>Yes</span></p>
+  </td>
+  <td width=81 valign=top style='width:61.1pt;border-top:none;border-left:none;
+  border-bottom:solid #8EAADB 1.0pt;mso-border-bottom-themecolor:accent1;
+  mso-border-bottom-themetint:153;border-right:solid #8EAADB 1.0pt;mso-border-right-themecolor:
+  accent1;mso-border-right-themetint:153;mso-border-top-alt:solid #8EAADB .5pt;
+  mso-border-top-themecolor:accent1;mso-border-top-themetint:153;mso-border-left-alt:
+  solid #8EAADB .5pt;mso-border-left-themecolor:accent1;mso-border-left-themetint:
+  153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:accent1;
+  mso-border-themetint:153;background:#C5E0B3;mso-background-themecolor:accent6;
+  mso-background-themetint:102;padding:0cm 5.4pt 0cm 5.4pt;height:24.7pt'>
+  <p class=MsoNormal align=center style='text-align:center;mso-yfti-cnfc:64'><span
+  lang=EN-GB style='color:black;mso-color-alt:windowtext'>Yes</span></p>
+  </td>
+ </tr>
+ <tr style='mso-yfti-irow:17;height:24.7pt'>
+  <td width=156 valign=top style='width:117.2pt;border:solid #8EAADB 1.0pt;
+  mso-border-themecolor:accent1;mso-border-themetint:153;border-top:none;
+  mso-border-top-alt:solid #8EAADB .5pt;mso-border-top-themecolor:accent1;
+  mso-border-top-themetint:153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:
+  accent1;mso-border-themetint:153;padding:0cm 5.4pt 0cm 5.4pt;height:24.7pt'>
+  <p class=MsoNormal align=right style='text-align:right;mso-yfti-cnfc:4'><b><span
+  lang=EN-GB>E_GROUP_MEMBERS<o:p></o:p></span></b></p>
+  </td>
+  <td width=178 valign=top style='width:133.8pt;border-top:none;border-left:
+  none;border-bottom:solid #8EAADB 1.0pt;mso-border-bottom-themecolor:accent1;
+  mso-border-bottom-themetint:153;border-right:solid #8EAADB 1.0pt;mso-border-right-themecolor:
+  accent1;mso-border-right-themetint:153;mso-border-top-alt:solid #8EAADB .5pt;
+  mso-border-top-themecolor:accent1;mso-border-top-themetint:153;mso-border-left-alt:
+  solid #8EAADB .5pt;mso-border-left-themecolor:accent1;mso-border-left-themetint:
+  153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:accent1;
+  mso-border-themetint:153;padding:0cm 5.4pt 0cm 5.4pt;height:24.7pt'>
+  <p class=MsoNormal align=right style='text-align:right'><span lang=EN-GB>Add/Remove
+  a Group Member</span></p>
+  </td>
+  <td width=94 valign=top style='width:70.2pt;border-top:none;border-left:none;
+  border-bottom:solid #8EAADB 1.0pt;mso-border-bottom-themecolor:accent1;
+  mso-border-bottom-themetint:153;border-right:solid #8EAADB 1.0pt;mso-border-right-themecolor:
+  accent1;mso-border-right-themetint:153;mso-border-top-alt:solid #8EAADB .5pt;
+  mso-border-top-themecolor:accent1;mso-border-top-themetint:153;mso-border-left-alt:
+  solid #8EAADB .5pt;mso-border-left-themecolor:accent1;mso-border-left-themetint:
+  153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:accent1;
+  mso-border-themetint:153;padding:0cm 5.4pt 0cm 5.4pt;height:24.7pt'>
+  <p class=MsoNormal align=center style='text-align:center'><span lang=EN-GB>No</span></p>
+  </td>
+  <td width=86 valign=top style='width:64.85pt;border-top:none;border-left:
+  none;border-bottom:solid #8EAADB 1.0pt;mso-border-bottom-themecolor:accent1;
+  mso-border-bottom-themetint:153;border-right:solid #8EAADB 1.0pt;mso-border-right-themecolor:
+  accent1;mso-border-right-themetint:153;mso-border-top-alt:solid #8EAADB .5pt;
+  mso-border-top-themecolor:accent1;mso-border-top-themetint:153;mso-border-left-alt:
+  solid #8EAADB .5pt;mso-border-left-themecolor:accent1;mso-border-left-themetint:
+  153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:accent1;
+  mso-border-themetint:153;padding:0cm 5.4pt 0cm 5.4pt;height:24.7pt'>
+  <p class=MsoNormal align=center style='text-align:center'><span lang=EN-GB>No</span></p>
+  </td>
+  <td width=72 valign=top style='width:54.05pt;border-top:none;border-left:
+  none;border-bottom:solid #8EAADB 1.0pt;mso-border-bottom-themecolor:accent1;
+  mso-border-bottom-themetint:153;border-right:solid #8EAADB 1.0pt;mso-border-right-themecolor:
+  accent1;mso-border-right-themetint:153;mso-border-top-alt:solid #8EAADB .5pt;
+  mso-border-top-themecolor:accent1;mso-border-top-themetint:153;mso-border-left-alt:
+  solid #8EAADB .5pt;mso-border-left-themecolor:accent1;mso-border-left-themetint:
+  153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:accent1;
+  mso-border-themetint:153;background:#C5E0B3;mso-background-themecolor:accent6;
+  mso-background-themetint:102;padding:0cm 5.4pt 0cm 5.4pt;height:24.7pt'>
+  <p class=MsoNormal align=center style='text-align:center'><span lang=EN-GB
+  style='color:black;mso-color-alt:windowtext'>Owner</span></p>
+  </td>
+  <td width=68 valign=top style='width:50.85pt;border-top:none;border-left:
+  none;border-bottom:solid #8EAADB 1.0pt;mso-border-bottom-themecolor:accent1;
+  mso-border-bottom-themetint:153;border-right:solid #8EAADB 1.0pt;mso-border-right-themecolor:
+  accent1;mso-border-right-themetint:153;mso-border-top-alt:solid #8EAADB .5pt;
+  mso-border-top-themecolor:accent1;mso-border-top-themetint:153;mso-border-left-alt:
+  solid #8EAADB .5pt;mso-border-left-themecolor:accent1;mso-border-left-themetint:
+  153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:accent1;
+  mso-border-themetint:153;background:#C5E0B3;mso-background-themecolor:accent6;
+  mso-background-themetint:102;padding:0cm 5.4pt 0cm 5.4pt;height:24.7pt'>
+  <p class=MsoNormal align=center style='text-align:center'><span lang=EN-GB
+  style='color:black;mso-color-alt:windowtext'>Yes</span></p>
+  </td>
+  <td width=81 valign=top style='width:61.1pt;border-top:none;border-left:none;
+  border-bottom:solid #8EAADB 1.0pt;mso-border-bottom-themecolor:accent1;
+  mso-border-bottom-themetint:153;border-right:solid #8EAADB 1.0pt;mso-border-right-themecolor:
+  accent1;mso-border-right-themetint:153;mso-border-top-alt:solid #8EAADB .5pt;
+  mso-border-top-themecolor:accent1;mso-border-top-themetint:153;mso-border-left-alt:
+  solid #8EAADB .5pt;mso-border-left-themecolor:accent1;mso-border-left-themetint:
+  153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:accent1;
+  mso-border-themetint:153;background:#C5E0B3;mso-background-themecolor:accent6;
+  mso-background-themetint:102;padding:0cm 5.4pt 0cm 5.4pt;height:24.7pt'>
+  <p class=MsoNormal align=center style='text-align:center'><span lang=EN-GB
+  style='color:black;mso-color-alt:windowtext'>Yes</span></p>
+  </td>
+ </tr>
+ <tr style='mso-yfti-irow:18;height:24.7pt'>
+  <td width=156 valign=top style='width:117.2pt;border:solid #8EAADB 1.0pt;
+  mso-border-themecolor:accent1;mso-border-themetint:153;border-top:none;
+  mso-border-top-alt:solid #8EAADB .5pt;mso-border-top-themecolor:accent1;
+  mso-border-top-themetint:153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:
+  accent1;mso-border-themetint:153;background:#D9E2F3;mso-background-themecolor:
+  accent1;mso-background-themetint:51;padding:0cm 5.4pt 0cm 5.4pt;height:24.7pt'>
+  <p class=MsoNormal align=right style='text-align:right;mso-yfti-cnfc:68'><b><span
+  lang=EN-GB style='color:black;mso-color-alt:windowtext'>V_ALL_GROUPS</span><span
+  lang=EN-GB><o:p></o:p></span></b></p>
+  </td>
+  <td width=178 valign=top style='width:133.8pt;border-top:none;border-left:
+  none;border-bottom:solid #8EAADB 1.0pt;mso-border-bottom-themecolor:accent1;
+  mso-border-bottom-themetint:153;border-right:solid #8EAADB 1.0pt;mso-border-right-themecolor:
+  accent1;mso-border-right-themetint:153;mso-border-top-alt:solid #8EAADB .5pt;
+  mso-border-top-themecolor:accent1;mso-border-top-themetint:153;mso-border-left-alt:
+  solid #8EAADB .5pt;mso-border-left-themecolor:accent1;mso-border-left-themetint:
+  153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:accent1;
+  mso-border-themetint:153;background:#D9E2F3;mso-background-themecolor:accent1;
+  mso-background-themetint:51;padding:0cm 5.4pt 0cm 5.4pt;height:24.7pt'>
+  <p class=MsoNormal align=right style='text-align:right;mso-yfti-cnfc:64'><span
+  lang=EN-GB style='color:black;mso-color-alt:windowtext'>See all the Groups in
+  the System</span></p>
+  </td>
+  <td width=94 valign=top style='width:70.2pt;border-top:none;border-left:none;
+  border-bottom:solid #8EAADB 1.0pt;mso-border-bottom-themecolor:accent1;
+  mso-border-bottom-themetint:153;border-right:solid #8EAADB 1.0pt;mso-border-right-themecolor:
+  accent1;mso-border-right-themetint:153;mso-border-top-alt:solid #8EAADB .5pt;
+  mso-border-top-themecolor:accent1;mso-border-top-themetint:153;mso-border-left-alt:
+  solid #8EAADB .5pt;mso-border-left-themecolor:accent1;mso-border-left-themetint:
+  153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:accent1;
+  mso-border-themetint:153;background:#D9E2F3;mso-background-themecolor:accent1;
+  mso-background-themetint:51;padding:0cm 5.4pt 0cm 5.4pt;height:24.7pt'>
+  <p class=MsoNormal align=center style='text-align:center;mso-yfti-cnfc:64'><span
+  lang=EN-GB style='color:black;mso-color-alt:windowtext'>No</span></p>
+  </td>
+  <td width=86 valign=top style='width:64.85pt;border-top:none;border-left:
+  none;border-bottom:solid #8EAADB 1.0pt;mso-border-bottom-themecolor:accent1;
+  mso-border-bottom-themetint:153;border-right:solid #8EAADB 1.0pt;mso-border-right-themecolor:
+  accent1;mso-border-right-themetint:153;mso-border-top-alt:solid #8EAADB .5pt;
+  mso-border-top-themecolor:accent1;mso-border-top-themetint:153;mso-border-left-alt:
+  solid #8EAADB .5pt;mso-border-left-themecolor:accent1;mso-border-left-themetint:
+  153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:accent1;
+  mso-border-themetint:153;background:#D9E2F3;mso-background-themecolor:accent1;
+  mso-background-themetint:51;padding:0cm 5.4pt 0cm 5.4pt;height:24.7pt'>
+  <p class=MsoNormal align=center style='text-align:center;mso-yfti-cnfc:64'><span
+  lang=EN-GB style='color:black;mso-color-alt:windowtext'>No</span></p>
+  </td>
+  <td width=72 valign=top style='width:54.05pt;border-top:none;border-left:
+  none;border-bottom:solid #8EAADB 1.0pt;mso-border-bottom-themecolor:accent1;
+  mso-border-bottom-themetint:153;border-right:solid #8EAADB 1.0pt;mso-border-right-themecolor:
+  accent1;mso-border-right-themetint:153;mso-border-top-alt:solid #8EAADB .5pt;
+  mso-border-top-themecolor:accent1;mso-border-top-themetint:153;mso-border-left-alt:
+  solid #8EAADB .5pt;mso-border-left-themecolor:accent1;mso-border-left-themetint:
+  153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:accent1;
+  mso-border-themetint:153;background:#D9E2F3;mso-background-themecolor:accent1;
+  mso-background-themetint:51;padding:0cm 5.4pt 0cm 5.4pt;height:24.7pt'>
+  <p class=MsoNormal align=center style='text-align:center;mso-yfti-cnfc:64'><span
+  lang=EN-GB style='color:black;mso-color-alt:windowtext'>No</span></p>
+  </td>
+  <td width=68 valign=top style='width:50.85pt;border-top:none;border-left:
+  none;border-bottom:solid #8EAADB 1.0pt;mso-border-bottom-themecolor:accent1;
+  mso-border-bottom-themetint:153;border-right:solid #8EAADB 1.0pt;mso-border-right-themecolor:
+  accent1;mso-border-right-themetint:153;mso-border-top-alt:solid #8EAADB .5pt;
+  mso-border-top-themecolor:accent1;mso-border-top-themetint:153;mso-border-left-alt:
+  solid #8EAADB .5pt;mso-border-left-themecolor:accent1;mso-border-left-themetint:
+  153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:accent1;
+  mso-border-themetint:153;background:#C5E0B3;mso-background-themecolor:accent6;
+  mso-background-themetint:102;padding:0cm 5.4pt 0cm 5.4pt;height:24.7pt'>
+  <p class=MsoNormal align=center style='text-align:center;mso-yfti-cnfc:64'><span
+  lang=EN-GB style='color:black;mso-color-alt:windowtext'>Yes</span></p>
+  </td>
+  <td width=81 valign=top style='width:61.1pt;border-top:none;border-left:none;
+  border-bottom:solid #8EAADB 1.0pt;mso-border-bottom-themecolor:accent1;
+  mso-border-bottom-themetint:153;border-right:solid #8EAADB 1.0pt;mso-border-right-themecolor:
+  accent1;mso-border-right-themetint:153;mso-border-top-alt:solid #8EAADB .5pt;
+  mso-border-top-themecolor:accent1;mso-border-top-themetint:153;mso-border-left-alt:
+  solid #8EAADB .5pt;mso-border-left-themecolor:accent1;mso-border-left-themetint:
+  153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:accent1;
+  mso-border-themetint:153;background:#C5E0B3;mso-background-themecolor:accent6;
+  mso-background-themetint:102;padding:0cm 5.4pt 0cm 5.4pt;height:24.7pt'>
+  <p class=MsoNormal align=center style='text-align:center;mso-yfti-cnfc:64'><span
+  lang=EN-GB style='color:black;mso-color-alt:windowtext'>Yes</span></p>
+  </td>
+ </tr>
+ <tr style='mso-yfti-irow:19;height:24.7pt'>
+  <td width=156 valign=top style='width:117.2pt;border:solid #8EAADB 1.0pt;
+  mso-border-themecolor:accent1;mso-border-themetint:153;border-top:none;
+  mso-border-top-alt:solid #8EAADB .5pt;mso-border-top-themecolor:accent1;
+  mso-border-top-themetint:153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:
+  accent1;mso-border-themetint:153;padding:0cm 5.4pt 0cm 5.4pt;height:24.7pt'>
+  <p class=MsoNormal align=right style='text-align:right;mso-yfti-cnfc:4'><b><span
+  lang=EN-GB>V_X_DOCUMENTS V_X_FOLDERS<o:p></o:p></span></b></p>
+  </td>
+  <td width=178 valign=top style='width:133.8pt;border-top:none;border-left:
+  none;border-bottom:solid #8EAADB 1.0pt;mso-border-bottom-themecolor:accent1;
+  mso-border-bottom-themetint:153;border-right:solid #8EAADB 1.0pt;mso-border-right-themecolor:
+  accent1;mso-border-right-themetint:153;mso-border-top-alt:solid #8EAADB .5pt;
+  mso-border-top-themecolor:accent1;mso-border-top-themetint:153;mso-border-left-alt:
+  solid #8EAADB .5pt;mso-border-left-themecolor:accent1;mso-border-left-themetint:
+  153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:accent1;
+  mso-border-themetint:153;padding:0cm 5.4pt 0cm 5.4pt;height:24.7pt'>
+  <p class=MsoNormal align=right style='text-align:right'><span lang=EN-GB>View
+  Purged File/Folder</span></p>
+  </td>
+  <td width=94 valign=top style='width:70.2pt;border-top:none;border-left:none;
+  border-bottom:solid #8EAADB 1.0pt;mso-border-bottom-themecolor:accent1;
+  mso-border-bottom-themetint:153;border-right:solid #8EAADB 1.0pt;mso-border-right-themecolor:
+  accent1;mso-border-right-themetint:153;mso-border-top-alt:solid #8EAADB .5pt;
+  mso-border-top-themecolor:accent1;mso-border-top-themetint:153;mso-border-left-alt:
+  solid #8EAADB .5pt;mso-border-left-themecolor:accent1;mso-border-left-themetint:
+  153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:accent1;
+  mso-border-themetint:153;padding:0cm 5.4pt 0cm 5.4pt;height:24.7pt'>
+  <p class=MsoNormal align=center style='text-align:center'><span lang=EN-GB>No</span></p>
+  </td>
+  <td width=86 valign=top style='width:64.85pt;border-top:none;border-left:
+  none;border-bottom:solid #8EAADB 1.0pt;mso-border-bottom-themecolor:accent1;
+  mso-border-bottom-themetint:153;border-right:solid #8EAADB 1.0pt;mso-border-right-themecolor:
+  accent1;mso-border-right-themetint:153;mso-border-top-alt:solid #8EAADB .5pt;
+  mso-border-top-themecolor:accent1;mso-border-top-themetint:153;mso-border-left-alt:
+  solid #8EAADB .5pt;mso-border-left-themecolor:accent1;mso-border-left-themetint:
+  153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:accent1;
+  mso-border-themetint:153;padding:0cm 5.4pt 0cm 5.4pt;height:24.7pt'>
+  <p class=MsoNormal align=center style='text-align:center'><span lang=EN-GB>No</span></p>
+  </td>
+  <td width=72 valign=top style='width:54.05pt;border-top:none;border-left:
+  none;border-bottom:solid #8EAADB 1.0pt;mso-border-bottom-themecolor:accent1;
+  mso-border-bottom-themetint:153;border-right:solid #8EAADB 1.0pt;mso-border-right-themecolor:
+  accent1;mso-border-right-themetint:153;mso-border-top-alt:solid #8EAADB .5pt;
+  mso-border-top-themecolor:accent1;mso-border-top-themetint:153;mso-border-left-alt:
+  solid #8EAADB .5pt;mso-border-left-themecolor:accent1;mso-border-left-themetint:
+  153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:accent1;
+  mso-border-themetint:153;padding:0cm 5.4pt 0cm 5.4pt;height:24.7pt'>
+  <p class=MsoNormal align=center style='text-align:center'><span lang=EN-GB>No</span></p>
+  </td>
+  <td width=68 valign=top style='width:50.85pt;border-top:none;border-left:
+  none;border-bottom:solid #8EAADB 1.0pt;mso-border-bottom-themecolor:accent1;
+  mso-border-bottom-themetint:153;border-right:solid #8EAADB 1.0pt;mso-border-right-themecolor:
+  accent1;mso-border-right-themetint:153;mso-border-top-alt:solid #8EAADB .5pt;
+  mso-border-top-themecolor:accent1;mso-border-top-themetint:153;mso-border-left-alt:
+  solid #8EAADB .5pt;mso-border-left-themecolor:accent1;mso-border-left-themetint:
+  153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:accent1;
+  mso-border-themetint:153;padding:0cm 5.4pt 0cm 5.4pt;height:24.7pt'>
+  <p class=MsoNormal align=center style='text-align:center'><span lang=EN-GB>No</span></p>
+  </td>
+  <td width=81 valign=top style='width:61.1pt;border-top:none;border-left:none;
+  border-bottom:solid #8EAADB 1.0pt;mso-border-bottom-themecolor:accent1;
+  mso-border-bottom-themetint:153;border-right:solid #8EAADB 1.0pt;mso-border-right-themecolor:
+  accent1;mso-border-right-themetint:153;mso-border-top-alt:solid #8EAADB .5pt;
+  mso-border-top-themecolor:accent1;mso-border-top-themetint:153;mso-border-left-alt:
+  solid #8EAADB .5pt;mso-border-left-themecolor:accent1;mso-border-left-themetint:
+  153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:accent1;
+  mso-border-themetint:153;background:#C5E0B3;mso-background-themecolor:accent6;
+  mso-background-themetint:102;padding:0cm 5.4pt 0cm 5.4pt;height:24.7pt'>
+  <p class=MsoNormal align=center style='text-align:center'><span lang=EN-GB
+  style='color:black;mso-color-alt:windowtext'>Yes</span></p>
+  </td>
+ </tr>
+ <tr style='mso-yfti-irow:20;mso-yfti-lastrow:yes;height:23.85pt'>
+  <td width=156 valign=top style='width:117.2pt;border:solid #8EAADB 1.0pt;
+  mso-border-themecolor:accent1;mso-border-themetint:153;border-top:none;
+  mso-border-top-alt:solid #8EAADB .5pt;mso-border-top-themecolor:accent1;
+  mso-border-top-themetint:153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:
+  accent1;mso-border-themetint:153;background:#D9E2F3;mso-background-themecolor:
+  accent1;mso-background-themetint:51;padding:0cm 5.4pt 0cm 5.4pt;height:23.85pt'>
+  <p class=MsoNormal align=right style='text-align:right;mso-yfti-cnfc:68'><b><span
+  lang=EN-GB style='color:black;mso-color-alt:windowtext'>U_X_DOCUMENTS
+  U_X_FOLDERS</span><span lang=EN-GB><o:p></o:p></span></b></p>
+  </td>
+  <td width=178 valign=top style='width:133.8pt;border-top:none;border-left:
+  none;border-bottom:solid #8EAADB 1.0pt;mso-border-bottom-themecolor:accent1;
+  mso-border-bottom-themetint:153;border-right:solid #8EAADB 1.0pt;mso-border-right-themecolor:
+  accent1;mso-border-right-themetint:153;mso-border-top-alt:solid #8EAADB .5pt;
+  mso-border-top-themecolor:accent1;mso-border-top-themetint:153;mso-border-left-alt:
+  solid #8EAADB .5pt;mso-border-left-themecolor:accent1;mso-border-left-themetint:
+  153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:accent1;
+  mso-border-themetint:153;background:#D9E2F3;mso-background-themecolor:accent1;
+  mso-background-themetint:51;padding:0cm 5.4pt 0cm 5.4pt;height:23.85pt'>
+  <p class=MsoNormal align=right style='text-align:right;mso-yfti-cnfc:64'><span
+  class=SpellE><span lang=EN-GB style='color:black;mso-color-alt:windowtext'>UnPurge</span></span><span
+  lang=EN-GB style='color:black;mso-color-alt:windowtext'> Purged File/Folder</span></p>
+  </td>
+  <td width=94 valign=top style='width:70.2pt;border-top:none;border-left:none;
+  border-bottom:solid #8EAADB 1.0pt;mso-border-bottom-themecolor:accent1;
+  mso-border-bottom-themetint:153;border-right:solid #8EAADB 1.0pt;mso-border-right-themecolor:
+  accent1;mso-border-right-themetint:153;mso-border-top-alt:solid #8EAADB .5pt;
+  mso-border-top-themecolor:accent1;mso-border-top-themetint:153;mso-border-left-alt:
+  solid #8EAADB .5pt;mso-border-left-themecolor:accent1;mso-border-left-themetint:
+  153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:accent1;
+  mso-border-themetint:153;background:#D9E2F3;mso-background-themecolor:accent1;
+  mso-background-themetint:51;padding:0cm 5.4pt 0cm 5.4pt;height:23.85pt'>
+  <p class=MsoNormal align=center style='text-align:center;mso-yfti-cnfc:64'><span
+  lang=EN-GB style='color:black;mso-color-alt:windowtext'>No</span></p>
+  </td>
+  <td width=86 valign=top style='width:64.85pt;border-top:none;border-left:
+  none;border-bottom:solid #8EAADB 1.0pt;mso-border-bottom-themecolor:accent1;
+  mso-border-bottom-themetint:153;border-right:solid #8EAADB 1.0pt;mso-border-right-themecolor:
+  accent1;mso-border-right-themetint:153;mso-border-top-alt:solid #8EAADB .5pt;
+  mso-border-top-themecolor:accent1;mso-border-top-themetint:153;mso-border-left-alt:
+  solid #8EAADB .5pt;mso-border-left-themecolor:accent1;mso-border-left-themetint:
+  153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:accent1;
+  mso-border-themetint:153;background:#D9E2F3;mso-background-themecolor:accent1;
+  mso-background-themetint:51;padding:0cm 5.4pt 0cm 5.4pt;height:23.85pt'>
+  <p class=MsoNormal align=center style='text-align:center;mso-yfti-cnfc:64'><span
+  lang=EN-GB style='color:black;mso-color-alt:windowtext'>No</span></p>
+  </td>
+  <td width=72 valign=top style='width:54.05pt;border-top:none;border-left:
+  none;border-bottom:solid #8EAADB 1.0pt;mso-border-bottom-themecolor:accent1;
+  mso-border-bottom-themetint:153;border-right:solid #8EAADB 1.0pt;mso-border-right-themecolor:
+  accent1;mso-border-right-themetint:153;mso-border-top-alt:solid #8EAADB .5pt;
+  mso-border-top-themecolor:accent1;mso-border-top-themetint:153;mso-border-left-alt:
+  solid #8EAADB .5pt;mso-border-left-themecolor:accent1;mso-border-left-themetint:
+  153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:accent1;
+  mso-border-themetint:153;background:#D9E2F3;mso-background-themecolor:accent1;
+  mso-background-themetint:51;padding:0cm 5.4pt 0cm 5.4pt;height:23.85pt'>
+  <p class=MsoNormal align=center style='text-align:center;mso-yfti-cnfc:64'><span
+  lang=EN-GB style='color:black;mso-color-alt:windowtext'>No</span></p>
+  </td>
+  <td width=68 valign=top style='width:50.85pt;border-top:none;border-left:
+  none;border-bottom:solid #8EAADB 1.0pt;mso-border-bottom-themecolor:accent1;
+  mso-border-bottom-themetint:153;border-right:solid #8EAADB 1.0pt;mso-border-right-themecolor:
+  accent1;mso-border-right-themetint:153;mso-border-top-alt:solid #8EAADB .5pt;
+  mso-border-top-themecolor:accent1;mso-border-top-themetint:153;mso-border-left-alt:
+  solid #8EAADB .5pt;mso-border-left-themecolor:accent1;mso-border-left-themetint:
+  153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:accent1;
+  mso-border-themetint:153;background:#D9E2F3;mso-background-themecolor:accent1;
+  mso-background-themetint:51;padding:0cm 5.4pt 0cm 5.4pt;height:23.85pt'>
+  <p class=MsoNormal align=center style='text-align:center;mso-yfti-cnfc:64'><span
+  lang=EN-GB style='color:black;mso-color-alt:windowtext'>No</span></p>
+  </td>
+  <td width=81 valign=top style='width:61.1pt;border-top:none;border-left:none;
+  border-bottom:solid #8EAADB 1.0pt;mso-border-bottom-themecolor:accent1;
+  mso-border-bottom-themetint:153;border-right:solid #8EAADB 1.0pt;mso-border-right-themecolor:
+  accent1;mso-border-right-themetint:153;mso-border-top-alt:solid #8EAADB .5pt;
+  mso-border-top-themecolor:accent1;mso-border-top-themetint:153;mso-border-left-alt:
+  solid #8EAADB .5pt;mso-border-left-themecolor:accent1;mso-border-left-themetint:
+  153;mso-border-alt:solid #8EAADB .5pt;mso-border-themecolor:accent1;
+  mso-border-themetint:153;background:#C5E0B3;mso-background-themecolor:accent6;
+  mso-background-themetint:102;padding:0cm 5.4pt 0cm 5.4pt;height:23.85pt'>
+  <p class=MsoNormal align=center style='text-align:center;mso-yfti-cnfc:64'><span
+  lang=EN-GB style='color:black;mso-color-alt:windowtext'>Yes</span></p>
+  </td>
+ </tr>
+</table>
+
+<p class=MsoNormal><span lang=EN-GB><o:p>&nbsp;</o:p></span></p>
+
+</div>
+
+</body>
+
+</html>
