@@ -71,7 +71,7 @@ Personal or system-wide (depending on logged-in user's role) audit logs can be v
 
 ### Office 365 Integration
 ![image](https://user-images.githubusercontent.com/44823602/69848680-d8ea0600-12ce-11ea-8061-34d07c57d2cf.png)
-We've partnered with Microsoft to enable SureDrop to be integrated with the user's Office 365 account. Users can create and edit Word, Excel and Powerpoint files in O365 from SureDrop. Users can also collaborate in real time using either of these file types. Office for the web supports multiple users editing a document at the same time. Co-authoring in Office for the web includes real-time content updates between all users editing the document, as well as presence information and real-time cursor tracking for each user.
+We've partnered with Microsoft to enable SureDrop to be integrated with the user's Office 365 account. Users can create and edit Word, Excel and Powerpoint files in O365 from SureDrop. Users can also collaborate in real time using either of these file types. Office for the web supports multiple users editing a document at the same time. Co-authoring in Office for the web includes real-time content updates between all users editing the document, as well as present information and real-time cursor tracking for each user.
 
 ![image](https://user-images.githubusercontent.com/44823602/69849614-54e54d80-12d1-11ea-9b20-88e26a2ea733.png)
 
