@@ -12,11 +12,11 @@
   - [Secure Ad-hoc Sharing](#secure-ad-hoc-sharing)
   - [Notifications](#notifications)
   - [UX Updates](#ux-updates)
-- Defects resolved
-  - [User Preferences](#user-preferences)
-  - [IE11](#ie11)
-  - [Background operations](#background-operations)
-  - [Modals](#modals)
+- [Defects resolved](#defects-resolved
+  - User Preferences
+  - IE 11
+  - Background operations
+  - Modals
 - [Upgrades](#upgrades)
 
 ## Introduction
