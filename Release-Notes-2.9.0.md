@@ -12,7 +12,7 @@
   - [Secure Ad-hoc Sharing](#secure-ad-hoc-sharing)
   - [Notifications](#notifications)
   - [UX Updates](#ux-updates)
-- [Defects resolved](#defects-resolved
+- [Defects resolved](#defects-resolved)
   - User Preferences
   - IE 11
   - Background operations
