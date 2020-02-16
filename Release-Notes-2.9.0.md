@@ -83,7 +83,7 @@ The user interface has been updated (standardised) to make it more intuitive for
 
 
 - **IE11** - While we do not support IE11, a large effort was made to attempt to make as many of SureDrops features work as possible. 
-![IE deprecated](https://user-images.githubusercontent.com/44823602/74502579-05aed080-4f42-11ea-9969-4a569ef49575.png)
+![IE deprecated](https://user-images.githubusercontent.com/44823602/74614503-79ccbc80-516c-11ea-94b1-c185f5d3203f.png)
 
 - **Background operations** - Background operations were introduced for some long running processes. Renaming, deleting and copying a folder are all now background operations. 
 
