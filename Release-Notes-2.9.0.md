@@ -12,13 +12,12 @@
   - [Secure Ad-hoc Sharing](#secure-ad-hoc-sharing)
   - [Notifications](#notifications)
   - [UX Updates](#ux-updates)
-  - [Legacy Office Document Conversion](#legacy-office-document-conversion)
 - Defects resolved
   - [User Preferences](#user-preferences)
   - [IE11](#ie11)
   - [Background operations](#background-operations)
   - [Modals](#modals)
-- [Upgrading](#upgrading)
+- [Upgrades](#upgrades)
 
 ## Introduction
 
@@ -78,4 +77,19 @@ Document notifications are now clearer and now highlight the relevant files. The
 The user interface has been updated (standardised) to make it more intuitive for selecting and downloading files.
 ![GUI updates](https://user-images.githubusercontent.com/44823602/74502575-03e50d00-4f42-11ea-8218-074aa753480b.png)
 
+## Defects resolved
 
+- **User Preferences** - User preferences are now stored in the backend, which means the the tour dialog will no longer keep popping up every time the browser cache is cleared.
+
+
+- **IE11** - While we do not support IE11, a large effort was made to attempt to make as many of SureDrops features work as possible. 
+![IE deprecated](https://user-images.githubusercontent.com/44823602/74502579-05aed080-4f42-11ea-9969-4a569ef49575.png)
+
+- **Background operations** - Background operations were introduced for some long running processes. Renaming, deleting and copying a folder are all now background operations. 
+
+- **Modals** - Feedback and sharing were both moved to modal dialogs to improve consistency.
+![Feedback modal](https://user-images.githubusercontent.com/44823602/74502571-021b4980-4f42-11ea-9670-3ee848c137a9.png)
+
+## Upgrades
+
+SureDrop upgrade process is seamless and easy via the `create-suredrop.bat` script as described [here](https://github.com/Senetas/SureDrop/wiki/Installation-manual---Windows-2016#upgrading-or-diagnosing-a-suredrop-instance). 
