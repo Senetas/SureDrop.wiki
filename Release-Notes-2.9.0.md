@@ -25,7 +25,7 @@ Welcome to the February 2020 release of SureDrop version 2.9.0. There are a whol
 
   - Document versioning
   - Document collaboration
-  - Secure ad-hoc sharing, UX upadtes, etc.
+  - Secure ad-hoc sharing, UX updates, etc.
 
 You can watch the SureDrop [overview](https://youtu.be/i6vp6LtNVDc) video in case you're not familiar with the system. Other technical know-hows about the product can be found here in [GitHub](https://github.com/senetas/suredrop).
 
