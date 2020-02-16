@@ -17,7 +17,7 @@
   - [File search](#file-search)
   - [DRM](#digital-rights-management)
   - [ICAP](#ICAP)
-- [Upgrading](#upgrading)
+- [Upgrade](#upgrade)
 
 ## Introduction
 
