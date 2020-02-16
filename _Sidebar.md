@@ -16,10 +16,9 @@
 
 ## Releases
 
-* [2.6.0](https://github.com/Senetas/SureDrop/wiki/Release-Notes---2.6.0)
-  * [2.6.x](https://github.com/Senetas/SureDrop/wiki/Release-Notes---2.6.x)
 * [2.7.0](https://github.com/Senetas/SureDrop/wiki/Release-Notes-2.7.0)
   * [2.7.x](https://github.com/Senetas/SureDrop/wiki/Release-Notes-2.7.x)
 * [2.8.0](https://github.com/Senetas/SureDrop/wiki/Release-Notes-2.8.0)
   * [2.8.x](https://github.com/Senetas/SureDrop/wiki/Release-Notes-2.8.x)
-
+* [2.9.0](https://github.com/Senetas/SureDrop/wiki/Release-Notes-2.9.0)
+  * [2.9.x](https://github.com/Senetas/SureDrop/wiki/Release-Notes---2.9.x)
