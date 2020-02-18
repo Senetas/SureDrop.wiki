@@ -25,6 +25,7 @@ If you already know how to setup Azure AD then you can skip this section. Otherw
 ![API permissions](https://s3-ap-southeast-2.amazonaws.com/suredrop-downloads/Azure+AD/API+permissions.png)
 
 7. From the sliding right panel click on `Application permissions`, expand `Directory` and tick the checkbox for `Directory.Read.All` permission.
+
 ![Directory Read](https://s3-ap-southeast-2.amazonaws.com/suredrop-downloads/Azure+AD/Directory+read.png)
 
 8. Then click on `Delegated permissions` button on the left, expand User and tick the checkbox for `User.Read` permission. Finally, click on the `Add permissions` button to save the changes.
@@ -39,13 +40,19 @@ If you already know how to setup Azure AD then you can skip this section. Otherw
 11. Click on `Manifest` and edit it to change `oauth2AllowImplicitFlow` to `true`. 
 ![Manifest](https://s3-ap-southeast-2.amazonaws.com/suredrop-downloads/Azure+AD/Manifest.png)
 
-12. Now we need create a root group for SureDrop synchronisation. To do this, click on `Azure Active Directory` in the left panel and choose `Groups` from the sub menu
+12. Edit the following URL and replace the TENANT_I, APPLICATION_ID and SUREDROP_URL_FROM_STEP_2 then paste it into a browser:
+
+`https://login.microsoftonline.com/[TENANT_ID]/adminconsent?client_id=[APPLICATION_ID]&state=12345&redirect_uri=[SUREDROP_URL_FROM_STEP_2]`
+
+You will be asked to Log In to your Azure account.
+
+13. Now we need create a root group for SureDrop synchronisation. To do this, click on `Azure Active Directory` in the left panel and choose `Groups` from the sub menu
 ![Groups](https://s3-ap-southeast-2.amazonaws.com/suredrop-downloads/Azure+AD/Groups.png)
 
-13. In the groups page, choose any existing group or create a new one to act as root for SureDrop.
+14. In the groups page, choose any existing group or create a new one to act as root for SureDrop.
 ![Root Group](https://s3-ap-southeast-2.amazonaws.com/suredrop-downloads/Azure+AD/Root+group.png)
 
-14. You should now be in the specific group page which shows its `Object ID`. This is an important identifier and please **copy and keep it somewhere safe**. You will need this while configuring SureDrop in the next section (Options blob).
+15. You should now be in the specific group page which shows its `Object ID`. This is an important identifier and please **copy and keep it somewhere safe**. You will need this while configuring SureDrop in the next section (Options blob).
 ![OID](https://s3-ap-southeast-2.amazonaws.com/suredrop-downloads/Azure+AD/OID.png)
 
 
