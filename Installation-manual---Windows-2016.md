@@ -18,6 +18,7 @@ d) The Version of SureDrop to Install
 2. Run MS update and install all updates.  
 	**(It's important that this step is done _before_ step 3)**
 
+<div style="color:red">
 <hr>
 
 ### Please note, as of this time:  
@@ -25,6 +26,7 @@ d) The Version of SureDrop to Install
 ### causes Docker EE to fail. Please make sure that this update is removed after applying all updates or selectively apply updates initially.  
 
 <hr>
+</div>
         
    *Reboot the server*
 
