@@ -18,13 +18,13 @@ d) The Version of SureDrop to Install
 2. Run MS update and install all updates.  
 	**(It's important that this step is done _before_ step 3)**
 
-##Please note, as of this time:
+###Please note, as of this time:
 
-##  2020-02 Cumulative update for windows server 2016 
-##  for x64-based systems (KB4537764)
+###2020-02 Cumulative update for windows server 2016 
+###for x64-based systems (KB4537764)
 
-##causes Docker EE to fail. Please make sure that this update is 
-##removed after applying all updates or selectively apply updates initially.
+###causes Docker EE to fail. Please make sure that this update is 
+###removed after applying all updates or selectively apply updates initially.
 
         
    *Reboot the server*
