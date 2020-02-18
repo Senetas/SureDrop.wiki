@@ -40,7 +40,7 @@ If you already know how to setup Azure AD then you can skip this section. Otherw
 11. Click on `Manifest` and edit it to change `oauth2AllowImplicitFlow` to `true`. 
 ![Manifest](https://s3-ap-southeast-2.amazonaws.com/suredrop-downloads/Azure+AD/Manifest.png)
 
-12. Edit the following URL and replace the TENANT_I, APPLICATION_ID and SUREDROP_URL_FROM_STEP_2 then paste it into a browser:
+12. Edit the following URL and replace the TENANT_ID, APPLICATION_ID and SUREDROP_URL_FROM_STEP_2 then paste it into a browser:
 
 `https://login.microsoftonline.com/[TENANT_ID]/adminconsent?client_id=[APPLICATION_ID]&state=12345&redirect_uri=[SUREDROP_URL_FROM_STEP_2]`
 
