@@ -11,3 +11,5 @@
 ### Defect resolved
 
 - **Multiple files drag and drop**: As part of making the cut and paste operation asynchronous (in the background) we inadvertently introduced a timing issue where sometimes dragging and dropping multiple files moved only some of the selected files. The selected files were deleted from the source location but didn't end up in the destination, which made non-administrators lose the file completely. 
+
+<hr>
