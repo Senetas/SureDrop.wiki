@@ -15,44 +15,47 @@ If you already know how to setup Azure AD then you can skip this section. Otherw
 3. Once the application is created successfully **Copy and save the `Application (client) ID` and Directory (tenant) ID** for later use, you will need this in the following section while configuring SureDrop.
 ![App and tenant IDs](https://s3-ap-southeast-2.amazonaws.com/suredrop-downloads/Azure+AD/App+and+tenant+IDs.png)
 
-4. Click on `Certificates & secrets` and then click the `New client secret` button. In the popup window fill in a description like `Key` and choose `Never` in the `Expires` category. Then click on the `Add` button. A client secret is a string that the application uses to prove its identity when requesting a token in the background. 
+4. Click on `Authentication` and then enter the same SureDrop URL (from step 1) in the `Redirect URIs` input box under the `Web` panel. After this, tick both the checkboxes for `Access tokens` and `ID tokens` under the `Implicit Grant` section.
+![Authentication](https://s3-ap-southeast-2.amazonaws.com/suredrop-downloads/Azure+AD/Authentication.png)
+
+5. Click on `Certificates & secrets` and then click the `New client secret` button. In the popup window fill in a description like `Key` and choose `Never` in the `Expires` category. Then click on the `Add` button. A client secret is a string that the application uses to prove its identity when requesting a token in the background. 
 ![Client secret](https://s3-ap-southeast-2.amazonaws.com/suredrop-downloads/Azure+AD/Client+secret.png)
 
-5. After successful generation of the key, please **copy the key value and store it someplace safe**. You will need this in the following section while configuring SureDrop (API Key).
+6. After successful generation of the key, please **copy the key value and store it someplace safe**. You will need this in the following section while configuring SureDrop (API Key).
 ![API Key](https://s3-ap-southeast-2.amazonaws.com/suredrop-downloads/Azure+AD/API+Key.png)
 
-6. The next step is configure API permissions. Applications are authorised to use APIs by requesting permissions. These permissions show up during the consent process where users are given the opportunity to grant/deny access. To do this, click on `API permissions` and then on the `Add a permission` button. From the slider on the right choose `Azure Active Directory Graph` under `Supported legacy APIs`.
+7. The next step is configure API permissions. Applications are authorised to use APIs by requesting permissions. These permissions show up during the consent process where users are given the opportunity to grant/deny access. To do this, click on `API permissions` and then on the `Add a permission` button. From the slider on the right choose `Azure Active Directory Graph` under `Supported legacy APIs`.
 ![API permissions](https://s3-ap-southeast-2.amazonaws.com/suredrop-downloads/Azure+AD/API+permissions.png)
 
-7. From the sliding right panel click on `Application permissions`, expand `Directory` and tick the checkbox for `Directory.Read.All` permission.
+8. From the sliding right panel click on `Application permissions`, expand `Directory` and tick the checkbox for `Directory.Read.All` permission.
 
 ![Directory Read](https://s3-ap-southeast-2.amazonaws.com/suredrop-downloads/Azure+AD/Directory+read.png)
 
-8. Then click on `Delegated permissions` button on the left, expand User and tick the checkbox for `User.Read` permission. Finally, click on the `Add permissions` button to save the changes.
+9. Then click on `Delegated permissions` button on the left, expand User and tick the checkbox for `User.Read` permission. Finally, click on the `Add permissions` button to save the changes.
 ![User Read](https://s3-ap-southeast-2.amazonaws.com/suredrop-downloads/Azure+AD/User+read.png)
 
-9. The API permission to read directory data (step 7 above) needs Azure AD administrator consent. So back in the API permissions click on the `Grant admin consent for <AD name>` button and click on `Yes` in the popup confirmation dialog.
+10. The API permission to read directory data (step 7 above) needs Azure AD administrator consent. So back in the API permissions click on the `Grant admin consent for <AD name>` button and click on `Yes` in the popup confirmation dialog.
 ![Grant consent](https://s3-ap-southeast-2.amazonaws.com/suredrop-downloads/Azure+AD/Grant+consent.png)
 
-10. After setting the necessary API permissions properly, the final screen should look similar to this-
+11. After setting the necessary API permissions properly, the final screen should look similar to this-
 ![Final screen](https://s3-ap-southeast-2.amazonaws.com/suredrop-downloads/Azure+AD/Final+screen.png) 
 
-11. Click on `Manifest` and edit it to change `oauth2AllowImplicitFlow` to `true`. 
+12. Click on `Manifest` and edit it to change `oauth2AllowImplicitFlow` to `true`. 
 ![Manifest](https://s3-ap-southeast-2.amazonaws.com/suredrop-downloads/Azure+AD/Manifest.png)
 
-12. Edit the following URL and replace the TENANT_ID, APPLICATION_ID and SUREDROP_URL_FROM_STEP_2 then paste it into a browser:
+13. Edit the following URL and replace the TENANT_ID, APPLICATION_ID and SUREDROP_URL_FROM_STEP_2 then paste it into a browser:
 
 `https://login.microsoftonline.com/[TENANT_ID]/adminconsent?client_id=[APPLICATION_ID]&state=12345&redirect_uri=[SUREDROP_URL_FROM_STEP_2]`
 
 You will be asked to Log In to your Azure account.
 
-13. Now we need create a root group for SureDrop synchronisation. To do this, click on `Azure Active Directory` in the left panel and choose `Groups` from the sub menu
+14. Now we need create a root group for SureDrop synchronisation. To do this, click on `Azure Active Directory` in the left panel and choose `Groups` from the sub menu
 ![Groups](https://s3-ap-southeast-2.amazonaws.com/suredrop-downloads/Azure+AD/Groups.png)
 
-14. In the groups page, choose any existing group or create a new one to act as root for SureDrop.
+15. In the groups page, choose any existing group or create a new one to act as root for SureDrop.
 ![Root Group](https://s3-ap-southeast-2.amazonaws.com/suredrop-downloads/Azure+AD/Root+group.png)
 
-15. You should now be in the specific group page which shows its `Object ID`. This is an important identifier and please **copy and keep it somewhere safe**. You will need this while configuring SureDrop in the next section (Options blob).
+16. You should now be in the specific group page which shows its `Object ID`. This is an important identifier and please **copy and keep it somewhere safe**. You will need this while configuring SureDrop in the next section (Options blob).
 ![OID](https://s3-ap-southeast-2.amazonaws.com/suredrop-downloads/Azure+AD/OID.png)
 
 
