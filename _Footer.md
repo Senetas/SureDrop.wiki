@@ -1,1 +1,1 @@
-© 2019 [Senetas Corporation Limited](https://www.senetas.com)
+© 2020 [Senetas Corporation Limited](https://www.senetas.com)
