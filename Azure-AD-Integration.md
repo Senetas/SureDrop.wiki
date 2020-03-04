@@ -81,7 +81,7 @@ So,
 
 SureDrop has the capability to connect and synchronise user and group information from windows server AD or other directory services in your domain controller using Lightweight Directory Access Protocol (LDAP). This functionality is available from [version 2.6.0](https://github.com/Senetas/SureDrop/wiki/Release-Notes---2.6.0) onwards. It is a simple configuration in SureDrop. To enable this synchronisation, 
 - navigate to `Admin Settings->LDAP Integration` option. This will open a pop-up modal dialog where you'll need to tick on the `Turn on LDAP Integration` checkbox. 
-[!LDAP](https://suredrop-downloads.s3-ap-southeast-2.amazonaws.com/Azure+AD/LDAP.png)
+![LDAP](https://suredrop-downloads.s3-ap-southeast-2.amazonaws.com/Azure+AD/LDAP.png)
 
 - Fill in the LDAP options in the form of a JSON structure. The block should look like this -
 - `{"GroupId":"**REPLACEME**", "ActiveDirectory":true, "ServerIpV4":"x.x.x.x", "UserName":"example-user", "Password":"example-pwd"}`
