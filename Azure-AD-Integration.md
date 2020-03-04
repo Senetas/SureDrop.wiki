@@ -61,8 +61,8 @@ You will be asked to Log In to your Azure account.
 
 ## Setup SureDrop
 
-Once you've setup the Azure AD application, login to your SureDrop instance as an administrator or forensic user. Navigate to `Company Settings->Azure AD Integration` option. 
-![Azure menu](https://suredrop-downloads.s3-ap-southeast-2.amazonaws.com/Azure+AD/Azure+menu.png)
+Once you've setup the Azure AD application, login to your SureDrop instance as an administrator or forensic user. Click on the `Admin` page and expand `Identity Provider Settings`. 
+![Azure menu](https://suredrop-downloads.s3-ap-southeast-2.amazonaws.com/Azure+AD/Setup+SureDrop.png)
 
 This will open a pop-up modal dialog where you'll need to enter the `application ID`, `tenant ID` and `API key` from the previous section; and a set of SureDrop JSON options for your Azure AD instance. **Don't forget to tick the `Turn on Azure AD Integration` checkbox** or none of it will work. The options should have `{"GroupId":"**REPLACEME**"}` filled in the input box. This is the root group which will be synchronised to SureDrop. The GroupId is the `object Id` of the root group in Azure AD. 
 ![Azure settings](https://s3-ap-southeast-2.amazonaws.com/suredrop-downloads/Azure+AD/Azure+settings.png)
