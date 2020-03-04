@@ -80,9 +80,11 @@ So,
 ## Windows Server Active Directory
 
 SureDrop has the capability to connect and synchronise user and group information from windows server AD or other directory services in your domain controller using Lightweight Directory Access Protocol (LDAP). This functionality is available from [version 2.6.0](https://github.com/Senetas/SureDrop/wiki/Release-Notes---2.6.0) onwards. It is a simple configuration in SureDrop. To enable this synchronisation, 
-- navigate to `Company Settings->Azure AD Integration` option. This will open a pop-up modal dialog where you'll need to tick on the `Turn on Azure AD Integration` checkbox. 
-- **You must leave the `Application Id`, `Tenant Id` and `API Access Key` fields blank** but please fill in the JSON options field with and `ActiveDirectory` flag, the DC server IP (v4), user name and password to connect to AD and the root group object ID from which SureDrop should synchronise. 
-- So, in theory the options blob should look like `{"GroupId":"**REPLACEME**", "ActiveDirectory":true, "ServerIpV4":"x.x.x.x", "UserName":"example-user", "Password":"example-pwd"}`
+- navigate to `Admin Settings->LDAP Integration` option. This will open a pop-up modal dialog where you'll need to tick on the `Turn on LDAP Integration` checkbox. 
+[!LDAP](https://suredrop-downloads.s3-ap-southeast-2.amazonaws.com/Azure+AD/LDAP.png)
+
+- Fill in the LDAP options in the form of a JSON structure. The block should look like this -
+- `{"GroupId":"**REPLACEME**", "ActiveDirectory":true, "ServerIpV4":"x.x.x.x", "UserName":"example-user", "Password":"example-pwd"}`
 
 The `"GroupId"` for active directory must be the `ObjectGUID` for the root group. Use the [Get-ADGroup](https://docs.microsoft.com/en-us/powershell/module/addsadministration/get-adgroup?view=win10-ps) powershell command to find the correct value. For example, `Get-ADGroup -Identity SureDrop`
 ```
