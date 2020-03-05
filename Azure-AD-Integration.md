@@ -49,7 +49,7 @@ If you already know how to setup Azure AD then you can skip this section. Otherw
 
 You will be asked to Log In to your Azure account.
 
-14. Now we need create a root group for SureDrop synchronisation. To do this, click on `Azure Active Directory` in the left panel and choose `Groups` from the sub menu
+14. Now we need create a root group for SureDrop synchronisation. To do this, click on `Home->Azure Active Directory` in the left panel and choose `Groups` from the sub menu
 ![Groups](https://s3-ap-southeast-2.amazonaws.com/suredrop-downloads/Azure+AD/Groups.png)
 
 15. In the groups page, choose any existing group or create a new one to act as root for SureDrop.
