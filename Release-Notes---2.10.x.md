@@ -20,3 +20,11 @@
 - **Standardised UI for Identity Providers**: In the admin page we brought the identity provider settings together in the GUI making it more intuitive and meaningful for the user.
 
 <hr>
+
+## Version 2.10.5 - 5th Mar 2020
+
+### Defect resolved
+
+- **File refresh issue**: This was a minor timing issue in refreshing the GUI. Uploaded files were not appearing in the documents grid without a manual refresh. This issue was introduced by the changes done for making the file uploads faster. 
+
+<hr>
