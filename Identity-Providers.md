@@ -122,3 +122,6 @@ If you know how to setup STA then please skip to the next section, otherwise [th
 
 2. Add an internal group called SureDrop in STA and add the required users to this group. The documentation is given [here](https://www.thalesdocs.com/sta/Content/STA/Users/Groups.htm). 
 
+3. Create an OIDC application in STA called SureDrop. You can customise this application according to your security and branding requirements, the only constraint is that the `Allowed Flow Type` must be set to `Authorisation code flow`. The documentation is given [here](https://www.thalesdocs.com/sta/Content/STA/Apps/AppsOIDC.htm).
+
+### Setup SureDrop
