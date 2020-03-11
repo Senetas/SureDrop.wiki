@@ -94,7 +94,17 @@ SureDrop has the capability to connect and synchronise user and group informatio
 
 ![LDAP](https://suredrop-downloads.s3-ap-southeast-2.amazonaws.com/Azure+AD/LDAP.png)
 
-- Fill in the LDAP options in the form of a JSON structure. In theory, the block should look like this - `{"GroupId":"**REPLACE-ME**", "ActiveDirectory":true, "ServerIpV4":"x.x.x.x", "UserName":"example-user", "Password":"example-pwd"}`
+- Fill in the LDAP options in the form of a JSON structure. In theory, the block should look like this - 
+
+```json
+{
+  "GroupId": "**REPLACE-ME**", 
+  "ActiveDirectory": true, 
+  "ServerIpV4": "x.x.x.x", 
+  "UserName": "example-user", 
+  "Password": "example-pwd"
+}
+```
 
 ![LDAP Settings](https://suredrop-downloads.s3-ap-southeast-2.amazonaws.com/Azure+AD/LDAP+Settings.png)
 > **Don't forget to tick on the `Turn on LDAP Integration` checkbox.**
