@@ -141,3 +141,23 @@ If you know how to setup STA then please skip to the next section, otherwise [th
 > **NOTE: API keys are not stored on the STA Access Management console, and cannot be viewed or downloaded later. Make sure that you copy or download the API key, so that you can use it later.**
 
 ### Setup SureDrop
+
+To open the STA Integration dialog go to the admin page. If the side-bar menu is in normal state (not collapsed) then expand the Identity Provider Settings menu and click on STA Integration menu. If the side-bar menu is collapsed, then find the STA Integration menu shown by a user collection icon (7th menu item from the top). This dialog will appear with the following defaults 
+```json
+{
+    "ClientId": "**REPLACE-ME**",
+    "ClientSecret": "**REPLACE-ME**",
+    "AuthEndpoint": "**REPLACE-ME**",
+    "TokenEndpoint": "**REPLACE-ME**",
+    "UserInfoEndpoint": "**REPLACE-ME**",
+    "ConfigEndpoint": "**REPLACE-ME**",
+    "RestApiDetails": {
+        "Endpoint": "**REPLACE-ME**",
+        "Key": "**REPLACE-ME**",
+        "PageSize": 10
+    }
+}
+```
+![STA Settings](https://suredrop-downloads.s3-ap-southeast-2.amazonaws.com/Azure+AD/STA+Settings.png)
+
+Replace the `**REPLACE-ME**` bits with the information displayed in STA admin console, **tick on the `Turn on STA Integration` checkbox** and click on the green tick icon. And that's it! Next time when a STA user tries to login, SureDrop will federate the login via STA using OIDC.
