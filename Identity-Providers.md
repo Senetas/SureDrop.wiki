@@ -5,7 +5,9 @@ SureDrop can now be integrated with three identity providers for single-sign-on,
 * [Windows Server Active Directory](https://en.wikipedia.org/wiki/Active_Directory) (using LDAP) and 
 * [SafeNet Trusted Access](https://safenet.gemalto.com/access-management/idaas-safenet-trusted-access/) from Thales. 
 
-This feature can be turned on by the administrator (or a forensic user). Once turned on, SureDrop will constantly poll the configured IDP every 2 minutes.
+This feature can be turned on by the administrator (or a forensic user). Once turned on, SureDrop will constantly poll the configured IDP every 2 minutes. 
+
+> Please note that IDPs are mutually exclusive. SureDrop does not support configuring multiple IDPs and the UI will prevent the users from this misconfiguration.
 
 ## Azure AD Integration
 This is a two step process. First the administrator needs to setup Azure AD (creating users, groups, and an application) and then setup SureDrop to synchronise with Azure AD. 
@@ -76,7 +78,7 @@ Then click on the Azure AD Integration sub-menu as shown in the picture below -
 ![Azure AD](https://suredrop-downloads.s3-ap-southeast-2.amazonaws.com/Azure+AD/Azure+AD.png)
 
 This will open a pop-up modal dialog where you'll need to enter the `application ID`, `tenant ID` and `API key` from the previous section; and a set of SureDrop JSON options for your Azure AD instance. **Don't forget to tick the `Turn on Azure AD Integration` checkbox** or none of it will work. The options should have `{"GroupId":"**REPLACE-ME**"}` filled in the input box. This is the root group which will be synchronised to SureDrop. The GroupId is the `object Id` of the root group in Azure AD. 
-![Azure settings](https://s3-ap-southeast-2.amazonaws.com/suredrop-downloads/Azure+AD/Azure+settings.png)
+![Azure settings](https://s3-ap-southeast-2.amazonaws.com/suredrop-downloads/Azure+AD/Azure-settings.png)
 
 So,
 - all users and groups which are members to this root group will be brought into SureDrop
