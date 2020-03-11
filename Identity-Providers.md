@@ -1,8 +1,16 @@
 ## Introduction
 
-SureDrop can now be integrated with Microsoft Azure Active Directory for managing the groups and user rights in one place. This is a feature which can be turned on by the administrator (or a forensic user). Once turned on, SureDrop will constantly poll the configured Azure AD every 2 minutes.
+SureDrop can now be integrated with three identity providers for single-sign-on, namely 
+* [Microsoft Azure Active Directory](https://azure.microsoft.com/en-us/services/active-directory/), 
+* [Windows Server Active Directory](https://en.wikipedia.org/wiki/Active_Directory) (using LDAP) and 
+* [SafeNet Trusted Access](https://safenet.gemalto.com/access-management/idaas-safenet-trusted-access/) from Thales. 
 
-## Setup Azure AD
+This feature can be turned on by the administrator (or a forensic user). Once turned on, SureDrop will constantly poll the configured IDP every 2 minutes.
+
+## Azure AD Integration
+This is a two step process. First the administrator needs to setup Azure AD (creating users, groups, and an application) and then setup SureDrop to synchronise with Azure AD. 
+
+### Setup Azure AD
 
 If you already know how to setup Azure AD then you can skip this section. Otherwise login to your [azure portal](https://portal.azure.com) and follow the steps below:
 
@@ -59,7 +67,7 @@ You will be asked to Log In to your Azure account.
 ![OID](https://s3-ap-southeast-2.amazonaws.com/suredrop-downloads/Azure+AD/OID.png)
 
 
-## Setup SureDrop
+### Setup SureDrop
 
 Once you've setup the Azure AD application, login to your SureDrop instance as an administrator or forensic user. Click on the `Admin` page and expand `Identity Provider Settings`. 
 ![Azure menu](https://suredrop-downloads.s3-ap-southeast-2.amazonaws.com/Azure+AD/Setup+SureDrop.png)
@@ -77,7 +85,7 @@ So,
 
 > Note: This feature is a one-way synchronisation. SureDrop pulls down information from Azure AD and updates itself, but **NEVER** alters the state of your Azure AD. 
 
-## Windows Server Active Directory
+## Windows Server Active Directory Integration
 
 SureDrop has the capability to connect and synchronise user and group information from windows server AD or other directory services in your domain controller using Lightweight Directory Access Protocol (LDAP). This functionality is available from [version 2.6.0](https://github.com/Senetas/SureDrop/wiki/Release-Notes---2.6.0) onwards. It is a simple configuration in SureDrop. To enable this synchronisation, 
 - navigate to `Admin Settings->LDAP Integration` option. This will open a pop-up modal dialog where you'll need to **tick on the `Turn on LDAP Integration` checkbox**. 
@@ -103,3 +111,9 @@ SID               : S-1-5-32-544
 > The Active Directory module for Windows PowerShell is a PowerShell module that consolidates a group of cmdlets. You can use these cmdlets to manage your Active Directory domains, Active Directory Lightweight Directory Services (AD LDS) configuration sets, and Active Directory Database Mounting Tool instances in a single, self-contained package.
 
 > If you don't have the Active Directory module installed on your machine, you need to download the correct Remote Server Administration Tools (RSAT) package for your OS. If you're running windows 7, you will also need to run the `import-module ActiveDirectory` command from an elevated PowerShell prompt.
+
+## STA Integration
+SafeNet Trusted Access has been integrated with SureDrop using [OIDC](https://openid.net/connect/) protocol. The configuration (similar to Azure) is a two step process. First the administrator needs to configure STA (create groups, users, an OIDC application) and then configure SureDrop to connect to the IDP. SureDrop then downloads the user information and allows SSO (single-sign-on) using STA.
+
+### Setup STA
+If you know how to setup STA then please skip to the next section, otherwise [this](https://www.thalesdocs.com/sta/Content/STA/Ovrvw/Overview.htm) is a good place to start reading about configuring STA.
