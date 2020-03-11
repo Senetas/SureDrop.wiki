@@ -106,7 +106,7 @@ SureDrop has the capability to connect and synchronise user and group informatio
 }
 ```
 
-![LDAP Settings](https://suredrop-downloads.s3-ap-southeast-2.amazonaws.com/Azure+AD/LDAP+Settings.png)
+![LDAP Settings](https://suredrop-downloads.s3-ap-southeast-2.amazonaws.com/Azure+AD/LDAP-Settings.png)
 > **Don't forget to tick on the `Turn on LDAP Integration` checkbox.**
 
 The `"GroupId"` for active directory must be the `ObjectGUID` for the root group. Use the [Get-ADGroup](https://docs.microsoft.com/en-us/powershell/module/addsadministration/get-adgroup?view=win10-ps) powershell command to find the correct value. For example, `Get-ADGroup -Identity SureDrop`
