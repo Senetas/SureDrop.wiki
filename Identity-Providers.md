@@ -124,6 +124,8 @@ If you know how to setup STA then please skip to the next section, otherwise [th
 
 3. Create an OIDC application in STA called SureDrop. You can customise this application according to your security and branding requirements, the only constraint is that the `Allowed Flow Type` must be set to `Authorisation code flow`. The documentation is given [here](https://www.thalesdocs.com/sta/Content/STA/Apps/AppsOIDC.htm).
 
-4. Finally, the STA administrator needs to create an API Key for SureDrop to communicate to STA. The process is described in [this page](https://www.thalesdocs.com/sta/Content/STA/API/APIs.htm). It is imperative to save the API key and the `Endpoint URL` as you'll need them in the next step during configuring SureDrop.
+4. Finally, the STA administrator needs to create an API Key for SureDrop to communicate to STA. The process is described in [this page](https://www.thalesdocs.com/sta/Content/STA/API/APIs.htm). It is **imperative** to save the API key and the `Endpoint URL` as you'll need them in the next step during configuring SureDrop.
+
+> **NOTE: API keys are not stored on the STA Access Management console, and cannot be viewed or downloaded later. Make sure that you copy or download the API key, so that you can use it later.**
 
 ### Setup SureDrop
