@@ -76,7 +76,7 @@ Then click on the Azure AD Integration sub-menu as shown in the picture below -
 ![Azure AD](https://suredrop-downloads.s3-ap-southeast-2.amazonaws.com/Azure+AD/Azure+AD.png)
 
 This will open a pop-up modal dialog where you'll need to enter the `application ID`, `tenant ID` and `API key` from the previous section; and a set of SureDrop JSON options for your Azure AD instance. **Don't forget to tick the `Turn on Azure AD Integration` checkbox** or none of it will work. The options should have `{"GroupId":"**REPLACE-ME**"}` filled in the input box. This is the root group which will be synchronised to SureDrop. The GroupId is the `object Id` of the root group in Azure AD. 
-![Azure settings](https://s3-ap-southeast-2.amazonaws.com/suredrop-downloads/Azure+AD/Azure+settings.png?)
+![Azure settings](https://s3-ap-southeast-2.amazonaws.com/suredrop-downloads/Azure+AD/Azure+settings.png)
 
 So,
 - all users and groups which are members to this root group will be brought into SureDrop
@@ -117,3 +117,8 @@ SafeNet Trusted Access has been integrated with SureDrop using [OIDC](https://op
 
 ### Setup STA
 If you know how to setup STA then please skip to the next section, otherwise [this](https://www.thalesdocs.com/sta/Content/STA/Ovrvw/Overview.htm) is a good place to start reading about configuring STA.
+
+1. [Add users](https://www.thalesdocs.com/sta/Content/STA/Users/AddUsrs.htm) in STA.
+
+2. Add an internal group called SureDrop in STA and add the required users to this group. The documentation is given [here](https://www.thalesdocs.com/sta/Content/STA/Users/Groups.htm). 
+
