@@ -1,3 +1,14 @@
+## Contents
+
+- [Introduction](#introduction)
+- [Azure AD Integration](#azure-ad-integration)
+  - [Setup Azure AD](#setup-azure-ad)
+  - [Setup SureDrop for Azure AD](#setup-suredrop-for-azure-ad)
+- [Windows Server Active Directory Integration](#windows-server-active-directory-integration)
+- [STA Integration](#sta-integration)
+  - [Setup STA](#setup-sta)
+  - [Setup SureDrop for STA](#setup-suredrop-for-sta)
+
 ## Introduction
 
 SureDrop can now be integrated with three identity providers for single-sign-on, namely 
@@ -69,7 +80,7 @@ You will be asked to Log In to your Azure account.
 ![OID](https://s3-ap-southeast-2.amazonaws.com/suredrop-downloads/Azure+AD/OID.png)
 
 
-### Setup SureDrop
+### Setup SureDrop for Azure AD
 
 Once you've setup the Azure AD application, login to your SureDrop instance as an administrator or forensic user. Click on the `Admin` page and expand `Identity Provider Settings`. 
 ![Azure menu](https://suredrop-downloads.s3-ap-southeast-2.amazonaws.com/Azure+AD/Setup+SureDrop.png)
@@ -140,7 +151,7 @@ If you know how to setup STA then please skip to the next section, otherwise [th
 
 > **NOTE: API keys are not stored on the STA Access Management console, and cannot be viewed or downloaded later. Make sure that you copy or download the API key, so that you can use it later.**
 
-### Setup SureDrop
+### Setup SureDrop for STA
 
 To open the STA Integration dialog go to the admin page. If the side-bar menu is in normal state (not collapsed) then expand the Identity Provider Settings menu and click on STA Integration menu. If the side-bar menu is collapsed, then find the STA Integration menu shown by a user collection icon (7th menu item from the top). This dialog will appear with the following defaults 
 ```json
