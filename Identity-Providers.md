@@ -151,6 +151,10 @@ If you know how to setup STA then please skip to the next section, otherwise [th
 - the `User Info Signature Algorithm` must be set to `unsigned`.
 - the `Request Signature Algorithm` must be set to `any`.
 
+```
+TIP: Append the SureDrop company name to the service login URL as shown in the snapshot below
+```
+
 The documentation explaining all the parameters involved in this setup is given [here](https://www.thalesdocs.com/sta/Content/STA/Apps/AppsOIDC.htm).
 
 4. Finally, the STA administrator needs to create an API Key for SureDrop to communicate to STA. The process is described in [this page](https://www.thalesdocs.com/sta/Content/STA/API/APIs.htm). It is **imperative** to save the API key and the `Endpoint URL` as you'll need them in the next step during configuring SureDrop.
