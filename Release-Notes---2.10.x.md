@@ -51,6 +51,12 @@
 
 - **Importing users from Azure AD**: We discovered that SureDrop could only import 100 users from Azure AD. This issue was due to the way SureDrop was interacting with Azure AD. It didn't support pagination. 
 
-- **Folder sharing** - This was yet another example of how imperative user feedback is for our progress. One of our users reported that `clicking share from ellipsis menu ( "..." in Actions column) failed when doing it on a folder` and we resolved it as quickly as we possibly could.
+- **Folder sharing**: This was yet another example of how imperative user feedback is for our progress. One of our users reported that `clicking share from ellipsis menu ( "..." in Actions column) failed when doing it on a folder` and we resolved it as quickly as we possibly could.
 
+<hr>
 
+## Version 2.10.8 - 24th Mar 2020
+
+### Defect resolved:
+
+- **Login using Azure AD**: We discovered a pesky issue during logging in using Azure AD in our internal testing and resolved it. 
