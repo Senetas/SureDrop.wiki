@@ -28,3 +28,29 @@
 - **File refresh issue**: This was a minor timing issue in refreshing the GUI. Uploaded files were not appearing in the documents grid without a manual refresh. This issue was introduced by the changes done for making the file uploads faster. 
 
 <hr>
+
+## Version 2.10.6 - 12th Mar 2020
+
+### Enhancements implemented
+
+ - **Feature toggles**: Feature Toggles (often also referred to as Feature Flags) are a powerful technique, allowing teams to modify system behaviour without changing code. It facilitates continuous delivery and other important Agile software development practices. Read [this page](https://martinfowler.com/articles/feature-toggles.html) if you're feeling pedantic.
+
+- **Multi-lingual SureDrop**: This enhancement laid the foundation of extending SureDrop's UI to support localisation (multiple languages). The feature is presently hidden behind a toggle for production instances.
+
+<hr>
+
+## Version 2.10.7 - 24th Mar 2020
+
+### Enhancements implemented
+
+- **STA Integration**: SureDrop now supports Thales' SafeNet Trusted Advisor as an identity provider. Please refer to our [Wiki page](https://github.com/Senetas/SureDrop/wiki/Identity-Providers) to configure this integration.
+
+- **Manually import users in bulk**: Users can now be manually imported to SureDrop via a delimited comma-separated text (CSV) file. Manually importing user records enables you to add numerous users in a single operation. Please refer to our [Wiki page](https://github.com/Senetas/SureDrop/wiki/Manually-Import-Users) to understand the necessity for implementing this feature.
+
+### Defects resolved:
+
+- **Importing users from Azure AD**: We discovered that SureDrop could only import 100 users from Azure AD. This issue was due to the way SureDrop was interacting with Azure AD. It didn't support pagination. 
+
+- **Folder sharing** - This was yet another example of how imperative user feedback is for our progress. One of our users reported that `clicking share from ellipsis menu ( "..." in Actions column) failed when doing it on a folder` and we resolved it as quickly as we possibly could.
+
+
