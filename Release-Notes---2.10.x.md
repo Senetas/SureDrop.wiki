@@ -33,6 +33,8 @@
 
 ### Enhancements implemented
 
+ - **Identity Provider Settings**: The IDP settings in the Admin page has been redesigned and brought under a common parent. Thales' STA has been added to the GUI, and the backend supports a hand-shake only. The next release will fully integrate STA with SureDrop.
+
  - **Feature toggles**: Feature Toggles (often also referred to as Feature Flags) are a powerful technique, allowing teams to modify system behaviour without changing code. It facilitates continuous delivery and other important Agile software development practices. Read [this page](https://martinfowler.com/articles/feature-toggles.html) if you're feeling pedantic.
 
 - **Multi-lingual SureDrop**: This enhancement laid the foundation of extending SureDrop's UI to support localisation (multiple languages). The feature is presently hidden behind a toggle for production instances.
