@@ -8,7 +8,7 @@
 - [STA Integration](#sta-integration)
   - [Setup STA](#setup-sta)
   - [Setup SureDrop for STA](#setup-suredrop-for-sta)
-  - [Known Issues](#known-issues)
+  - [Known issues](#known-issues)
 
 ## Introduction
 
