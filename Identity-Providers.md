@@ -8,6 +8,7 @@
 - [STA Integration](#sta-integration)
   - [Setup STA](#setup-sta)
   - [Setup SureDrop for STA](#setup-suredrop-for-sta)
+  - [Known Issues](#known-issues)
 
 ## Introduction
 
@@ -187,3 +188,11 @@ To open the STA Integration dialog go to the admin page. If the side-bar menu is
 Replace the `**REPLACE-ME**` bits with the information displayed in STA admin console, **tick on the `Turn on STA Integration` checkbox** and click on the green tick icon. And that's it! Next time when a STA user tries to login, SureDrop will federate the login via STA using OIDC.
 
 > Please wait for a few minutes for the STA users to be imported to SureDrop. The synchronisation is done every couple of minutes but for the very first time it might take a little longer, depending on the number of users being imported and activated in SureDrop.
+
+### Known issues
+
+* Avoid usernames with special characters (especially the at `@` symbol) while adding users in STA. At this time users with such usernames cannot login to SureDrop due to a `403 Forbidden Access` error.
+
+* If you update the username for a user in STA, it usually takes a couple of minutes to synchronise that information in SureDrop. When the updated user is available in SureDrop, it has been observed that the login fails in STA unless the end user uses a Private Browsing window (also known as Incognito mode).
+
+* When the end user initiates the login process from STA user portal, then he must enter his username in the SureDrop login page too.
