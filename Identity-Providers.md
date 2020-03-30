@@ -185,3 +185,5 @@ To open the STA Integration dialog go to the admin page. If the side-bar menu is
 ![STA Settings](https://suredrop-downloads.s3-ap-southeast-2.amazonaws.com/Azure+AD/STA+Settings.png)
 
 Replace the `**REPLACE-ME**` bits with the information displayed in STA admin console, **tick on the `Turn on STA Integration` checkbox** and click on the green tick icon. And that's it! Next time when a STA user tries to login, SureDrop will federate the login via STA using OIDC.
+
+> Please wait for a few minutes for the STA users to be imported to SureDrop. The synchronisation is done every couple of minutes but for the very first time it might take a little longer, depending on the number of users being imported and activated in SureDrop.
