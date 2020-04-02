@@ -61,10 +61,30 @@ Setting up an Remote database is relatively straight forward. SureDrop uses two 
 
 You are **not** required to create the `Client` database, SureDrop will create the `Client` database automatically. (The client database will have the same name as the company name, so please ensure that a database does not already exist of the same name)  
 
+1. Create the `Core` database.
+Create the empty `Core` database.
+![image](https://user-images.githubusercontent.com/457335/78208592-7c069280-74f0-11ea-980a-bbdf036a436f.png)
+
+2. Create the `CoreConfigV2` table in the `Core` database.
+```
+CREATE TABLE [dbo].[CoreConfigV2](
+	[company_name] [nvarchar](100) NOT NULL,
+	[sql_connection_string] [nvarchar](max) NULL,
+	[private_config_data] [nvarchar](max) NULL,
+	[public_config_data] [nvarchar](max) NULL,
+ CONSTRAINT [PK_CoreConfigV2] PRIMARY KEY CLUSTERED 
+(
+	[company_name] ASC
+)
+```
+
+3. Populate the `CoreConfigV2` table.
+
+
 1. Create the SureDrop user.
-The first step is to create a SureDrop user in SQL Server and grant the `Create Database`
+The first step is to create a SureDrop user in SQL Server and grant the `dbcreator` Server Role.
 
-
+![image](https://user-images.githubusercontent.com/457335/78208491-3d70d800-74f0-11ea-8b23-bd1a3f673a10.png)
 
 
 
