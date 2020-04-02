@@ -1,0 +1,74 @@
+# # What Version of SureDrop to Install?
+
+Good Question!
+
+There are a couple of different versions of SureDrop, most notably the `Windows 2016` version and the `Windows 2019` version.
+
+Both are kept up to date with the latest releases, so you will always get the latest updates no matter which version you run, however there are reasons as to why you would run the different versions.
+
+Both versions run as a Docker `Stack`.
+
+## *The Windows 2016 version has the following caveats:*
+
+1. It *WILL* run on Windows Server 2016.
+2. It *WILL NOT* run on Windows 2019.
+3. It *WILL* run on Amazon AWS and Microsoft Azure.
+4. You *CANNOT* turn on automatic windows updates.
+5. You *MAY* need to be directed to install certain Windows Cumulative Updates for a particular version of SureDrop.
+6. It *WILL* run with `Local` or `Remote` databases.  
+_(See the section below on what the difference is between these two)_
+
+## *The Windows 2019 version has the following caveats:*
+
+1. It *WILL* run on Windows Server 2019.
+2. It *WILL NOT* run on Windows 2016.
+3. It *WILL ONLY* run on Amazon AWS and Microsoft Azure with the `Remote` database option enabled.
+4. You *CAN* turn on automatic windows Updates.
+5. It *WILL ONLY* run in `Local` database mode on a Virtual Machine if VT-x/EPT (Enable hypervisor applications in the Virtual Machine) is enabled.
+6. It *WILL* run with `Local` or `Remote` databases on a bare metal install of Windows 2019.  
+
+## `Local` vs `Remote` Database modes
+
+During the install process you will be asked the following question:
+
+```
+Connect to an existing database [y/N]
+```
+
+If you answer `N` to this question the databases will be created for you automatically as part of the install. The databases will be created internally within the Docker stack as SQL Server Express instances.  
+
+This is appropriate for proof of concept installs and test installs, however, because the database is not backed up, is not running any type of maintenance plan and has no redundancy to protect against failure, this type of install is not appropriate for a production installation.
+
+For a production install and also for an install where it is not possible to run in `Local` mode, a `Remote` install will be required.
+
+In a `Remote` install, the databases will need to be created manually on a separate instance of SQL Server which is installed and running **prior** to the install of SureDrop.
+
+When you select `Y` to the above question, you will then be asked to input the connection string for the core database:
+
+```
+Enter the connection string for the core database:
+```
+
+This will look something similar to the following:
+
+```
+Data Source=sqlserver;Initial Catalog=Core;User Id=suredrop;Password=suredrop-password
+```
+
+## Instructions for Setting up a Remote SureDrop Database
+
+Setting up an Remote database is relatively straight forward. SureDrop uses two databases in any one instance of SureDrop, a `Core` database which holds company information and the sql_connection_string to the `Client` database, and a `Client` database that holds the client data.
+
+You are **not** required to create the `Client` database, SureDrop will create the `Client` database automatically. (The client database will have the same name as the company name, so please ensure that a database does not already exist of the same name)  
+
+1. Create the SureDrop user.
+The first step is to create a SureDrop user in SQL Server and grant the `Create Database`
+
+
+
+
+
+
+
+
+ 
