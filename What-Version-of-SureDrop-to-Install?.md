@@ -70,11 +70,12 @@ The first step is to create a `suredrop` user in SQL Server and grant the `dbcre
 
 ![image](https://user-images.githubusercontent.com/457335/78208491-3d70d800-74f0-11ea-8b23-bd1a3f673a10.png)
 
-2. Create the `Core` database.
-Create the empty `Core` database.
+2. Create the empty `Core` database.
+
 ![image](https://user-images.githubusercontent.com/457335/78208592-7c069280-74f0-11ea-980a-bbdf036a436f.png)
 
-3. Create the `CoreConfigV2` table in the `Core` database.
+3. Create the `CoreConfigV2` table in the `Core` database.  
+
 ```
 CREATE TABLE [dbo].[CoreConfigV2](
 	[company_name] [nvarchar](100) NOT NULL,
