@@ -1,5 +1,7 @@
 # # What Version of SureDrop to Install?
 
+### (note: This page is still being edited by the SureDrop team and may be incomplete)
+
 Good Question!
 
 There are a couple of different versions of SureDrop, most notably the `Windows 2016` version and the `Windows 2019` version.
