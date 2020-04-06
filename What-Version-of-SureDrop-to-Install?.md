@@ -108,6 +108,7 @@ Where:
 
 ***Make sure the Initial Catalog=Master***
 
+5. That's it. Now continue to do the normal SureDrop install and enter the Core database connection string.
 
 
 
