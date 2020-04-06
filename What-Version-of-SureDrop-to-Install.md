@@ -12,13 +12,15 @@ Both versions run as a Docker `Stack`.
 
 ## *The Windows 2016 version has the following caveats:*
 
-1. It (*WILL*) run on Windows Server 2016.
-2. It (*WILL NOT*) run on Windows 2019.
-3. It (*WILL*) run on Amazon AWS and Microsoft Azure.
-4. You (*CANNOT*) turn on automatic windows updates.
-5. You (*MAY*) need to be directed to install certain Windows Cumulative Updates for a particular version of SureDrop.
-6. It (*WILL*) run with `Local` or `Remote` databases.  
+```diff
++ 1. It (*WILL*) run on Windows Server 2016.
+- 2. It (*WILL NOT*) run on Windows 2019.
++ 3. It (*WILL*) run on Amazon AWS and Microsoft Azure.
+- 4. You (*CANNOT*) turn on automatic windows updates.
++ 5. You (*MAY*) need to be directed to install certain Windows Cumulative Updates for a particular version of SureDrop.
++ 6. It (*WILL*) run with `Local` or `Remote` databases.  
 _(See the section below on what the difference is between these two)_
+```
 
 ## *The Windows 2019 version has the following caveats:*
 
