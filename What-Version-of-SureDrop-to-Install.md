@@ -12,7 +12,7 @@ Both versions run as a Docker `Stack`.
 
 ## *The Windows 2016 version has the following caveats:*
 
-1. It *WILL* run on Windows Server 2016.
+1. It #*WILL*# run on Windows Server 2016.
 2. It *WILL NOT* run on Windows 2019.
 3. It *WILL* run on Amazon AWS and Microsoft Azure.
 4. You *CANNOT* turn on automatic windows updates.
