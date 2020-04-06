@@ -89,8 +89,8 @@ Once you've setup the Azure AD application, login to your SureDrop instance as a
 Then click on the Azure AD Integration sub-menu as shown in the picture below -
 ![Azure AD](https://suredrop-downloads.s3-ap-southeast-2.amazonaws.com/Azure+AD/Azure+AD.png)
 
-This will open a pop-up modal dialog where you'll need to enter the `application ID`, `tenant ID` and `API key` from the previous section; and a set of SureDrop JSON options for your Azure AD instance. **Don't forget to tick the `Turn on Azure AD Integration` checkbox** or none of it will work. The options should have `{"GroupId":"**REPLACE-ME**"}` filled in the input box. This is the root group which will be synchronised to SureDrop. The GroupId is the `object Id` of the root group in Azure AD. 
-![Azure settings](https://s3-ap-southeast-2.amazonaws.com/suredrop-downloads/Azure+AD/Azure-settings.png)
+This will open a pop-up modal dialog where you'll need to enter the `application ID`, `tenant ID` and `API key` from the previous section; and a set of SureDrop JSON options for your Azure AD instance. **Don't forget to tick the `Turn on Azure AD Integration` checkbox** or none of it will work. The options should have `{"GroupId":"**REPLACE-ME**", "SupportDetails":"**REPLACE-ME**"}` filled in the input box. This is the root group which will be synchronised to SureDrop. The GroupId is the `object Id` of the root group in Azure AD. 
+![Azure settings](https://s3-ap-southeast-2.amazonaws.com/suredrop-downloads/Azure+AD/Azure+settings.png)
 
 So,
 - all users and groups which are members to this root group will be brought into SureDrop
@@ -114,11 +114,12 @@ SureDrop has the capability to connect and synchronise user and group informatio
   "ActiveDirectory": true, 
   "ServerIpV4": "x.x.x.x", 
   "UserName": "example-user", 
-  "Password": "example-pwd"
+  "Password": "example-pwd",
+  "SupportDetails": "**REPLACE-ME**"
 }
 ```
 
-![LDAP Settings](https://suredrop-downloads.s3-ap-southeast-2.amazonaws.com/Azure+AD/LDAP-Settings.png)
+![LDAP Settings](https://suredrop-downloads.s3-ap-southeast-2.amazonaws.com/Azure+AD/LDAP+Settings.png)
 > **Don't forget to tick on the `Turn on LDAP Integration` checkbox.**
 
 The `"GroupId"` for active directory must be the `ObjectGUID` for the root group. Use the [Get-ADGroup](https://docs.microsoft.com/en-us/powershell/module/addsadministration/get-adgroup?view=win10-ps) powershell command to find the correct value. For example, `Get-ADGroup -Identity SureDrop`
@@ -180,7 +181,8 @@ To open the STA Integration dialog go to the admin page. If the side-bar menu is
         "Endpoint": "**REPLACE-ME**",
         "Key": "**REPLACE-ME**",
         "PageSize": 10
-    }
+    },
+    "SupportDetails": "**REPLACE-ME**"
 }
 ```
 ![STA Settings](https://suredrop-downloads.s3-ap-southeast-2.amazonaws.com/Azure+AD/STA+Settings.png)
