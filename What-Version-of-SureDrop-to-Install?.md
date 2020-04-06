@@ -106,7 +106,7 @@ Where:
 * [USERNAME]  = the username that was created in step 1  
 * [PASSWORD]  = the password of the username that was created in step 1  
 
-
+***Make sure the Initial Catalog=Master***
 
 
 
