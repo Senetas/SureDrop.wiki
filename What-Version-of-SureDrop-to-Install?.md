@@ -1,7 +1,7 @@
 # # What Version of SureDrop to Install?
 
 ```diff
-(note: This page is still being edited by the SureDrop team and may be incomplete)
+- (note: This page is still being edited by the SureDrop team and may be incomplete)
 ```
 
 Good Question!
