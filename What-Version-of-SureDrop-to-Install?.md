@@ -65,11 +65,16 @@ Setting up an Remote database is relatively straight forward. SureDrop uses two 
 
 You are **not** required to create the `Client` database, SureDrop will create the `Client` database automatically. (The client database will have the same name as the company name, so please ensure that a database does not already exist of the same name)  
 
-1. Create the `Core` database.
+1. Create the SureDrop user.
+The first step is to create a `suredrop` user in SQL Server and grant the `dbcreator` Server Role.
+
+![image](https://user-images.githubusercontent.com/457335/78208491-3d70d800-74f0-11ea-8b23-bd1a3f673a10.png)
+
+2. Create the `Core` database.
 Create the empty `Core` database.
 ![image](https://user-images.githubusercontent.com/457335/78208592-7c069280-74f0-11ea-980a-bbdf036a436f.png)
 
-2. Create the `CoreConfigV2` table in the `Core` database.
+3. Create the `CoreConfigV2` table in the `Core` database.
 ```
 CREATE TABLE [dbo].[CoreConfigV2](
 	[company_name] [nvarchar](100) NOT NULL,
@@ -83,13 +88,28 @@ CREATE TABLE [dbo].[CoreConfigV2](
 ) ON [PRIMARY] 
 ```
 
-3. Populate the `CoreConfigV2` table.
+4. Populate the `CoreConfigV2` table.
+
+After editing the values in [BRACKETS] in the insert statement below, run the following statement.
+
+```
+INSERT INTO CoreConfigV2
+           (company_name
+           ,sql_connection_string)	
+     VALUES
+           ('SureDrop'
+           ,'Data Source=[DB SERVER];Initial Catalog=Master;User Id=[USERNAME];Password=[PASSWORD]')
+```
+
+Where:
+  [DB SERVER] = the IP address of the database server
+  [USERNAME]  = the username that was created in step 1
+  [PASSWORD]  = the password of the username that was created in step 1
 
 
-1. Create the SureDrop user.
-The first step is to create a SureDrop user in SQL Server and grant the `dbcreator` Server Role.
 
-![image](https://user-images.githubusercontent.com/457335/78208491-3d70d800-74f0-11ea-8b23-bd1a3f673a10.png)
+
+
 
 
 
