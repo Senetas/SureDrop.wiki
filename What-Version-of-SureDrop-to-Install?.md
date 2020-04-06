@@ -101,10 +101,10 @@ INSERT INTO CoreConfigV2
            ,'Data Source=[DB SERVER];Initial Catalog=Master;User Id=[USERNAME];Password=[PASSWORD]')
 ```
 
-Where:
-  [DB SERVER] = the IP address of the database server
-  [USERNAME]  = the username that was created in step 1
-  [PASSWORD]  = the password of the username that was created in step 1
+Where:  
+  [DB SERVER] = the IP address of the database server  
+  [USERNAME]  = the username that was created in step 1  
+  [PASSWORD]  = the password of the username that was created in step 1  
 
 
 
