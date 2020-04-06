@@ -1,6 +1,8 @@
 # # What Version of SureDrop to Install?
 
+<div style="color: red">
 ### (note: This page is still being edited by the SureDrop team and may be incomplete)
+</div>
 
 Good Question!
 
