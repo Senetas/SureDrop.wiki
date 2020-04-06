@@ -102,9 +102,9 @@ INSERT INTO CoreConfigV2
 ```
 
 Where:  
-  [DB SERVER] = the IP address of the database server  
-  [USERNAME]  = the username that was created in step 1  
-  [PASSWORD]  = the password of the username that was created in step 1  
+&nbsp;[DB SERVER] = the IP address of the database server  
+&nbsp;[USERNAME]  = the username that was created in step 1  
+&nbsp;[PASSWORD]  = the password of the username that was created in step 1  
 
 
 
