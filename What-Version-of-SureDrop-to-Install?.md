@@ -58,8 +58,17 @@ Enter the connection string for the core database:
 This will look something similar to the following:
 
 ```
-Data Source=sqlserver;Initial Catalog=Core;User Id=suredrop;Password=suredrop-password
+Data Source=[DB SERVER];Initial Catalog=Core;User Id=[USERNAME];Password=[PASSWORD]
 ```
+
+Where:  
+* [DB SERVER] = the IP address of the database Core server  
+* [USERNAME]  = the username that will be created in step 1 below  
+* [PASSWORD]  = the password of the username that will be created in step 1 below  
+
+***Make sure the Initial Catalog=Core***
+
+
 
 ## Instructions for Setting up a Remote SureDrop Database
 
@@ -105,13 +114,13 @@ INSERT INTO CoreConfigV2
 ```
 
 Where:  
-* [DB SERVER] = the IP address of the database server  
+* [DB SERVER] = the IP address of the Client database server  
 * [USERNAME]  = the username that was created in step 1  
 * [PASSWORD]  = the password of the username that was created in step 1  
 
 ***Make sure the Initial Catalog=Master***
 
-5. That's it. Now continue to do the normal SureDrop install and enter the Core database connection string.
+5. That's it. Now continue to do the normal SureDrop install and enter the Core database connection string as shown above when prompted.
 
 
 
