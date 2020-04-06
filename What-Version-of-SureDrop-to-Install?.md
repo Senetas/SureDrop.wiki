@@ -31,6 +31,8 @@ _(See the section below on what the difference is between these two)_
 5. It *WILL ONLY* run in `Local` database mode on a Virtual Machine if VT-x/EPT (Enable hypervisor applications in the Virtual Machine) is enabled.
 6. It *WILL* run with `Local` or `Remote` databases on a bare metal install of Windows 2019.  
 
+<hr>
+
 ## `Local` vs `Remote` Database modes
 
 During the install process you will be asked the following question:
