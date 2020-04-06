@@ -1,4 +1,4 @@
-# # What Version of SureDrop to Install?
+# What Version of SureDrop to Install?
 
 ```diff
 - This page is still being edited by the SureDrop team and may be incomplete
