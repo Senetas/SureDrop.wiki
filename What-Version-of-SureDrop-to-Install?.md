@@ -33,7 +33,7 @@ _(See the section below on what the difference is between these two)_
 
 <hr>
 
-## `Local` vs `Remote` Database modes
+## **Local** vs **Remote** Database modes
 
 During the install process you will be asked the following question:
 
