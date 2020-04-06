@@ -1,5 +1,14 @@
 # New Install
 
+
+<hr>
+
+### Please refer to the following guide prior to following the instructions below  
+[What-Version-of-SureDrop-to-Install](https://github.com/Senetas/SureDrop/wiki/What-Version-of-SureDrop-to-Install)
+
+<hr> 
+
+
 Before starting this install you will need to contact support and obtain the following:
 
 ```
