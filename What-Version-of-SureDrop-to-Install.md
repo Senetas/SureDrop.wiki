@@ -107,10 +107,38 @@ After editing the values in [BRACKETS] in the insert statement below, run the fo
 ```
 INSERT INTO CoreConfigV2
            (company_name
-           ,sql_connection_string)	
+           ,sql_connection_string,
+           ,public_config_data)	
      VALUES
            ('SureDrop'
-           ,'Data Source=[DB SERVER];Initial Catalog=Master;User Id=[USERNAME];Password=[PASSWORD]')
+           ,'Data Source=[DB SERVER];Initial Catalog=Master;User Id=[USERNAME];Password=[PASSWORD]'
+,'{
+  "scan_endpoint": "https://api.votiro.com/v3",
+  "azure_options": {
+    "GroupId": "**REPLACEME**"
+  },
+  "scan_policy": {
+    "CleanOffice": true,
+    "CleanPdf": true,
+    "CleanImages": true,
+    "CleanCad": true,
+    "ExtractEmls": true,
+    "BlockPasswordProtectedArchives": true,
+    "BlockPasswordProtectedOffice": true,
+    "BlockPasswordProtectedPdfs": true,
+    "BlockAllPasswordProtected": true,
+    "BlockUnsupported": true,
+    "ScanVirus": true,
+    "BlockUnknownFiles": true,
+    "ExtractArchiveFiles": true,
+    "BlockEquationOleObject": true,
+    "BlockBinaryFiles": true,
+    "BlockScriptFiles": true,
+    "BlockFakeFiles": true,
+    "ApiKey": "**REPLACE ME**"
+  }
+}'
+)
 ```
 
 Where:  
