@@ -107,7 +107,7 @@ After editing the values in [BRACKETS] in the insert statement below, run the fo
 ```
 INSERT INTO CoreConfigV2
            (company_name
-           ,sql_connection_string,
+           ,sql_connection_string
            ,public_config_data)	
      VALUES
            ('SureDrop'
