@@ -1,3 +1,12 @@
+# Disabling CPU Parking
+
+Disable CPU parking by running the following 2 commands.  
+
+```
+Powercfg -setacvalueindex scheme_current sub_processor CPMINCORES 100
+Powercfg -setactive scheme_current
+```
+
 # Configuring a proxy server for Docker
 
 To set proxy information for docker search and docker pull, create a Windows environment variable with the name HTTP_PROXY or HTTPS_PROXY, and a value of the proxy information. This can be completed with PowerShell using a command similar to this:
