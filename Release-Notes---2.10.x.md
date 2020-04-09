@@ -62,3 +62,40 @@
 ### Defect resolved:
 
 - **Login using Azure AD**: We discovered a pesky issue during logging in using Azure AD in our internal testing and resolved it. 
+
+<hr>
+
+## Version 2.10.10 - 9th April 2020
+
+### Enhancements implemented
+
+- **Reset Password**: We now have the much sought after `Forgot Password` functionality in SureDrop. The way it works is based on your username SureDrop now sends a secure password reset token via email to local SureDrop users. This token can be used only once, expires in 24 hours if unused, and also expires in 30 minutes if you click on it and don't reset the password. SureDrop administrators with [single-sign-on](https://github.com/Senetas/SureDrop/wiki/Identity-Providers) accounts have to now setup their SupportDetails for this reset password functionality. 
+
+- **Bookmark prompt**: SureDrop has added a `Please remember to bookmark this page` prompt to the login page. Users can choose not to display this message and this choice is remembered in the backend. Once hidden there is no way to get this prompt back again, so please ensure you've bookmarked your SureDrop URL.
+
+- **Use OIDC for Azure AD**: This is a technical feature and has no impact (or even noticeable enhancement) for end users. For many months now Microsoft has been **`strongly recommending`** to migrate applications from Azure AD Graph API to Microsoft Graph API. If you're feeling pedantic, please checkout [this](https://developer.microsoft.com/office/blogs/microsoft-graph-or-azure-ad-graph/) blog for a more detailed explanation on why this migration is essential. OpenID Connect (OIDC) is an authentication protocol built on OAuth 2.0 that you can use to securely sign in a user to a web application. The protocol specs are given [here](https://openid.net/specs/openid-connect-core-1_0.html) and the sequence diagram for the sign-in is shown below:
+![OIDC Sign On](https://docs.microsoft.com/en-us/azure/active-directory/develop/media/v2-protocols-oidc/convergence-scenarios-webapp.svg)
+
+### Defects resolved:
+
+- **Large file uploads**: We have now implemented an intelligent ratcheting throttling system for large file uploads. Files now appear as `processing` as soon as they're uploaded until all the backend jobs like compressing and encrypting are completed. This solves many errors we found with uploading large files.
+
+- **Download notification**: When a user clicked on a link from a download notification email, it took them to the wrong folder. This was solved by URL encoding the file location.
+
+- **Sharing passwords**: Complex sharing passwords with special characters were not being accepted in the sharing page once the users uploaded files to it, or the page timed out. This happened due to incorrectly sanitising JSON snippet (including the password) in the backend. 
+
+- **Searching files in deactivated groups**: Standard and restricted users were able to search and get to files within deactivated groups. We've closed this security issue by displaying documents from deactivated groups only when the Show Deactivated Groups option is checked. Standard and restricted users don't have the necessary permissions to show deactivated groups and therefore cannot get to the files in them.
+
+- **CSS caching**: We got rid of some pesky aggressive browser caching issues across version upgrades.
+
+- **File sharing**: There was a synchronisation hole in file sharing across browser sessions. Once sharing is disabled by the admin, users with valid session tokens could still share files using their browser. After this bugfix the users with valid session tokens will get an error notification informing them about the change in the system state.
+
+- **Undelete documents**: are no longer allowed on deactivated groups.
+
+- **Renaming files**: didn't work as expected and defaulted to previously renamed file. Sometimes a rename was stuck in the processing state and couldn't be recovered until the file was re-uploaded.
+
+- **Update username**: External users had to be deleted and resynchronised to SureDrop if an administrator changed their username in the IDP system. This was because username is a unique entity in SureDrop and cannot be modified. The background IDP sync agent has been modified to accommodate this external change and usernames are now synchronised every couple of minutes.
+
+- **Azure AD users**: SureDrop could only import 100 users from Azure AD. This is the default page size for Azure AD Graph API responses from Microsoft. As part of implementing OIDC for Azure AD we fixed this defect by correctly implementing paging using Microsoft Graph APIs.
+
+- **Notify All**: also notified the currently logged in user if he/she was a member of the currently selected security group. This unwanted email has now been skipped and all members of the group except the current user are notified.
