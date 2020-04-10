@@ -67,6 +67,12 @@
 
 ## Version 2.10.10 - 9th April 2020
 
+Maintenance release only (For non production use only)
+
+<hr>
+
+## Version 2.10.11 - 10th April 2020
+
 ### Enhancements implemented
 
 - **Reset Password**: We now have the much sought after `Forgot Password` functionality in SureDrop. The way it works is based on your username SureDrop now sends a secure password reset token via email to local SureDrop users. This token can be used only once, expires in 24 hours if unused, and also expires in 30 minutes if you click on it and don't reset the password. SureDrop administrators with [single-sign-on](https://github.com/Senetas/SureDrop/wiki/Identity-Providers) accounts have to now setup their SupportDetails for this reset password functionality. 
