@@ -65,6 +65,13 @@
 
 <hr>
 
+## Version 2.10.9 - 9th April 2020
+
+_Maintenance release (For non-production use only)_
+
+
+<hr>
+
 ## Version 2.10.10 - 9th April 2020
 
 _Maintenance release (For non-production use only)_
