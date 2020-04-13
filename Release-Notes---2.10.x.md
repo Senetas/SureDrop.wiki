@@ -117,6 +117,10 @@ _Maintenance release (For non-production use only)_
 
 ## Version 2.10.12 - 14th April 2020
 
+### Enhancements implemented
+
+- **Large File Upload**: Large files now show a progress bar showing the status of the background processing applied to each upload.
+
 ### Defects resolved:
 
-- **Large File Upload**: Resolved an issue where each upload chuck displayed as a new version of the file.
+- **Large File Upload**: Resolved an issue where each upload chunk displayed as a new version of the file.
