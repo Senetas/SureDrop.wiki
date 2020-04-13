@@ -112,3 +112,11 @@ _Maintenance release (For non-production use only)_
 - **Azure AD users**: SureDrop could only import 100 users from Azure AD. This is the default page size for Azure AD Graph API responses from Microsoft. As part of implementing OIDC for Azure AD we fixed this defect by correctly implementing paging using Microsoft Graph APIs.
 
 - **Notify All**: also notified the currently logged in user if he/she was a member of the currently selected security group. This unwanted email has now been skipped and all members of the group except the current user are notified.
+
+<hr>
+
+## Version 2.10.12 - 14th April 2020
+
+### Defects resolved:
+
+- **Large File Upload**: Resolved an issue where each upload chuck displayed as a new version of the file.
