@@ -135,5 +135,5 @@ _Maintenance release (For non-production use only)_
 
 - **Cancel file upload**: Users can now cancel individual (or all) file uploads. SureDrop deletes all cancelled files in the background.
 
-- **Browser performance**: We noticed that multiple large file uploads had an impact on browser memory. We have reduced this impact significantly.
+- **Browser performance**: We noticed that multiple large file uploads were consuming too much memory in the browser and making it slower. We have reduced this memory consumption impact significantly.
 
