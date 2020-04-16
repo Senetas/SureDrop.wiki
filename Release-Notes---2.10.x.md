@@ -49,7 +49,7 @@
 
 - **Manually import users in bulk**: Users can now be manually imported to SureDrop via a delimited comma-separated text (CSV) file. Manually importing user records enables you to add numerous users in a single operation. Please refer to our [Wiki page](https://github.com/Senetas/SureDrop/wiki/Manually-Import-Users) to understand the necessity for implementing this feature.
 
-### Defects resolved:
+### Defects resolved
 
 - **Importing users from Azure AD**: We discovered that SureDrop could only import 100 users from Azure AD. This issue was due to the way SureDrop was interacting with Azure AD. It didn't support pagination. 
 
@@ -59,7 +59,7 @@
 
 ## Version 2.10.8 - 24th Mar 2020
 
-### Defect resolved:
+### Defect resolved
 
 - **Login using Azure AD**: We discovered a pesky issue during logging in using Azure AD in our internal testing and resolved it. 
 
@@ -89,7 +89,7 @@ _Maintenance release (For non-production use only)_
 - **Use OIDC for Azure AD**: This is a technical feature and has no impact (or even noticeable enhancement) for end users. For many months now Microsoft has been **`strongly recommending`** to migrate applications from Azure AD Graph API to Microsoft Graph API. If you're feeling pedantic, please checkout [this](https://developer.microsoft.com/office/blogs/microsoft-graph-or-azure-ad-graph/) blog for a more detailed explanation on why this migration is essential. OpenID Connect (OIDC) is an authentication protocol built on OAuth 2.0 that you can use to securely sign in a user to a web application. The protocol specs are given [here](https://openid.net/specs/openid-connect-core-1_0.html) and the sequence diagram for the sign-in is shown below:
 ![OIDC Sign On](https://docs.microsoft.com/en-us/azure/active-directory/develop/media/v2-protocols-oidc/convergence-scenarios-webapp.svg)
 
-### Defects resolved:
+### Defects resolved
 
 - **Large file uploads**: We have now implemented an intelligent ratcheting throttling system for large file uploads. Files now appear as `processing` as soon as they're uploaded until all the backend jobs like compressing and encrypting are completed. This solves many errors we found with uploading large files.
 
@@ -121,6 +121,19 @@ _Maintenance release (For non-production use only)_
 
 - **Large File Upload**: Large files now show a progress bar showing the status of the background processing applied to each upload.
 
-### Defects resolved:
+### Defects resolved
 
 - **Large File Upload**: Resolved an issue where each upload chunk displayed as a new version of the file.
+
+<hr>
+
+## Version 2.10.13 - 16th April 2020
+
+### Defects resolved
+
+- **Synchronise STA Users**: SureDrop sync agent was considering some mandatory user attributes for STA and didn't have aggressive logging. We have changed this to make the user download more fault tolerant (defensive) and verbose (logging)
+
+- **Cancel file upload**: Users can now cancel individual (or all) file uploads. SureDrop deletes all cancelled files in the background.
+
+- **Browser performance**: We noticed that multiple large file uploads had an impact on browser memory. We have reduced this impact significantly.
+
