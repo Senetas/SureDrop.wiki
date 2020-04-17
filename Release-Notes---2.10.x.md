@@ -137,3 +137,14 @@ _Maintenance release (For non-production use only)_
 
 - **Browser performance**: We noticed that multiple large file uploads were consuming too much memory in the browser and making it slower. We have reduced this memory consumption impact significantly.
 
+<hr>
+
+## Version 2.10.14 - 17th April 2020
+
+### Defects resolved
+
+- **Office 365**: Due to the upload performance changes done in previous point releases, some of the Office 365 functionalities such as creating new files were not working.
+
+- **Manual username**: Administrators were unable to enter manual usernames during adding new users. This has been fixed in the GUI.
+
+
