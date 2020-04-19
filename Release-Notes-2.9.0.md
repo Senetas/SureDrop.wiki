@@ -51,7 +51,7 @@ You can watch the SureDrop [overview](https://youtu.be/i6vp6LtNVDc) video in cas
 ### Versioning
 
 Document versioning refers to the use and management of multiple versions of a document. This is more generally known as file versioning or file version management, for general file types. The idea behind document versioning is that SureDrop should be able to handle multiple versions of a single file and provide access to users. It is now possible to recover previous versions of a file and see the version history. This feature is accessible by clicking on the “Info” button on a document. 
-![Document-versioning](https://user-images.githubusercontent.com/44823602/74502525-ec0d8900-4f41-11ea-8a23-62dd8ce283fa.gif)
+![Document-versioning](https://user-images.githubusercontent.com/44823602/79701698-7aa3db00-82e2-11ea-9c32-10027b4776e1.gif)
 
 ### Collaboration
 
