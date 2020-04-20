@@ -147,4 +147,10 @@ _Maintenance release (For non-production use only)_
 
 - **Manual username**: Administrators were unable to enter manual usernames during adding new users. This has been fixed in the GUI.
 
+<hr>
 
+## Version 2.10.15 - 18th April 2020
+
+### Defect resolved
+
+- **STA Auto login**: Added support for STA users to login automatically to SureDrop by appending `username=<sta-user-name>&login=auto` to the service login URL of the STA OIDC application
