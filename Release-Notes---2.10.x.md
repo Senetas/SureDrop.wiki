@@ -153,4 +153,4 @@ _Maintenance release (For non-production use only)_
 
 ### Defect resolved
 
-- **STA Auto login**: Added support for STA users to login automatically to SureDrop by appending `username=<sta-user-name>&login=auto` to the service login URL of the STA OIDC application.
+- **STA Auto login**: Added support for STA users to login automatically to SureDrop by appending `username=<sta-user-name>&login=auto` to the service login URL of the STA OIDC application. So, the complete URL should now look somthing like this: `https://<your-suredrop-home-url>/#viewLogin?company=<your-suredrop-company-name>&username=<you-sta-username>&login=auto`
