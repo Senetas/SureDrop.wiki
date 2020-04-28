@@ -21,6 +21,12 @@
 
 <hr>
 
+## Version 2.10.4 - 5th Mar 2020
+
+_Maintenance release (For non-production use only)_
+
+<hr>
+
 ## Version 2.10.5 - 5th Mar 2020
 
 ### Defect resolved
