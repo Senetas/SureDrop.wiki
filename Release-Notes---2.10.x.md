@@ -168,7 +168,6 @@ _Maintenance release (For non-production use only)_
 ### Enhancement implemented
 
 - **Internationalisation**: SureDrop is now available in thirteen new languages using UTF-8 for international characters. The languages supported are _Arabic, Chinese (simplified and traditional), French, German, Indonesian, Hebrew, Japanese, Korean, Malay, Polish, Spanish and Thai_.
-
 This localisation feature has been enabled for our SaaS environments and needs a minor DB configuration for on-prem customers. Please reach out to your SureDrop administrator if you have SureDrop installed on your own premises and would like to enable this functionality.
 
 ### Defects resolved
