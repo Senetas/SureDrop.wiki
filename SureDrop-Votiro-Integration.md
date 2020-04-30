@@ -28,8 +28,8 @@ If sanitization succeeds then after refreshing the document list the document wi
 
 If however, the sanitization fails (or the file gets blocked) then the file will be displayed in grey colour with a strikeout on the filename and hovering your mouse on the row will display a tooltip indicating that the file is not available for download. The user can either 
 - download the sanitization report 
-- delete/purge the document (depending on his role permissions)
-- re-upload the same file after checking his scan policy with his administrator
+- delete/purge the document (depending on this role permissions)
+- re-upload the same file after checking the scan policy with the administrator
 
 ![image](https://user-images.githubusercontent.com/44823602/79977614-e6a06200-84e1-11ea-89e0-9212f3b1e8c6.png)
 
