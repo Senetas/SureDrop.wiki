@@ -160,3 +160,25 @@ _Maintenance release (For non-production use only)_
 ### Defect resolved
 
 - **STA Auto login**: Added support for STA users to login automatically to SureDrop by appending `username=<sta-user-name>&login=auto` to the service login URL of the STA OIDC application. So, the complete URL should now look somthing like this: `https://<your-suredrop-home-url>/#viewLogin?company=<your-suredrop-company-name>&username=<you-sta-username>&login=auto`
+
+<hr>
+
+## Version 2.10.16 - 30th April 2020
+
+### Enhancement implemented
+
+- **Internationalisation**: SureDrop is now available in thirteen new languages using UTF-8 for international characters. The languages supported are _Arabic, Chinese (simplified and traditional), French, German, Indonesian, Hebrew, Japanese, Korean, Malay, Polish, Spanish and Thai_.
+
+This localisation feature has been enabled for our SaaS environments and needs a minor DB configuration for on-prem customers. Please reach out to your SureDrop administrator if you have SureDrop installed on your own premises and would like to enable this functionality.
+
+### Defects resolved
+
+- **Version during multi-select**: When multiple files are selected SureDrop disables the `V` button to restrict users from trying to get to the version information. 
+
+- **Compressing files and folders**: Due to the asynchronous nature of file uploads SureDrop was sending out emails about zip files too soon, when the file wasn't ready yet.
+
+- **Progress bars**: For large file uploads the progress bars in the file table and the upload queue were not in sync. 
+
+- **Session token**: SureDrop session token wasn't counting down / timing out during bulk file uploads.
+
+ - **Remember me**: There were some minor problems with the way SureDrop handles cookies when the `Remember Me` option was not selected.
