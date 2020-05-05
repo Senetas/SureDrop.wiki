@@ -32,7 +32,7 @@ d) The Version of SureDrop to Install
 
 3. Install docker using an `admin powershell` with the following commands:
 	```  
-        PS> [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
+    PS> [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
 	PS> Install-Module DockerMsftProvider -Force
 	PS> Install-Package Docker -ProviderName DockerMsftProvider -Force
 	```
