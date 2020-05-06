@@ -30,8 +30,9 @@ Once signed in, Office for the web will verify that the user has a valid Office 
 
 Office 365 uses Azure Active Directory (Azure AD) to manage user identities behind the scenes. Your Office 365 subscription includes a free subscription to Azure AD so that you can integrate Office 365 with Azure AD if you want to sync passwords or set up single sign-on with your on-premises environment. You can also buy advanced features to better manage your accounts. 
 
-If as a SureDrop administrator you have setup Azure AD as your identity provider then you can associate your Office 365 license in your Azure AD ...
+If as a SureDrop administrator you have setup [Azure AD as your identity provider](https://github.com/Senetas/SureDrop/wiki/Identity-Providers#azure-ad-integration) then you can [associate your Office 365 license in your Azure AD portal](https://docs.microsoft.com/en-us/azure/active-directory/fundamentals/license-users-groups). 
 
+![Azure AD Licenses](https://docs.microsoft.com/en-us/azure/active-directory/fundamentals/media/license-users-groups/license-details-blade.png)
 
 ## Known Issues
 
