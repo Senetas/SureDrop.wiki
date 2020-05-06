@@ -1,6 +1,7 @@
 ## Contents
 
 - [Introduction](#introduction)
+- [Business User](#business-user)
 - [Single Sign On](#single-sign-on)
 - [Known Issues](#known-issues)
 
@@ -12,7 +13,10 @@ We've partnered with Microsoft to enable SureDrop to be integrated with the user
 
 ![image](https://user-images.githubusercontent.com/44823602/69849614-54e54d80-12d1-11ea-9b20-88e26a2ea733.png)
 
+## Business User
+
 When Office for the web is loaded for SureDrop users, it will check that the user is signed in with an Office 365 business account. If the user is not signed in, they’ll be prompted to sign in
+
 ![image](https://wopi.readthedocs.io/en/latest/_images/business_user_flow_start.png)
 
 Once signed in, Office for the web will verify that the user has a valid Office 365 subscription. After this is verified, Office for the web will automatically redirect the user back to SureDrop and the user can edit documents. If the user has a valid Office 365 account but their subscription does not include Office for the web, the user will see a message that their subscription is insufficient.
