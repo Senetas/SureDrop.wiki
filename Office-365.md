@@ -7,7 +7,7 @@
 
 ## Introduction
 
-We've partnered with Microsoft to enable SureDrop to be integrated with the user's Office 365 account. Users can create and edit Word, Excel and Powerpoint files in O365 from SureDrop. Users can also collaborate in real time using either of these file types. Office for the web supports multiple users editing a document at the same time. Co-authoring in Office for the web includes real-time content updates between all users editing the document, as well as present information and real-time cursor tracking for each user.
+We have partnered with Microsoft to enable SureDrop to be integrated with the user's Office 365 account. Users can create and edit Word, Excel and Powerpoint files in O365 from SureDrop. Users can also collaborate in real time using either of these file types. Office for the web supports multiple users editing a document at the same time. Co-authoring in Office for the web includes real-time content updates between all users editing the document, as well as present information and real-time cursor tracking for each user.
 
 ![image](https://user-images.githubusercontent.com/44823602/69848680-d8ea0600-12ce-11ea-8061-34d07c57d2cf.png)
 
