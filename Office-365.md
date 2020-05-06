@@ -3,6 +3,7 @@
 - [Introduction](#introduction)
 - [Business User](#business-user)
 - [Single Sign On](#single-sign-on)
+- [Deployment](#deployment)
 - [Known Issues](#known-issues)
 
 ## Introduction
@@ -23,7 +24,7 @@ Once signed in, Office for the web will verify that the user has a valid Office 
 
 ![image](https://wopi.readthedocs.io/en/latest/_images/business_user_flow_unlicensed.png)
 
-> **Please note that SureDrop users will need a valid Office 365 license to use this integration. SureDrop license **does not include** Office 365 licenses by default. This feature has been enabled for SureDrop's SaaS deployment instance at the moment. Enabling Office 365 integration for on-prem installations will require at least 2-3 weeks since Microsoft needs to whitelist the URLs from which users will connect to Office 365 servers.**
+> **Please note that SureDrop users will need a valid Office 365 license to use this integration. SureDrop license does not include Office 365 licenses by default.**
 
 
 ## Single Sign On
@@ -33,6 +34,11 @@ Office 365 uses Azure Active Directory (Azure AD) to manage user identities behi
 If as a SureDrop administrator you have setup [Azure AD as your identity provider](https://github.com/Senetas/SureDrop/wiki/Identity-Providers#azure-ad-integration) then you can [associate your Office 365 license in your Azure AD portal](https://docs.microsoft.com/en-us/azure/active-directory/fundamentals/license-users-groups). 
 
 ![Azure AD Licenses](https://docs.microsoft.com/en-us/azure/active-directory/fundamentals/media/license-users-groups/license-details-blade.png)
+
+## Deployment
+
+This feature has been enabled for SureDrop's [SaaS](https://portal.sdrop.com) deployment instances at the moment. Enabling Office 365 integration for on-prem installations will require **at least 2-3 weeks** because Microsoft needs to whitelist the URLs from which users will connect to Office 365 servers.
+
 
 ## Known Issues
 
