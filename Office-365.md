@@ -37,7 +37,7 @@ If as a SureDrop administrator you have setup [Azure AD as your identity provide
 
 ## Deployment
 
-This feature has been enabled for SureDrop's [SaaS](https://portal.sdrop.com) deployment instances at the moment. Enabling Office 365 integration for on-prem installations will require **at least 2-3 weeks** because Microsoft needs to whitelist the URLs from which users will connect to Office 365 servers.
+This feature has been enabled for SureDrop's [SaaS](https://portal.sdrop.com/#/viewLogin) deployment instances at the moment. Enabling Office 365 integration for on-prem installations will require **at least 2-3 weeks** because Microsoft needs to whitelist the URLs from which users will connect to Office 365 servers.
 
 
 ## Known Issues
