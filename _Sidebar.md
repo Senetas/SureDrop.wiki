@@ -17,6 +17,7 @@
 * [Configuring KeySecure](https://github.com/Senetas/SureDrop/wiki/Configuring-KeySecure-as-a-Key-Server-in-SureDrop)
 * [Votiro Integration](https://github.com/Senetas/SureDrop/wiki/SureDrop-Votiro-Integration)
 * [Identity Providers (SSO)](https://github.com/Senetas/SureDrop/wiki/Identity-Providers)
+* [Office 365](https://github.com/Senetas/SureDrop/wiki/Office-365)
 
 ## Releases
 
