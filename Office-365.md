@@ -16,7 +16,7 @@ We have partnered with Microsoft to enable SureDrop to be integrated with the us
 
 ## Business User
 
-When Office for the web is loaded for SureDrop users, it will check that the user is signed in with an Office 365 business account. If the user is not signed in, they’ll be prompted to sign in
+When Office for the web is loaded for SureDrop users, it will check that the user is signed in with an Office 365 business account, for example a [Microsoft 365 Business Basic License](https://www.microsoft.com/en-au/microsoft-365/business/microsoft-365-business-basic?activetab=pivot%3aoverviewtab). If the user is not signed in, they’ll be prompted to sign in
 
 ![image](https://wopi.readthedocs.io/en/latest/_images/business_user_flow_start.png)
 
