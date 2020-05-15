@@ -4,14 +4,6 @@ The Senetas Key Orchestrator (SKC) is a stand alone key orchestration solution d
 
 While SKC is designed to support SureDrop, it can also be used as a stand alone solution for encryption/decryption of arbitrarily large data using a standardized and modern REST API by abstracting and standardizing multiple back end Key Management Solutions.
 
-Current SKC supports the following back ends:
-1. Amazon KMS
-2. Senetas Key Vault (with support of IDQ Quantis Quantum Random Number Generator) 
-3. Thales SafeNet Luna HSM (Windows version only)
-4. Thales KeySecure (Classic)
-5. SKC can also support itself as a backend KMS as well.
-
-
 Senetas Key Orchestrator (SKC) should be used in the following situations:
 
 1. When Suredrop needs to connect to multiple KMS's with failover and redundancy
@@ -42,7 +34,18 @@ The MacOS version does not support Luna HSM.
 
 # Overview
 
-The Senetas Key Orchestrator operates as follows:
+The Senetas Key Orchestrator operates as follows:  
+
+## Providers  
+
+Currently SKC supports the following providers:  
+
+1. Amazon KMS
+2. Senetas Key Vault (with support of IDQ Quantis Quantum Random Number Generator) 
+3. Thales SafeNet Luna HSM
+4. Thales KeySecure (Classic)
+5. SKC also support itself as a provider.
+
 
 ## Key Encryption Keys (KEK)  
 Back end `Providers` are configured in SKC as Key Encryption Key (KEK) providers.
