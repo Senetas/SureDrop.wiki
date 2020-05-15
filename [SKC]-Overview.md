@@ -75,9 +75,11 @@ The Data Encryption Key (DEK) is used to encrypt the actual data. The DEK is gen
 
   OR
 
-3. a DEK is reused from the random pool. The number of times a DEK can be used is configured globally for the SKC but can be overridden in each request.  While SKC can be configured to use a unique DEK for every request, this can substantially reduce performance. For high performance it is recommended that a new DEK should not be generated more than once a second.  
+3. A DEK is reused from the random pool. The number of times a DEK can be used is configured globally for the SKC but can be overridden in each request.  While SKC can be configured to use a unique DEK for every request, this can substantially reduce performance. For high performance it is recommended that a new DEK should not be generated more than once a second.  
 
-  eg. For an average of 1000/actions per second a 1000 DEK key reuse should be configured.
+```
+  eg. For an average of 1000/actions per second a limit of 1000 DEK key reuse should be configured.
+```  
 
 4. The plaintext DEK is sent to all of the providers in parallel threads requesting that it be encrypted.  
 
