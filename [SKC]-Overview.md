@@ -51,7 +51,7 @@ There may be multiple back end providers configured at any time.
 
 All providers are used for the `encrypt` action, but only one provider is required for the `decrypt` action.
 
-The role of the provider is to take a Data Encryption Key (DEK) and to encrypt/decrypt it on behalf of the SKC.
+The role of the provider is to take a Data Encryption Key (DEK) and to encrypt/decrypt it using the KEK.
 
 Providers are configured with a priority similar to mail servers. Providers will be tried in order of lowest network latency within the same priority group during a decrypt action. Once all providers have been exhausted within a priority group and a successful KEK solution has not been determined to decrypt the DEK, the next level of priority will be searched.
 
