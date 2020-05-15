@@ -52,18 +52,42 @@ You will need to remember the following pieces of information:
 
 First select `3. Manage` -> `3. Providers` -> `2. Add` -> `1. Add AWS KMS`  
 
-  
+![image](https://user-images.githubusercontent.com/457335/82018520-d2a6e500-96c8-11ea-9d34-1db0ee2ee5dc.png) 
 
+Add an ID for your provider. This must be unique to this provider.  
 
+![image](https://user-images.githubusercontent.com/457335/82018596-f5d19480-96c8-11ea-9b21-c6be589ac7f3.png)  
 
+Add a description.  
 
+![image](https://user-images.githubusercontent.com/457335/82018657-17328080-96c9-11ea-809b-e7ee37feff78.png)  
 
-  
+Select the region the key was created in. A list of regions and their names are: 
 
-
- 
-
-
- 
+```
+US East (Ohio) 	us-east-2
+US East (N. Virginia) 	us-east-1
+US West (N. California) 	us-west-1
+US West (Oregon) 	us-west-2
+Africa (Cape Town) 	af-south-1
+Asia Pacific (Hong Kong) 	ap-east-1
+Asia Pacific (Mumbai) 	ap-south-1
+Asia Pacific (Osaka-Local) 	ap-northeast-3
+Asia Pacific (Seoul) 	ap-northeast-2
+Asia Pacific (Singapore) 	ap-southeast-1
+Asia Pacific (Sydney) 	ap-southeast-2
+Asia Pacific (Tokyo) 	ap-northeast-1
+Canada (Central) 	ca-central-1
+China (Beijing) 	cn-north-1
+China (Ningxia) 	cn-northwest-1
+Europe (Frankfurt) 	eu-central-1
+Europe (Ireland) 	eu-west-1
+Europe (London) 	eu-west-2
+Europe (Milan) 	eu-south-1
+Europe (Paris) 	eu-west-3
+Europe (Stockholm) 	eu-north-1
+Middle East (Bahrain) 	me-south-1
+South America (São Paulo) 	sa-east-1
+```
 
 
