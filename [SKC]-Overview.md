@@ -72,7 +72,7 @@ The Data Encryption Key (DEK) is used to encrypt the actual data. The DEK is gen
 ```  
 
 
-## Encryption step through step by step
+## Encryption walk though step by step
 
 1. Plaintext data is received via the encrypt action REST API POST.  
    (Data may be binary, JSON or plaintext)  
