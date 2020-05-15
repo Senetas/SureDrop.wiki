@@ -17,7 +17,7 @@ Enter the admin password [minimum of 10 characters].
 
 ![image](https://user-images.githubusercontent.com/457335/82014290-a89cf500-96bf-11ea-8cf2-307afe21b52b.png)
 
-Enter the database key. (A default randomly generated key is provided for you) This provised the salt for any database encryption tasks.  
+Enter the database key. (A default randomly generated key is provided for you) This provides the salt for any database encryption tasks.  
 
 ![image](https://user-images.githubusercontent.com/457335/82014390-dd10b100-96bf-11ea-9f59-32494c9ac535.png)
 
