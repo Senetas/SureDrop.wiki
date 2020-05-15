@@ -97,6 +97,8 @@ Click on `Finish`.
 
 You should now see your newly created key. Copy the Key ID and save it for later.  
 
+### Configure SKC
+
 
 
 
