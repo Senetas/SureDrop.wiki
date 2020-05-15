@@ -1,6 +1,4 @@
-# Configuring an Amazon AWS KMS provider  
-
-## Configure an Identity and Access Management (IAM) User  
+# Configure an Identity and Access Management (IAM) User  
 
 ![image](https://user-images.githubusercontent.com/457335/82016230-ea2f9f00-96c3-11ea-80d1-7c88fc2993c9.png)  
 
@@ -26,7 +24,7 @@ Ignore the warning regarding no user permissions and click on `Create user`.
 
 Make sure you download your security credentials at this step!.  
 
-## Configure a Key Management Service (KSM) key  
+# Configure a Key Management Service (KSM) key  
 
 ![image](https://user-images.githubusercontent.com/457335/82015491-34178580-96c2-11ea-887c-71626790f3e8.png)  
 
