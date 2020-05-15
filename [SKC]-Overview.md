@@ -169,6 +169,60 @@ public byte[] EncryptWithKey(byte[] messageToEncrypt, byte[] key, byte[] nonSecr
 
 5. If a provider is able to return the decrypted DEK, then no more providers are queried. 
 
-6. The decrypted DEK is then used to decrypt the data ciphertext.
+6. The decrypted DEK is then used to decrypt the data ciphertext uding the following function:
+
+```csharp
+public byte[] DecryptWithKey(byte[] encryptedMessage, byte[] key, byte[] nonSecretPayload = null)
+        {
+            int nonSecretPayloadLength = nonSecretPayload.Length;
+
+            //User Error Checks
+            if (key == null || key.Length != KEY_BIT_SIZE / 8)
+            {
+                throw new ArgumentException(String.Format("Key needs to be {0} bit!", KEY_BIT_SIZE), "key");
+            }
+
+            if (encryptedMessage == null || encryptedMessage.Length == 0)
+            {
+                throw new ArgumentException("Encrypted Message Required!", "encryptedMessage");
+            }
+
+            using (var cipherStream = new MemoryStream(encryptedMessage))
+            using (var cipherReader = new BinaryReader(cipherStream))
+            {
+                //Grab Payload
+                var nonSecretPayloadMsg = cipherReader.ReadBytes(nonSecretPayloadLength);
+
+                if (nonSecretPayload.FromBytes() != nonSecretPayloadMsg.FromBytes())
+                {
+                    throw new Exception("Non Secret Payload Does not Match!");
+                }
+
+                //Grab Nonce
+                var nonce = cipherReader.ReadBytes(NONCE_BIT_SIZE / 8);
+
+                var cipher = new GcmBlockCipher(new AesFastEngine());
+                var parameters = new AeadParameters(new KeyParameter(key), MAC_BIT_SIZE, nonce, nonSecretPayload);
+                cipher.Init(false, parameters);
+
+                //Decrypt Cipher Text
+                var cipherText = cipherReader.ReadBytes(encryptedMessage.Length - nonSecretPayloadLength - nonce.Length);
+                var plainText = new byte[cipher.GetOutputSize(cipherText.Length)];
+
+                try
+                {
+                    var len = cipher.ProcessBytes(cipherText, 0, cipherText.Length, plainText, 0);
+                    cipher.DoFinal(plainText, len);
+                }
+                catch (InvalidCipherTextException)
+                {
+                    //Return null if it doesn't authenticate
+                    return null;
+                }
+
+                return plainText;
+            }
+        }
+```
 
 
