@@ -87,9 +87,10 @@ The Data Encryption Key (DEK) is used to encrypt the actual data. The DEK is gen
 
 6. The compressed Plaintext is encrypted using BouncyCastle with the following parameters:  
 
-  plaintext DEK (key)
-  the Username (nonSecretPayload)  
- 
+```
+  The plaintext DEK (key) and the Username (nonSecretPayload)  
+``` 
+
 ```csharp
 public byte[] EncryptWithKey(byte[] messageToEncrypt, byte[] key, byte[] nonSecretPayload = null)
         {
