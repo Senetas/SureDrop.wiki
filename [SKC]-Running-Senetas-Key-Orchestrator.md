@@ -1,6 +1,7 @@
 # Initialize  
 
 To run the Senetas Key Orchestrator (SKC) change directory to the location where it was downloaded and unzipped and run:  
+*(In these examples we will show the windows version, however SKC also runs under Unix and MacOS)*  
 
 ```
 skc.exe
