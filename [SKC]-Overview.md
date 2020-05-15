@@ -83,7 +83,7 @@ The Data Encryption Key (DEK) is used to encrypt the actual data. The DEK is gen
 
 4. A copy of the plaintext DEK is sent to all of the providers in parallel threads requesting that it be encrypted with each individual KEK.  
 
-5.  Multiple copies of the encrypted DEK are returned. Each copy of the DEK is named with the provider `id` and stamped with the timestamp of when it was encrypted and a TTL DEK expiry.
+5.  Multiple copies of the encrypted DEK are returned. Each copy of the DEK is named with the provider `id` and stamped with the timestamp of when it was encrypted and a TTL DEK expiry, it is then converted to base64.
 
 6. The compressed Plaintext is encrypted using BouncyCastle with the following parameters:  
 
