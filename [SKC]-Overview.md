@@ -133,11 +133,19 @@ public byte[] EncryptWithKey(byte[] messageToEncrypt, byte[] key, byte[] nonSecr
         }
 ```
 
-7. The result is converted to base64.
+7. The result is also converted to base64.
 
 8. The multiple copies of the encrypted DEK and the ciphertext are combined into a JSON structure with the following format:
 
 ```
+{
+    "keys": 
+    [
+        "AAAAAAA==",
+        "BBBBBBB=="
+    ],
+    "data": "DDDDDDD=="
+}
 ```
  
 9. This is base64 encoded and returned. 
