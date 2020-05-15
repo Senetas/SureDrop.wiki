@@ -93,7 +93,7 @@ Select the previously created user and click `Next`.
 
 Click on `Finish`.
 
-![image](https://user-images.githubusercontent.com/457335/82017281-249a3b80-96c6-11ea-95ce-ecb2ff5fea32.png)  
+![image](https://user-images.githubusercontent.com/457335/82017371-57443400-96c6-11ea-8ee3-344f46233b20.png)  
 
 You should now see your newly created key. Copy the Key ID and save it for later.  
 
