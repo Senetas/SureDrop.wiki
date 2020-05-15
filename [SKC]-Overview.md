@@ -68,7 +68,7 @@ The Data Encryption Key (DEK) is used to encrypt the actual data. The DEK is gen
 
 ```
   eg. For an average of 1000/actions per second a limit of 
-     1000 DEK key reuse should be configured.
+      1000 DEK key reuse should be configured.
 ```  
 
 
