@@ -90,7 +90,30 @@ Middle East (Bahrain)             me-south-1
 South America (São Paulo)         sa-east-1
 ```  
 
-  
+
+![image](https://user-images.githubusercontent.com/457335/82019265-41387280-96ca-11ea-9770-4aa3051a8a9e.png) 
+
+Enter the AWS Account Key  
+
+![image](https://user-images.githubusercontent.com/457335/82019328-61683180-96ca-11ea-8767-7713c231e6bc.png)  
+
+Enter the AWS Account secret  
+
+![image](https://user-images.githubusercontent.com/457335/82019501-b015cb80-96ca-11ea-993b-b17b8b9a898e.png)  
+
+Enter the priority of this provider.
+
+![image](https://user-images.githubusercontent.com/457335/82019634-efdcb300-96ca-11ea-9161-6af95ac09881.png)  
+
+Enter the default KMS Key ID.  This is the key that is used by default for all encrypt requests to this provider unless a specific key name is provided for the encrypt operation.  
+
+![image](https://user-images.githubusercontent.com/457335/82019915-67aadd80-96cb-11ea-9a07-f99cd5522d37.png)  
+
+Multiple key alias mappings can be done to map a key alias to a key ID, however, only one is required.  
+
+
+
+
 
 
 
