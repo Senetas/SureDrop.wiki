@@ -31,11 +31,41 @@ On windows this will create the encrypted database in the `C:\ProgramData\Seneta
 
 # Configuration  
 
-When SKC is running interactively it does not require that the service is running to add/edit/delete keys, providers or users. SKC accesses the encrypted database directly. If SKC is also running as a service then the intercative instace will ensure that the cache has been flushed on the service each time an add/edit/delete is performed on the database to ensure consistency.  
+When SKC is running interactively it does not require that the service is running to add/edit/delete keys, providers or users. SKC accesses the encrypted database directly. If SKC is also running as a service then the interactive instance will ensure that the cache has been flushed on the service each time an add/edit/delete is performed on the database to ensure consistency.  
 
 Before we can use SKC we need to configure at least one Key Management Solution (KMS) provider at a minimum.  A provider provides a Key Encryption Key (KEK) to ensure that the Data Encryption Key (DEK) is encrypted appropriately.  
 
 As an example we will show how to configure an Amazon KMS provider.  
+
+## Configuring an Amazon AWS KMS provider  
+
+![image](https://user-images.githubusercontent.com/457335/82015491-34178580-96c2-11ea-887c-71626790f3e8.png)  
+
+Log into the AWS console and select the Key Management Service (KMS)  
+(In this image I already have a key created called `Dev`)  
+
+![image](https://user-images.githubusercontent.com/457335/82015668-a9835600-96c2-11ea-81d4-d70759dcc890.png)  
+
+Create a new key and select the options shown above, then click next.  
+
+![image](https://user-images.githubusercontent.com/457335/82015736-d6d00400-96c2-11ea-9263-731437097a13.png)  
+
+Enter a name for the key and a description, then click next.  
+
+![image](https://user-images.githubusercontent.com/457335/82015853-126ace00-96c3-11ea-833f-b40a84c111f3.png)  
+
+Do not select any users here unless you would like separate administrators to be able to delete this key, click on next.  
+
+![image](https://user-images.githubusercontent.com/457335/82015989-5a89f080-96c3-11ea-9f25-d759616c706b.png)  
+
+Unless you already have an IAM account set up to access this key, click on the `Add another AWS account` button to add a user account.  
+
+
+
+  
+
+
+ 
 
 
  
