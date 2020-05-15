@@ -84,9 +84,11 @@ Enter a name for the key and a description, then click next.
 
 Do not select any users here unless you would like separate administrators to be able to delete this key, click on next.  
 
-![image](https://user-images.githubusercontent.com/457335/82015989-5a89f080-96c3-11ea-9f25-d759616c706b.png)  
+![image](https://user-images.githubusercontent.com/457335/82017023-8b6b2500-96c5-11ea-944d-ec47a2000a6d.png)  
 
-Unless you already have an IAM account set up to access this key, click on the `Add another AWS account` button to add a user account.  
+Select the previously created user and click `Next`.  
+
+
 
 
 
