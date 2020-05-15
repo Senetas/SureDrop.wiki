@@ -30,15 +30,15 @@ SKC is written in dotnetcore version 3.1 and supports the following platforms:
 
 Each platform has differences as follows:
 
-1. Windows
-a. Windows version supports SKC running as a windows service.
-b. Windows version supports the Windows Event Log
+1. Windows  
+Windows version supports SKC running as a windows service.  
+Windows version supports the Windows Event Log.  
 
-2. Unix 
-a. Unix version does not support Luna HSM.
+2. Unix  
+The Unix version does not support Luna HSM.  
 
 3. MacOS
-a. The MacOS version does not support Luna HSM.
+The MacOS version does not support Luna HSM.
 
 # Overview
 
