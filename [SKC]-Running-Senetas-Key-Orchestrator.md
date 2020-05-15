@@ -48,7 +48,12 @@ You will need to remember the following pieces of information:
 3. The AWS Secret
 4. The Key ID 
 
- 
+![image](https://user-images.githubusercontent.com/457335/82018257-4399cd00-96c8-11ea-9d9c-8204ec292f21.png)  
+
+First select `3. Manage` -> `3. Providers` -> `2. Add` -> `1. Add AWS KMS`  
+
+  
+
 
 
 
