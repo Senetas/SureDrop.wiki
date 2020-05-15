@@ -23,7 +23,7 @@ Senetas Key Orchestrator (SKC) should be used in the following situations:
 
 # OS Support
 
-SKC is written in dotnetcore version 3.2 and supports the following platforms:
+SKC is written in dotnetcore version 3.1 and supports the following platforms:
 1. Windows
 2. MacOS
 3. Unix
@@ -39,5 +39,19 @@ a. Unix version does not support Luna HSM.
 
 3. MacOS
 a. The MacOS version does not support Luna HSM.
+
+# Overview
+
+The Senetas Key Orchestrator operates as follows:
+
+Back end `Providers` are configured in SKC as Master Encryption Key (MEK) providers.
+
+There may be multiple back end providers configured at any time.
+
+All providers are used for the `encrypt` action, but only one provider is required for the `decrypt` action.
+
+The role of the provider is to take a Data Encryption Key (DEK) and to encrypt/decrypt it on behalf of the SKC.
+
+Providers are configured with a priority similar to mail servers. Providers will be tried in order of lowest network latency within the same priority group during a decrypt action. Once all providers have been exhausted within a priority group and a successful MEK solution has not been determined to decrypt the DEK, the next level of priority will be searched.
 
 
