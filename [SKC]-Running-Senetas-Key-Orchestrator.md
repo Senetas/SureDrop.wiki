@@ -130,7 +130,7 @@ Now that SKC has been configured you will need to run SKC as a service.
 Under MacOS skc will need to be added as a daemon or added to the crontab as:
 
 ```
-@reboot /usr/local/share/dotnet/dotnet /usr/local/bin/skc/skc.dll -s public -d /usr/local/bin/skc  
+@reboot /usr/local/bin/skc/skc -s public -d /usr/local/bin/skc  
 ```
 
 ## Unix
@@ -138,7 +138,7 @@ Under MacOS skc will need to be added as a daemon or added to the crontab as:
 Under Unix skc will need to be added as a daemon or added to the crontab as:
 
 ```
-@reboot /usr/local/share/dotnet/dotnet /usr/local/bin/skc/skc.dll -s public -d /usr/local/bin/skc  
+@reboot /usr/local/bin/skc/skc -s public -d /usr/local/bin/skc  
 ```
 
 ## Windows
