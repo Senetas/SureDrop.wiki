@@ -88,6 +88,10 @@ Europe (Paris)                    eu-west-3
 Europe (Stockholm)                eu-north-1
 Middle East (Bahrain)             me-south-1
 South America (São Paulo)         sa-east-1
-```
+```  
+
+  
+
+
 
 
