@@ -169,7 +169,10 @@ public byte[] EncryptWithKey(byte[] messageToEncrypt, byte[] key, byte[] nonSecr
 
 5. If a provider is able to return the decrypted DEK, then no more providers are queried. 
 
-6. The decrypted DEK is then used to decrypt the data ciphertext uding the following function:
+6. The decrypted DEK is then used to decrypt the data ciphertext using the following function:
+```
+  The plaintext DEK (key) and the Username (nonSecretPayload)  
+``` 
 
 ```csharp
 public byte[] DecryptWithKey(byte[] encryptedMessage, byte[] key, byte[] nonSecretPayload = null)
@@ -225,4 +228,5 @@ public byte[] DecryptWithKey(byte[] encryptedMessage, byte[] key, byte[] nonSecr
         }
 ```
 
+7. The resulting plaintext is then decompressed using GZip and returned.  
 
