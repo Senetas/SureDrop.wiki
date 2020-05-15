@@ -111,6 +111,52 @@ Enter the default KMS Key ID.  This is the key that is used by default for all e
 
 Multiple key alias mappings can be done to map a key alias to a key ID, however, only one is required.  
 
+![image](https://user-images.githubusercontent.com/457335/82020031-ab9de280-96cb-11ea-960a-3ce18585efef.png)  
+
+Optional arbitary `Tags` may be entered as extra metadata at this point.  
+
+![image](https://user-images.githubusercontent.com/457335/82020240-13542d80-96cc-11ea-8f01-663362f4e842.png)  
+
+If all of these details are correct select `1. True`.  
+
+SKC is now configured with the minimum of 1 provider!  
+ 
+# Running
+
+Now that SKC has been configured you will need to run SKC as a service.
+
+## MacOS
+
+Under MacOS skc will need to be added as a daemon or added to the crontab as:
+
+```
+@reboot /usr/local/share/dotnet/dotnet /usr/local/bin/skc/skc.dll -s public -d /usr/local/bin/skc  
+```
+
+## Unix
+
+Under Unix skc will need to be added as a daemon or added to the crontab as:
+
+```
+@reboot /usr/local/share/dotnet/dotnet /usr/local/bin/skc/skc.dll -s public -d /usr/local/bin/skc  
+```
+
+## Windows
+
+Under windows we have automatically added the capability to run skc as a service.
+
+To install the service:
+
+```
+skc install -s public
+```
+
+To start the service:
+
+```
+skc start
+```
+
 
 
 
