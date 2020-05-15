@@ -74,11 +74,11 @@ Log into the AWS console and select the Key Management Service (KMS)
 
 ![image](https://user-images.githubusercontent.com/457335/82015668-a9835600-96c2-11ea-81d4-d70759dcc890.png)  
 
-Create a new key and select the options shown above, then click next.  
+Create a new key and select the options shown above, then click `Next`.  
 
 ![image](https://user-images.githubusercontent.com/457335/82015736-d6d00400-96c2-11ea-9263-731437097a13.png)  
 
-Enter a name for the key and a description, then click next.  
+Enter a name for the key and a description, then click `Next`.  
 
 ![image](https://user-images.githubusercontent.com/457335/82015853-126ace00-96c3-11ea-833f-b40a84c111f3.png)  
 
@@ -88,6 +88,14 @@ Do not select any users here unless you would like separate administrators to be
 
 Select the previously created user and click `Next`.  
 
+
+![image](https://user-images.githubusercontent.com/457335/82017188-eac93500-96c5-11ea-9ce6-6c120ddda093.png)  
+
+Click on `Finish`.
+
+![image](https://user-images.githubusercontent.com/457335/82017281-249a3b80-96c6-11ea-95ce-ecb2ff5fea32.png)  
+
+You should now see your newly created key. Copy the Key ID and save it for later.  
 
 
 
