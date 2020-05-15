@@ -1,6 +1,6 @@
 # Introduction
 
-The Senetas Key Orchestrator (SKC) is a stand alone key orchestration solution designed to support SureDrop in multiple Key Management Solutions (KMS).
+The Senetas Key Orchestrator (SKC) is a stand alone, stateless key orchestration solution designed to support SureDrop in multiple Key Management Solutions (KMS).
 
 While SKC is designed to support SureDrop, it can also be used as a stand alone solution for encryption/decryption of arbitrarily large data using a standardized and modern REST API by abstracting and standardizing multiple back end Key Management Solutions.
 
@@ -9,9 +9,10 @@ Senetas Key Orchestrator (SKC) should be used in the following situations:
 1. When Suredrop needs to connect to multiple KMS's with failover and redundancy
 2. When Suredrop needs to connect to a KMS in a geographically different region
 3. Where there is high network latency between SureDrop and the KMS.
-4. Where KMS availablility may not be 100%
-5. Where KMS performamce is an issue
+4. Where KMS availability may not be 100%
+5. Where KMS performance is an issue
 6. Where SureDrop needs to connect to KMS's from different vendors at the same time.
+7. When a high performance, stateless encryption/decryption solution is required.
 
 # OS Support
 
@@ -84,11 +85,13 @@ The Data Encryption Key (DEK) is used to encrypt the actual data. The DEK is gen
 
 3. A DEK is generated.  
 
-4. A copy of the plaintext DEK is sent to all of the providers in parallel threads requesting that it be encrypted with each individual KEK.  
+4. The in memory cache is then checked to determine if a ciphertext version of the DEK exists for each provider. If a ciphertext version of the DEK already exists then the provider is not queried and the encrypted DEK is returned immediately.
 
-5.  Multiple copies of the encrypted DEK are returned. Each copy of the DEK is named with the provider `id` and stamped with the timestamp of when it was encrypted and a TTL DEK expiry, it is then converted to base64.
+5. If the encrypted DEK does not already exist in the cache,  copy of the plaintext DEK is sent to all of the providers in parallel threads requesting that it be encrypted with each individual KEK.  
 
-6. The compressed Plaintext is encrypted using BouncyCastle with the following parameters:  
+6.  Multiple copies of the encrypted DEK are returned. Each copy of the DEK is named with the provider `id` and stamped with the timestamp of when it was encrypted and a TTL DEK expiry, it is then converted to base64.
+
+7. The compressed Plaintext is encrypted using BouncyCastle with the following parameters:  
 
 ```
   The plaintext DEK (key) and the Username (nonSecretPayload)  
@@ -136,9 +139,9 @@ public byte[] EncryptWithKey(byte[] messageToEncrypt, byte[] key, byte[] nonSecr
         }
 ```
 
-7. The result is also converted to base64.
+8. The result is also converted to base64.
 
-8. The multiple copies of the encrypted DEK and the ciphertext are combined into a JSON structure with the following format:
+9. The multiple copies of the encrypted DEK and the ciphertext are combined into a JSON structure with the following format:
 
 ```
 {
@@ -152,6 +155,20 @@ public byte[] EncryptWithKey(byte[] messageToEncrypt, byte[] key, byte[] nonSecr
 }
 ```
  
-9. This is base64 encoded and returned. 
+10. This is either returned as a bas64 blob or as a JSON string depending on the input parameters. 
+
+## Decryption walk though step by step
+
+1. The base64 encoded blob or JSON snippet that was returned from the encrypt action is fed back to the SKC decrypt action via a POST and the decrypted keys and data identified.
+
+2. The lookup memory cache of SKC is queried to determine if the plaintext DEK exists in the cache. If it is, no providers are queried and the plaintext DEK is returned from memory immediately.  
+ 
+3. If the plaintext DEK is not found in the cache, SKC then lists each of the back end KMS providers in order of priority as defined when the provider was created. If two providers have the same priority a small random jitter is introduced to ensure that each provider of the same priority is randomly selected each time.  
+
+4. Each provider is then sent it's matching (matched by id) encrypted DEK key in turn to be decrypted by the providers KEK if it exists in the list of encrypted keys, if the key does not exist it is skipped.  
+
+5. If a provider is able to return the decrypted DEK, then no more providers are queried. 
+
+6. The decrypted DEK is then used to decrypt the data ciphertext.
 
 
