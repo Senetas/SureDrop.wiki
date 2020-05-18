@@ -1,6 +1,6 @@
 Before using the Thales Luna HSM with Senetas Key Orchestrator, the Thales Luna SA client must be installed and configured.
 
-![image](https://user-images.githubusercontent.com/457335/82002400-08d06e80-96a1-11ea-99dd-6f22d1fcab85.png)  
+![image](https://user-images.githubusercontent.com/457335/82269989-afc14d00-99b6-11ea-8be8-3d11ffc5dca7.png)  
 Install the Safenet Luna SA client  
 
 
