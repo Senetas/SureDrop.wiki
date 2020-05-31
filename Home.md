@@ -1,5 +1,6 @@
-Welcome to the SureDrop wiki! Here you will find technical support related release notes, FAQs, etc. on SureDrop. Popular articles are pinned in the sidebar, otherwise please use the search (under Pages) to find what you are looking for. Details about the product can be found [here](https://www.sdrop.com) and you can watch the SureDrop [overview](https://youtu.be/3pwnRjww8Vg) video in case you're not familiar with the system.
-***
+## SureDrop [![Documentation Status](https://readthedocs.org/projects/suredrop/badge/?version=latest)](https://suredrop.readthedocs.io/en/latest/?badge=latest)
 
->Maintaining good quality documentation is a priority for SureDrop. If you find missing or inaccurate content, or if you'd like to extend the wiki with a topic or tutorial, or have questions please let us know via the issue tracker.
+**The SureDrop Wiki has been relocated. The latest technical documentation, FAQs, release notes, etc. can be found at <https://suredrop.readthedocs.io/>**
 
+
+> Maintaining good quality documentation is a priority for SureDrop. If you find missing or inaccurate content, or if you'd like to extend the wiki with a topic or tutorial, or have questions please let us know via the issue tracker.
