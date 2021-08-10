@@ -1,7 +1,4 @@
-### Get information on a company  
-
-
-
+# Get information on a company  
 
 ```
 /company   
