@@ -1,3 +1,10 @@
+#TL;DR
+
+This trace is taken from an actual session of logging into SureDrop, creating a group, creating a folder, then uploading a file.
+
+Some duplicate API calls have been removed for clarity.
+
+
 # GET /company  
 
 Used to configure the UX expectations before logging in. Things such as the logo, the company name, whether 2FA is mandatory etc.
