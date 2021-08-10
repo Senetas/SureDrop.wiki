@@ -1,4 +1,4 @@
-#TL;DR
+# TL;DR
 
 This trace is taken from an actual session of logging into SureDrop, creating a group, creating a folder, then uploading a file.
 
