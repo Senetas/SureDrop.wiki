@@ -7,11 +7,13 @@ Some duplicate API calls have been removed for clarity.
 The order of these calls is as the original session that was recorded.
 
 # Common params
+  
+`prefix = ` Company name and is generally mandatory  
+`username = ` username of the account  
 
-`prefix = ` Company name and is generally mandatory
-`username = ` username of the account
+# API Calls
 
-# GET /company  
+## GET /company  
 
 Used to configure the UX expectations before logging in. Things such as the logo, the company name, whether 2FA is mandatory etc.
 
@@ -45,7 +47,7 @@ Response-Body:
 }
 ```  
 
-# POST /session  
+## POST /session  
 Used to obtain a session token (log into Suredrop)
 ```
 
@@ -61,7 +63,7 @@ Response-Body:
 {"token":"UR3_ZIzoS15WVpZIBS8D7LMMS2VkSbnRgDvcPivqdZo"}
 ```
 
-# GET /user/data
+## GET /user/data
 Get generic information on a user for UX purposes
 ```
 
@@ -81,7 +83,7 @@ Response-Body:
 }
 ```
 
-# GET /pinga
+## GET /pinga
 Do a authorised ping on the api. 
 
 ```
@@ -96,7 +98,7 @@ Response-Body:
 {"pinga":"ponga"}
 ```
 
-# GET /user
+## GET /user
 Get information on the user
 
 ```
@@ -132,7 +134,7 @@ Response-Body:
 }
 ```
 
-# POST /rest/user/data
+## POST /rest/user/data
 Save configuration data for a user
 
 ```
@@ -148,10 +150,10 @@ Request-Body:
 :status: 200
 Response-Body:
 {"error":"noerror"}
+```
 
 
-
-# GET /mesh
+## GET /mesh
 Get a storage mesh. This is an expensive operation, so it is done one and passed back in when uploading a file. However this is an optional parameter when uploading a file, if it is missing the file upload will generate a mesh automatically for evey upload.
 
 ```
