@@ -4,16 +4,23 @@ This trace is taken from an actual session of logging into SureDrop, creating a 
 
 Some duplicate API calls have been removed for clarity.
 
+The order of these calls is as the original session that was recorded.
+
+# Common params
+
+`prefix = ` Company name and is generally mandatory
+`username = ` username of the account
 
 # GET /company  
 
 Used to configure the UX expectations before logging in. Things such as the logo, the company name, whether 2FA is mandatory etc.
+
 ```
 :method: GET
 :path: /rest/company?prefix=Winter+Is+Coming
 
 
-
+:status: 200
 Response-Body:
 {
   "init": "true",
@@ -38,87 +45,31 @@ Response-Body:
 }
 ```  
 
-
+# POST /session  
+Used to obtain a session token (log into Suredrop)
 ```
 
 :method: POST
 :path: /rest/session?prefix=Winter+Is+Coming&username=administrator
-:authority: portal.suredrop.dev
-:scheme: https
+
 
 Request-Body:
-{"password":"Thegreenfrog","timeout":15,"token":""}
+{"password":"<PASSWORD>","timeout":15,"token":""}
 
+:status: 200
 Response-Body:
 {"token":"UR3_ZIzoS15WVpZIBS8D7LMMS2VkSbnRgDvcPivqdZo"}
 ```
 
+# GET /user/data
+Get generic information on a user for UX purposes
+```
 
-Method: GET
-Protocol-Version: HTTP/2.0
-Protocol: https
-Host: portal.suredrop.dev
-File: /rest/user/data?prefix=Winter+Is+Coming&username=administrator
-Remote-Address: 18.67.95.13
-Client-Address: 127.0.0.1
-Start-Time: 2021-08-10T10:07:57.644+10:00
-Request-Begin-Time: 2021-08-10T10:07:57.644+10:00
-Request-Time: 2021-08-10T10:07:57.645+10:00
-Response-Time: 2021-08-10T10:07:57.721+10:00
-End-Time: 2021-08-10T10:07:57.721+10:00
-Request-Header-Size: 116
-Response-Header-Size: 674
-Request-Body-Size: 0
-Response-Body-Size: 178
-Request-Body-Decoded: false
-Response-Body-Decoded: false
-Request-Header:<<--EOF-1628554226467-
 :method: GET
 :path: /rest/user/data?prefix=Winter+Is+Coming&username=administrator
-:authority: portal.suredrop.dev
-:scheme: https
-user-agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:90.0) Gecko/20100101 Firefox/90.0
-accept: application/json
-accept-language: en-US,en;q=0.5
-accept-encoding: gzip, deflate, br
-authorization: Basic OlVSM19aSXpvUzE1V1ZwWklCUzhEN0xNTVMyVmtTYm5SZ0R2Y1BpdnFkWm8=
-referer: https://portal.suredrop.dev/
-sec-fetch-dest: empty
-sec-fetch-mode: cors
-sec-fetch-site: same-origin
-te: trailers
 
-
---EOF-1628554226467-
-Response-Header:<<--EOF-1628554226467-
 :status: 200
-content-type: application/json
-content-length: 178
-date: Tue, 10 Aug 2021 00:07:58 GMT
-server: nginx
-cache-control: no-cache
-pragma: no-cache
-expires: -1
-access-control-allow-headers: Access-Control-Allow-Headers, Origin, Accept, X-Requested-With, Content-Type, Access-Control-Request-Method, Access-Control-Request-Headers, x-ijt, authorization
-access-control-allow-methods: GET, POST, DELETE, PUT, OPTIONS, HEAD
-access-control-allow-credentials: true
-access-control-max-age: 7200
-x-frame-options: DENY
-x-content-type-options: nosniff
-cache-control: no-store
-pragma: no-cache
-x-xss-protection: 1; mode=block
-strict-transport-security: max-age=63072000; includeSubDomains; preload
-feature-policy: camera 'none';
-x-cache: Miss from cloudfront
-via: 1.1 0cf8dd8ff8bb60665199a3fb2c2f8e9e.cloudfront.net (CloudFront)
-x-amz-cf-pop: SYD62-P1
-x-amz-cf-id: HStj8BY6WclP0xdbVkb1Xv3_smqCd2wvmr5X3Dxztj4Xsl9uG8-C-A==
-
-
---EOF-1628554226467-
-Response-Body:<<--EOF-1628554226467-
-{
+Response-Body:
   "navbarPinned": true,
   "username": "administrator",
   "FailedLoginAttempt": {
@@ -128,139 +79,33 @@ Response-Body:<<--EOF-1628554226467-
   "shadow": "",
   "navbarCollapsed": false
 }
---EOF-1628554226467-
+```
 
-Method: GET
-Protocol-Version: HTTP/2.0
-Protocol: https
-Host: portal.suredrop.dev
-File: /rest/pinga?prefix=Winter+Is+Coming&username=administrator
-Remote-Address: 18.67.95.13
-Client-Address: 127.0.0.1
-Start-Time: 2021-08-10T10:07:57.644+10:00
-Request-Begin-Time: 2021-08-10T10:07:57.644+10:00
-Request-Time: 2021-08-10T10:07:57.645+10:00
-Response-Time: 2021-08-10T10:07:57.732+10:00
-End-Time: 2021-08-10T10:07:57.733+10:00
-Request-Header-Size: 113
-Response-Header-Size: 673
-Request-Body-Size: 0
-Response-Body-Size: 17
-Request-Body-Decoded: false
-Response-Body-Decoded: false
-Request-Header:<<--EOF-1628554226467-
+# GET /pinga
+Do a authorised ping on the api. 
+
+```
+
 :method: GET
 :path: /rest/pinga?prefix=Winter+Is+Coming&username=administrator
-:authority: portal.suredrop.dev
-:scheme: https
-user-agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:90.0) Gecko/20100101 Firefox/90.0
-accept: application/json
-accept-language: en-US,en;q=0.5
-accept-encoding: gzip, deflate, br
 authorization: Basic OlVSM19aSXpvUzE1V1ZwWklCUzhEN0xNTVMyVmtTYm5SZ0R2Y1BpdnFkWm8=
-referer: https://portal.suredrop.dev/
-sec-fetch-dest: empty
-sec-fetch-mode: cors
-sec-fetch-site: same-origin
-te: trailers
 
 
---EOF-1628554226467-
-Response-Header:<<--EOF-1628554226467-
 :status: 200
-content-type: application/json
-content-length: 17
-date: Tue, 10 Aug 2021 00:07:58 GMT
-server: nginx
-cache-control: no-cache
-pragma: no-cache
-expires: -1
-access-control-allow-headers: Access-Control-Allow-Headers, Origin, Accept, X-Requested-With, Content-Type, Access-Control-Request-Method, Access-Control-Request-Headers, x-ijt, authorization
-access-control-allow-methods: GET, POST, DELETE, PUT, OPTIONS, HEAD
-access-control-allow-credentials: true
-access-control-max-age: 7200
-x-frame-options: DENY
-x-content-type-options: nosniff
-cache-control: no-store
-pragma: no-cache
-x-xss-protection: 1; mode=block
-strict-transport-security: max-age=63072000; includeSubDomains; preload
-feature-policy: camera 'none';
-x-cache: Miss from cloudfront
-via: 1.1 0cf8dd8ff8bb60665199a3fb2c2f8e9e.cloudfront.net (CloudFront)
-x-amz-cf-pop: SYD62-P1
-x-amz-cf-id: hWzucPWeVbSL66u29CbTOWmXfaeA0GSDe9REMKSGmdb8ihVdR5SxNA==
-
-
---EOF-1628554226467-
-Response-Body:<<--EOF-1628554226467-
+Response-Body:
 {"pinga":"ponga"}
---EOF-1628554226467-
+```
 
-Method: GET
-Protocol-Version: HTTP/2.0
-Protocol: https
-Host: portal.suredrop.dev
-File: /rest/user?prefix=Winter+Is+Coming&username=administrator
-Remote-Address: 18.67.95.13
-Client-Address: 127.0.0.1
-Start-Time: 2021-08-10T10:07:57.786+10:00
-Request-Begin-Time: 2021-08-10T10:07:57.787+10:00
-Request-Time: 2021-08-10T10:07:57.787+10:00
-Response-Time: 2021-08-10T10:07:57.903+10:00
-End-Time: 2021-08-10T10:07:57.903+10:00
-Request-Header-Size: 113
-Response-Header-Size: 675
-Request-Body-Size: 0
-Response-Body-Size: 514
-Request-Body-Decoded: false
-Response-Body-Decoded: false
-Request-Header:<<--EOF-1628554226468-
+# GET /user
+Get information on the user
+
+```
 :method: GET
 :path: /rest/user?prefix=Winter+Is+Coming&username=administrator
-:authority: portal.suredrop.dev
-:scheme: https
-user-agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:90.0) Gecko/20100101 Firefox/90.0
-accept: application/json
-accept-language: en-US,en;q=0.5
-accept-encoding: gzip, deflate, br
 authorization: Basic OlVSM19aSXpvUzE1V1ZwWklCUzhEN0xNTVMyVmtTYm5SZ0R2Y1BpdnFkWm8=
-referer: https://portal.suredrop.dev/
-sec-fetch-dest: empty
-sec-fetch-mode: cors
-sec-fetch-site: same-origin
-te: trailers
 
-
---EOF-1628554226468-
-Response-Header:<<--EOF-1628554226468-
 :status: 200
-content-type: application/json
-content-length: 514
-date: Tue, 10 Aug 2021 00:07:58 GMT
-server: nginx
-cache-control: no-cache
-pragma: no-cache
-expires: -1
-access-control-allow-headers: Access-Control-Allow-Headers, Origin, Accept, X-Requested-With, Content-Type, Access-Control-Request-Method, Access-Control-Request-Headers, x-ijt, authorization
-access-control-allow-methods: GET, POST, DELETE, PUT, OPTIONS, HEAD
-access-control-allow-credentials: true
-access-control-max-age: 7200
-x-frame-options: DENY
-x-content-type-options: nosniff
-cache-control: no-store
-pragma: no-cache
-x-xss-protection: 1; mode=block
-strict-transport-security: max-age=63072000; includeSubDomains; preload
-feature-policy: camera 'none';
-x-cache: Miss from cloudfront
-via: 1.1 0cf8dd8ff8bb60665199a3fb2c2f8e9e.cloudfront.net (CloudFront)
-x-amz-cf-pop: SYD62-P1
-x-amz-cf-id: eCTTrLTA5q12mxJHqvjPcnCENhHDUpbKqP8s9lMUYovwQYazWYlzaA==
-
-
---EOF-1628554226468-
-Response-Body:<<--EOF-1628554226468-
+Response-Body:
 {
   "level": "3",
   "roles": {
@@ -285,236 +130,38 @@ Response-Body:<<--EOF-1628554226468-
   "status": "ACTIVATED",
   "username": "administrator"
 }
---EOF-1628554226468-
+```
 
-Method: POST
-Protocol-Version: HTTP/2.0
-Protocol: https
-Host: portal.suredrop.dev
-File: /rest/user/data?prefix=Winter+Is+Coming&username=administrator
-Remote-Address: 18.67.95.13
-Client-Address: 127.0.0.1
-Start-Time: 2021-08-10T10:07:57.813+10:00
-Request-Begin-Time: 2021-08-10T10:07:57.813+10:00
-Request-Time: 2021-08-10T10:07:57.814+10:00
-Response-Time: 2021-08-10T10:07:57.889+10:00
-End-Time: 2021-08-10T10:07:57.890+10:00
-Request-Header-Size: 169
-Response-Header-Size: 716
-Request-Body-Size: 133
-Response-Body-Size: 19
-Request-Body-Decoded: false
-Response-Body-Decoded: false
-Request-Header:<<--EOF-1628554226468-
+# POST /rest/user/data
+Save configuration data for a user
+
+```
+
 :method: POST
 :path: /rest/user/data?prefix=Winter+Is+Coming&username=administrator
-:authority: portal.suredrop.dev
-:scheme: https
-user-agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:90.0) Gecko/20100101 Firefox/90.0
-accept: application/json, text/plain, */*
-accept-language: en-US,en;q=0.5
-accept-encoding: gzip, deflate, br
-content-type: text/plain;charset=UTF-8
 authorization: Basic OlVSM19aSXpvUzE1V1ZwWklCUzhEN0xNTVMyVmtTYm5SZ0R2Y1BpdnFkWm8=
-content-length: 133
-origin: https://portal.suredrop.dev
-referer: https://portal.suredrop.dev/
-sec-fetch-dest: empty
-sec-fetch-mode: cors
-sec-fetch-site: same-origin
-te: trailers
 
 
---EOF-1628554226468-
-Response-Header:<<--EOF-1628554226468-
-:status: 200
-content-type: application/json
-content-length: 19
-date: Tue, 10 Aug 2021 00:07:58 GMT
-server: nginx
-cache-control: no-cache
-pragma: no-cache
-expires: -1
-access-control-allow-headers: Access-Control-Allow-Headers, Origin, Accept, X-Requested-With, Content-Type, Access-Control-Request-Method, Access-Control-Request-Headers, x-ijt, authorization
-access-control-allow-origin: https://portal.suredrop.dev
-access-control-allow-methods: GET, POST, DELETE, PUT, OPTIONS, HEAD
-access-control-allow-credentials: true
-access-control-max-age: 7200
-x-frame-options: DENY
-x-content-type-options: nosniff
-cache-control: no-store
-pragma: no-cache
-x-xss-protection: 1; mode=block
-strict-transport-security: max-age=63072000; includeSubDomains; preload
-feature-policy: camera 'none';
-x-cache: Miss from cloudfront
-via: 1.1 0cf8dd8ff8bb60665199a3fb2c2f8e9e.cloudfront.net (CloudFront)
-x-amz-cf-pop: SYD62-P1
-x-amz-cf-id: Zj4wDYgZPJkfOOtLmgq2SqW1ZmGIQLP4dgnvwA3_mgn4XBEj9flJiQ==
-
-
---EOF-1628554226468-
-Request-Body:<<--EOF-1628554226468-
+Request-Body:
 {"navbarPinned":true,"username":"administrator","FailedLoginAttempt":{"failed":0,"maxRetries":5},"shadow":"","navbarCollapsed":false}
---EOF-1628554226468-
-Response-Body:<<--EOF-1628554226468-
-{"error":"noerror"}
---EOF-1628554226468-
 
-Method: GET
-Protocol-Version: HTTP/2.0
-Protocol: https
-Host: portal.suredrop.dev
-File: /rest/user?prefix=Winter+Is+Coming&username=administrator
-Remote-Address: 18.67.95.13
-Client-Address: 127.0.0.1
-Start-Time: 2021-08-10T10:07:57.813+10:00
-Request-Begin-Time: 2021-08-10T10:07:57.813+10:00
-Request-Time: 2021-08-10T10:07:57.814+10:00
-Response-Time: 2021-08-10T10:07:57.936+10:00
-End-Time: 2021-08-10T10:07:57.938+10:00
-Request-Header-Size: 81
-Response-Header-Size: 675
-Request-Body-Size: 0
-Response-Body-Size: 514
-Request-Body-Decoded: false
-Response-Body-Decoded: false
-Request-Header:<<--EOF-1628554226469-
-:method: GET
-:path: /rest/user?prefix=Winter+Is+Coming&username=administrator
-:authority: portal.suredrop.dev
-:scheme: https
-user-agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:90.0) Gecko/20100101 Firefox/90.0
-accept: application/json
-accept-language: en-US,en;q=0.5
-accept-encoding: gzip, deflate, br
-authorization: Basic OlVSM19aSXpvUzE1V1ZwWklCUzhEN0xNTVMyVmtTYm5SZ0R2Y1BpdnFkWm8=
-referer: https://portal.suredrop.dev/
-sec-fetch-dest: empty
-sec-fetch-mode: cors
-sec-fetch-site: same-origin
-te: trailers
-
-
---EOF-1628554226469-
-Response-Header:<<--EOF-1628554226469-
 :status: 200
-content-type: application/json
-content-length: 514
-date: Tue, 10 Aug 2021 00:07:58 GMT
-server: nginx
-cache-control: no-cache
-pragma: no-cache
-expires: -1
-access-control-allow-headers: Access-Control-Allow-Headers, Origin, Accept, X-Requested-With, Content-Type, Access-Control-Request-Method, Access-Control-Request-Headers, x-ijt, authorization
-access-control-allow-methods: GET, POST, DELETE, PUT, OPTIONS, HEAD
-access-control-allow-credentials: true
-access-control-max-age: 7200
-x-frame-options: DENY
-x-content-type-options: nosniff
-cache-control: no-store
-pragma: no-cache
-x-xss-protection: 1; mode=block
-strict-transport-security: max-age=63072000; includeSubDomains; preload
-feature-policy: camera 'none';
-x-cache: Miss from cloudfront
-via: 1.1 0cf8dd8ff8bb60665199a3fb2c2f8e9e.cloudfront.net (CloudFront)
-x-amz-cf-pop: SYD62-P1
-x-amz-cf-id: ic-An9LJ58-VP5LuGbDFh3y5NFYIMKyBsAqOOANijQQCMAUSDEYvRA==
+Response-Body:
+{"error":"noerror"}
 
 
---EOF-1628554226469-
-Response-Body:<<--EOF-1628554226469-
-{
-  "level": "3",
-  "roles": {
-    "Restricted": true,
-    "Standard": true,
-    "Power": true,
-    "Admin": true,
-    "Forensic": true
-  },
-  "has_password": "true",
-  "two_factor": "none",
-  "source": "local",
-  "timestamp": "1627959777526",
-  "first_name": "admin",
-  "last_name": "admin",
-  "email": "admin@suredrop.com.au",
-  "mobile": "+",
-  "plan": "",
-  "paid": "",
-  "group_name": "_users",
-  "unique_id": "0000000000000000",
-  "status": "ACTIVATED",
-  "username": "administrator"
-}
---EOF-1628554226469-
 
-Method: GET
-Protocol-Version: HTTP/2.0
-Protocol: https
-Host: portal.suredrop.dev
-File: /rest/mesh?prefix=Winter+Is+Coming&username=administrator
-Remote-Address: 18.67.95.13
-Client-Address: 127.0.0.1
-Start-Time: 2021-08-10T10:07:57.813+10:00
-Request-Begin-Time: 2021-08-10T10:07:57.813+10:00
-Request-Time: 2021-08-10T10:07:57.814+10:00
-Response-Time: 2021-08-10T10:07:57.915+10:00
-End-Time: 2021-08-10T10:07:57.916+10:00
-Request-Header-Size: 113
-Response-Header-Size: 673
-Request-Body-Size: 0
-Response-Body-Size: 399
-Request-Body-Decoded: false
-Response-Body-Decoded: false
-Request-Header:<<--EOF-1628554226469-
+# GET /mesh
+Get a storage mesh. This is an expensive operation, so it is done one and passed back in when uploading a file. However this is an optional parameter when uploading a file, if it is missing the file upload will generate a mesh automatically for evey upload.
+
+```
+
 :method: GET
 :path: /rest/mesh?prefix=Winter+Is+Coming&username=administrator
-:authority: portal.suredrop.dev
-:scheme: https
-user-agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:90.0) Gecko/20100101 Firefox/90.0
-accept: application/json
-accept-language: en-US,en;q=0.5
-accept-encoding: gzip, deflate, br
 authorization: Basic OlVSM19aSXpvUzE1V1ZwWklCUzhEN0xNTVMyVmtTYm5SZ0R2Y1BpdnFkWm8=
-referer: https://portal.suredrop.dev/
-sec-fetch-dest: empty
-sec-fetch-mode: cors
-sec-fetch-site: same-origin
-te: trailers
 
-
---EOF-1628554226469-
-Response-Header:<<--EOF-1628554226469-
 :status: 200
-content-type: application/json
-content-length: 399
-date: Tue, 10 Aug 2021 00:07:58 GMT
-server: nginx
-cache-control: no-cache
-pragma: no-cache
-expires: -1
-access-control-allow-headers: Access-Control-Allow-Headers, Origin, Accept, X-Requested-With, Content-Type, Access-Control-Request-Method, Access-Control-Request-Headers, x-ijt, authorization
-access-control-allow-methods: GET, POST, DELETE, PUT, OPTIONS, HEAD
-access-control-allow-credentials: true
-access-control-max-age: 7200
-x-frame-options: DENY
-x-content-type-options: nosniff
-cache-control: no-store
-pragma: no-cache
-x-xss-protection: 1; mode=block
-strict-transport-security: max-age=63072000; includeSubDomains; preload
-feature-policy: camera 'none';
-x-cache: Miss from cloudfront
-via: 1.1 0cf8dd8ff8bb60665199a3fb2c2f8e9e.cloudfront.net (CloudFront)
-x-amz-cf-pop: SYD62-P1
-x-amz-cf-id: Tm5WW2aBKbSOcOlSZ_5vgHOdu-5G8-P-lc-LwdbCa0yhI6F2a2Ka5A==
-
-
---EOF-1628554226469-
-Response-Body:<<--EOF-1628554226469-
+Response-Body:
 [
   {
     "id": "876560df-1d5d-463c-bd0f-b08040daeaec",
@@ -531,7 +178,7 @@ Response-Body:<<--EOF-1628554226469-
     "public_ip_address": ""
   }
 ]
---EOF-1628554226469-
+```
 
 Method: GET
 Protocol-Version: HTTP/2.0
