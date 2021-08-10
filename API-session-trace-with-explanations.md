@@ -2,8 +2,11 @@
 
 
 
-## /company   
+
 ```
+/company   
+--------
+
 Used to configure the UX expectations before logging in. Things such as the logo, the company name, whether 2FA is mandatory etc.
 
 :method: GET
