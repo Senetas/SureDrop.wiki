@@ -77,6 +77,7 @@ Get generic information on a user for UX purposes
 
 :method: GET
 :path: /rest/user/data?prefix=Winter+Is+Coming&username=administrator
+authorization: Basic OlVSM19aSXpvUzE1V1ZwWklCUzhEN0xNTVMyVmtTYm5SZ0R2Y1BpdnFkWm8=
 
 :status: 200
 Response-Body:
