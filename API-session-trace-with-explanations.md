@@ -11,7 +11,7 @@ The order of these calls is as the original session that was recorded.
 `prefix = ` Company name and is generally mandatory  
 `username = ` username of the account  
 
-# authorisation token
+# Authorization token
 
 ```
 authorization: Basic OlVSM19aSXpvUzE1V1ZwWklCUzhEN0xNTVMyVmtTYm5SZ0R2Y1BpdnFkWm8=
