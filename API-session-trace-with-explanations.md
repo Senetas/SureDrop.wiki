@@ -61,7 +61,6 @@ Used to obtain a session token (log into Suredrop)
 
 :method: POST
 :path: /rest/session?prefix=Winter+Is+Coming&username=administrator
-authorization: Basic OlVSM19aSXpvUzE1V1ZwWklCUzhEN0xNTVMyVmtTYm5SZ0R2Y1BpdnFkWm8=
 
 
 Request-Body:
