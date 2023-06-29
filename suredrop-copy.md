@@ -18,7 +18,7 @@ suredrop-copy
   -t [timeout in seconds]
 ```
 
-# -a (action to execute)
+### -a (action to execute)
 
 *Mandatory*
 
@@ -45,4 +45,23 @@ Archive will download all of the private my documents folders.
 
 All folders are tagged with their group id to keep them unique and duplicate folders are allowed.
 
+### -c (Company)
+
+*Mandatory*
+
+The name of the SureDrop company 
+
+###   -u (Username)
+
+*Mandatory*
+
+The username used to connect to SureDrop. This user should generally be a Power User and should only be a member of those groups that the action is required to be executed on.
+
+If you wish to execute against all groups then make this user an Administrator, for example for the `archive` action.
+
+###   -p (Password) 
+
+*Mandatory*
+
+The password. suredrop-copy accounts must be local accounts.
 
