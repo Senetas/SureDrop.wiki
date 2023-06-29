@@ -162,6 +162,17 @@ Downloads all of the files visible to the user `poweruser` to the `c:\tmp\suredr
 
 An alternative way of doing this would be to use a SureDrop user that was a member of only these two groups.
 
+### Archive everything from SureDrop to disk
+
+```
+suredrop-copy.exe -a "archive" -c "suredrop" -u "administrator" -p "mypassword" -r "https://example.suredrop.com" -w "c:\tmp\suredrop" -phrase "an encrypt passphrase" -t "144000" > audit.txt
+```
+
+Downloads everything from SureDrop into AES256 encrypted zip files. Each file is in the correct folder and sub folder and has it's own individual zip. Sets the timeout on the session token to 100 hours.
+
+*Use an `administrator` user for this action so all groups are archived. 
+
+
 ### Get a list of all of the groups visible to that user in SureDrop
 
 ```
