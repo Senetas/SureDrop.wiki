@@ -212,7 +212,7 @@ suredrop-copy.exe -a "archive" -c "suredrop" -u "administrator" -p "mypassword" 
 
 Downloads everything from SureDrop into AES256 encrypted zip files. Each file is in the correct folder and sub folder and has it's own individual zip. Sets the timeout on the session token to 100 hours.
 
-*Use an `administrator` user for this action so all groups are archived. 
+*Use an `administrator` user for this action so all groups are archived.* 
 
 ***
 
