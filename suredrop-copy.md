@@ -1,5 +1,7 @@
 suredrop-copy is a command line tool for bulk upload/downloading files to/from SureDrop.
 
+https://suredrop-downloads.s3.ap-southeast-2.amazonaws.com/suredrop-copy.exe
+
 ## suredrop-copy has the following command line options:
 
 ```
