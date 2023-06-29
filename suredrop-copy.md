@@ -51,7 +51,7 @@ All folders are tagged with their group id to keep them unique and duplicate fol
 
 The name of the SureDrop company 
 
-###   -u (Username)
+### -u (Username)
 
 *Mandatory*
 
@@ -59,9 +59,43 @@ The username used to connect to SureDrop. This user should generally be a Power 
 
 If you wish to execute against all groups then make this user an Administrator, for example for the `archive` action.
 
-###   -p (Password) 
+### -p (Password) 
 
 *Mandatory*
 
 The password. suredrop-copy accounts must be local accounts.
 
+### -r (full rest api)
+
+*Mandatory*
+
+The full REST API location.
+
+For example:
+
+```
+https://dev.suredrop.com
+``` 
+
+### -g (group name or blank for all groups)
+
+*Optional*
+
+This is a comma delimited list of group names OR group id's to restrict the action to.
+
+### -d (delete [N|y])
+
+*Optional*
+
+If set to `Y` then suredrop-copy will delete any local files on the filesystem that have been deleted in SureDrop.
+This is only used during the `download` action.
+
+Defaults to `N`
+
+### -2 (2FA token if required)
+
+*Optional*
+
+Pass in a 2FA OTP token if the local account has 2FA enabled or if SureDrop has 2FA enabled globally.
+
+ 
