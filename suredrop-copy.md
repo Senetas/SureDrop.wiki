@@ -19,6 +19,7 @@ suredrop-copy
   -t [timeout in seconds]
 ```
 
+***
 
 ### -a (action to execute)
 
