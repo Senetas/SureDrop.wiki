@@ -150,8 +150,8 @@ Defaults to 14400 (10 hours)
 Defaults to the current directory if not set.
 
    
-## Console Output
-***
+# Console Output
+
 
 suredrop-copy is designed to output the list of files actions to standard out, with informational messages being sent to standard error.
 
@@ -161,8 +161,8 @@ Standard out is formatted as a comma delimited file, allowing easy import into a
    
    
 
-## Example Usage
-***
+# Example Usage
+
 
 ### Upload all of the files from a directory and all subdirectories into SureDrop.
 
@@ -240,3 +240,17 @@ suredrop-copy.exe -a "create" -c "suredrop" -u "poweruser" -p "mypassword" -r "h
 suredrop-copy.exe -a "create" -c "suredrop" -u "poweruser" -p "mypassword" -r "https://example.suredrop.com" -dry "Y" > audit.txt
 ```
 Does the same as the above but does not actually create the directories.
+
+# Basic Sync
+
+A basic sync between SureDrop and a directory can be achieved by running the `download` action with the `-d "Y"` option set, immediately followed by the `upload` action.
+
+For example:
+```
+suredrop-copy.exe -a "download" -c "suredrop" -u "poweruser" -p "mypassword" -r "https://example.suredrop.com" -d "Y" -w "c:\tmp\suredrop"  > audit.txt
+
+suredrop-copy.exe -a "upload" -c "suredrop" -u "poweruser" -p "mypassword" -r "https://example.suredrop.com" -w "c:\tmp\suredrop" > audit.txt
+
+```
+Please note, any *delete*, *move* or *rename* of a file undertaken on the local filesystem will be ignored. In these three cases the original named file will reappear. To adress this issue please do any deletes, move's or rename's in SureDrop, and let them trickle down to the filesystem on the next sync.
+
