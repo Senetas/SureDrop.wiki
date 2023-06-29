@@ -141,9 +141,8 @@ The number of seconds to keep the session token for once authenticated. Allow en
 Defaults to 14400 (10 hours)
 
 ***
-***
-
 ## Console Output
+***
 
 suredrop-copy is designed to output the list of files actions to standard out, with informational messages being sent to standard error.
 
@@ -152,9 +151,8 @@ To run suredrop use the `>` operator to redirect standard out to a file for audi
 Standard out is formatted as a comma delimited file, allowing easy import into applications such as excel of for piping into other programs
 
 ***
-***
-
 ## Example Usage
+***
 
 ### Upload all of the files from a directory and all subdirectories into SureDrop.
 
