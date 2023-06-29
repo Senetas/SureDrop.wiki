@@ -17,6 +17,7 @@ suredrop-copy
   -dry [Do a dry run] 
   -phrase [passphrase] 
   -t [timeout in seconds]
+  -w [working directory]
 ```
 
 ***
@@ -139,7 +140,15 @@ The passphrase used to encrypt each zip file for the `archive` action.
 The number of seconds to keep the session token for once authenticated. Allow enough time to complete the action that you have specified.
 
 Defaults to 14400 (10 hours)
+
+***
    
+### -w (sets the working directory)
+
+*Optional*
+
+Defaults to the current directory if not set.
+
    
 ## Console Output
 ***
