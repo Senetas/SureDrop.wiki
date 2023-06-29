@@ -140,6 +140,9 @@ The number of seconds to keep the session token for once authenticated. Allow en
 
 Defaults to 14400 (10 hours)
 
+***
+***
+
 ## Console Output
 
 suredrop-copy is designed to output the list of files actions to standard out, with informational messages being sent to standard error.
@@ -147,6 +150,9 @@ suredrop-copy is designed to output the list of files actions to standard out, w
 To run suredrop use the `>` operator to redirect standard out to a file for auditing purposes.
 
 Standard out is formatted as a comma delimited file, allowing easy import into applications such as excel of for piping into other programs
+
+***
+***
 
 ## Example Usage
 
@@ -162,6 +168,8 @@ This uploads all files from `c:\tmp\suredrop` into the instance of SureDrop loca
 
 *Only files that are newer will be uploaded.*
 
+***
+
 ### Download all of the files from SureDrop into a folder.
 
 ```
@@ -174,6 +182,8 @@ Downloads all of the files visible to the user `poweruser` to the `c:\tmp\suredr
 
 *Duplicate group names will be tagged with their group id to differentiate them*
 
+***
+
 ### Download all of the files from 2 specific groups in SureDrop into a folder.
 
 ```
@@ -183,6 +193,8 @@ suredrop-copy.exe -a "download" -c "suredrop" -u "poweruser" -p "mypassword" -r 
 Downloads all of the files visible to the user `poweruser` to the `c:\tmp\suredrop` folder. Only files that are newer in SureDrop will be downloaded. Only the groups that match the names `Board Papers` or `Financials` will be downloaded.
 
 An alternative way of doing this would be to use a SureDrop user that was a member of only these two groups.
+
+***
 
 ### Archive everything from SureDrop to disk
 
@@ -194,6 +206,7 @@ Downloads everything from SureDrop into AES256 encrypted zip files. Each file is
 
 *Use an `administrator` user for this action so all groups are archived. 
 
+***
 
 ### Get a list of all of the groups visible to that user in SureDrop
 
@@ -203,11 +216,15 @@ suredrop-copy.exe -a "list" -c "suredrop" -u "poweruser" -p "mypassword" -r "htt
 
 Gets a list of all of the visible groups in SureDrop and alerts you to any duplicate group names.
 
+***
+
 ### Creates any missing groups in SureDrop based on the names of the top level folders in the working directory.
 
 ```
 suredrop-copy.exe -a "create" -c "suredrop" -u "poweruser" -p "mypassword" -r "https://example.suredrop.com" > audit.txt
 ```
+
+***
 
 ### Dry Run of Creates any missing groups in SureDrop based on the names of the top level folders in the working directory.
 
