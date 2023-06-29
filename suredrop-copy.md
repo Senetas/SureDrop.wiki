@@ -20,8 +20,7 @@ suredrop-copy
 ```
 
 
-`-a `
-(action to execute)
+### -a (action to execute)
 
 *Mandatory*
 
