@@ -170,3 +170,15 @@ suredrop-copy.exe -a "list" -c "suredrop" -u "poweruser" -p "mypassword" -r "htt
 
 Gets a list of all of the visible groups in SureDrop and alerts you to any duplicate group names.
 
+### Creates any missing groups in SureDrop based on the names of the top level folders in the working directory.
+
+```
+suredrop-copy.exe -a "create" -c "suredrop" -u "poweruser" -p "mypassword" -r "https://example.suredrop.com" > audit.txt
+```
+
+### Dry Run of Creates any missing groups in SureDrop based on the names of the top level folders in the working directory.
+
+```
+suredrop-copy.exe -a "create" -c "suredrop" -u "poweruser" -p "mypassword" -r "https://example.suredrop.com" -dry "Y" > audit.txt
+```
+Does the same as the above but does not actually create the directories.
