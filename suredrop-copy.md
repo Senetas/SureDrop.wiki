@@ -47,11 +47,15 @@ Archive will download all of the private my documents folders.
 
 All folders are tagged with their group id to keep them unique and duplicate folders are allowed.
 
+***
+
 ### -c (Company)
 
 *Mandatory*
 
 The name of the SureDrop company 
+
+***
 
 ### -u (Username)
 
@@ -61,11 +65,15 @@ The username used to connect to SureDrop. This user should generally be a Power 
 
 If you wish to execute against all groups then make this user an Administrator, for example for the `archive` action.
 
+***
+
 ### -p (Password) 
 
 *Mandatory*
 
 The password. suredrop-copy accounts must be local accounts.
+
+***
 
 ### -r (full rest api)
 
@@ -78,12 +86,15 @@ For example:
 ```
 https://dev.suredrop.com
 ``` 
+***
 
 ### -g (group name or blank for all groups)
 
 *Optional*
 
 This is a comma delimited list of group names OR group id's to restrict the action to.
+
+***
 
 ### -d (delete [N|y])
 
@@ -94,11 +105,15 @@ This is only used during the `download` action.
 
 Defaults to `N`
 
+***
+
 ### -2 (2FA token if required)
 
 *Optional*
 
 Pass in a 2FA OTP token if the local account has 2FA enabled or if SureDrop has 2FA enabled globally.
+
+***
 
 ### -dry (Do a dry run)
 
@@ -106,11 +121,15 @@ Pass in a 2FA OTP token if the local account has 2FA enabled or if SureDrop has 
 
 Do a dry run, highly recommended doing first!
 
+***
+
 ### -phrase (passphrase)
 
 *Mandatory for the `archive` action*
 
 The passphrase used to encrypt each zip file for the `archive` action.
+
+***
 
 ### -t (timeout in seconds)
 
