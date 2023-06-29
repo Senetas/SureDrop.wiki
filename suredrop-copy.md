@@ -139,8 +139,8 @@ The passphrase used to encrypt each zip file for the `archive` action.
 The number of seconds to keep the session token for once authenticated. Allow enough time to complete the action that you have specified.
 
 Defaults to 14400 (10 hours)
-
-***
+   
+   
 ## Console Output
 ***
 
@@ -149,8 +149,9 @@ suredrop-copy is designed to output the list of files actions to standard out, w
 To run suredrop use the `>` operator to redirect standard out to a file for auditing purposes.
 
 Standard out is formatted as a comma delimited file, allowing easy import into applications such as excel of for piping into other programs
+   
+   
 
-***
 ## Example Usage
 ***
 
