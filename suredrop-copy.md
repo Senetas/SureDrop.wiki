@@ -12,7 +12,7 @@ suredrop-copy
   -p [password] 
   -r [full rest api] 
   -g [group name or blank for all groups] 
-  -d [delete [Y]] 
+  -d [delete [n|Y]] 
   -2 [2FA token if required] 
   -dry [Do a dry run] 
   -phrase [passphrase] 
