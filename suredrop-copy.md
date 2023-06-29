@@ -153,11 +153,11 @@ Defaults to the current directory if not set.
 # Console Output
 
 
-suredrop-copy is designed to output the list of files actions to standard out, with informational messages being sent to standard error.
+suredrop-copy is designed to output the list of file actions to standard out, with informational messages being sent to standard error.
 
-To run suredrop use the `>` operator to redirect standard out to a file for auditing purposes.
+To run suredrop-copy use the `>` operator to redirect standard out to a file for auditing purposes.
 
-Standard out is formatted as a comma delimited file, allowing easy import into applications such as excel of for piping into other programs
+Standard out is formatted as a comma delimited file, allowing easy import into applications such as excel or for piping into other programs
    
    
 
