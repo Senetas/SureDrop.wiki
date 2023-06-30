@@ -1,6 +1,7 @@
 suredrop-copy is a command line tool for bulk upload/downloading files to/from SureDrop.
 
 https://suredrop-downloads.s3.ap-southeast-2.amazonaws.com/suredrop-copy.exe
+(windows x64 version)
 
 ## suredrop-copy has the following command line options:
 
@@ -252,5 +253,5 @@ suredrop-copy.exe -a "download" -c "suredrop" -u "poweruser" -p "mypassword" -r 
 suredrop-copy.exe -a "upload" -c "suredrop" -u "poweruser" -p "mypassword" -r "https://example.suredrop.com" -w "c:\tmp\suredrop" > audit.txt
 
 ```
-Please note, any *delete*, *move* or *rename* of a file undertaken on the local filesystem will be ignored. In these three cases the original named file will reappear. To adress this issue please do any deletes, move's or rename's in SureDrop, and let them trickle down to the filesystem on the next sync.
+Please note, any *delete*, *move* or *rename* of a file undertaken on the local filesystem will be ignored. In these three cases the original named file will reappear. To address this issue **please do any deletes, move's or rename's in SureDrop**, and let them trickle down to the filesystem on the next sync.
 
