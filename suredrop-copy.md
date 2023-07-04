@@ -263,8 +263,8 @@ However for batch jobs we recommend the following approach:
 
 ## Step 1.
 
-Create a text file with the information you wish to keep secure in the following format:
-(For example `suredrop-copy.cred`)
+Create a text file with the information you wish to keep secure in the following format:  
+(For example `suredrop-copy.cred`)  
 
 ```
 company=suredrop
@@ -286,7 +286,7 @@ cipher /E suredrop-copy.cred
 
 ## Step 3.
 
-Create a powershell script with the following commands:
+Create a powershell script with the following commands:  
 (For example `run-suredrop-copy.ps1`)
 
 ```
