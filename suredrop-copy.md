@@ -271,7 +271,7 @@ company=suredrop
 username=administrator
 password=Thegreenfrog
 restAPI=http://192.168.250.3:7001
-delete=Y,
+delete=Y
 working=c:\\tmp\\suredrop-sync
 phrase=hello
 ```
