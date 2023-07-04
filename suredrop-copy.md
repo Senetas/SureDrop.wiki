@@ -12,11 +12,12 @@ suredrop-copy
   -g [group name or blank for all groups] 
   -d [delete [n|Y]] 
   -2 [2FA token if required] 
-  -dry [Do a dry run] 
+  -dry [Do a dry run [N|y]] 
   -phrase [passphrase] 
   -t [timeout in seconds]
   -w [working directory]
   -l [name of the audit file]
+  -f [force overwriting of newer and existing files [N|y]]
 ```
 
 ***
@@ -122,6 +123,8 @@ Pass in a 2FA OTP token if the local account has 2FA enabled or if SureDrop has 
 
 Do a dry run, highly recommended doing first!
 
+Defaults to `N`
+
 ***
 
 ### -phrase (passphrase)
@@ -153,6 +156,17 @@ Defaults to the current directory if not set.
 *Optional*
 
 Defaults to suredrop-copy_[yyyy-MM-dd_HH-mm-ss].log.
+   
+### -f (force overwriting of newer and existing files [N|y])
+
+*Optional*
+
+If set to `Y` then suredrop-copy will copy over any files that already exist or are newer.
+This is only used during the `download` and `upload` action.
+
+The `archive` action will always download all files.
+
+Defaults to `N`
    
 
 # Audit log
