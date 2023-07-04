@@ -270,9 +270,9 @@ Create a text file with the information you wish to keep secure in the following
 company=suredrop
 username=administrator
 password=mypassword
-restAPI=http://192.168.250.3:7001
+restAPI=https://example.suredrop.com
 delete=Y
-working=c:\\tmp\\suredrop-sync
+working=c:\\tmp\\suredrop-copy
 phrase=hello
 ```
 
