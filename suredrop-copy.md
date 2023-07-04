@@ -254,12 +254,12 @@ suredrop-copy.exe -a "upload" -c "suredrop" -u "poweruser" -p "mypassword" -r "h
 ```
 Please note, any *delete*, *move* or *rename* of a file undertaken on the local filesystem will be ignored. In these three cases the original named file will reappear. To address this issue **please do any deletes, move's or rename's in SureDrop**, and let them trickle down to the filesystem on the next sync.
 
-# Securely using command line arguments
+# Securely Using Command Line Arguments
 
-It is generally consider insecure to use sensitive information in a command line argument.
-suredrop-copy will prompt for the password interactively id one is not passed on the command line.
+It is generally consider insecure to use sensitive information in a command line argument.  
+suredrop-copy will securely prompt for the password interactively if one is not passed on the command line.
 
-However for batch jobs we reccomend the following approach:
+However for batch jobs we recommend the following approach:
 
 ## Step 1.
 
