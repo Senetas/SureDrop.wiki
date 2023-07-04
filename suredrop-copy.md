@@ -269,7 +269,7 @@ Create a text file with the information you wish to keep secure in the following
 ```
 company=suredrop
 username=administrator
-password=Thegreenfrog
+password=mypassword
 restAPI=http://192.168.250.3:7001
 delete=Y
 working=c:\\tmp\\suredrop-sync
