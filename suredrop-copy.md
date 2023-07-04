@@ -4,7 +4,7 @@ suredrop-copy is a command line tool for bulk upload/downloading files to/from S
 
 ```
 suredrop-copy 
-  -a [download|archive|upload|list|create] 
+  [download] or [archive] or [upload] or [list] or [create] 
   -c [company] 
   -u [username] 
   -p [password] 
@@ -16,11 +16,12 @@ suredrop-copy
   -phrase [passphrase] 
   -t [timeout in seconds]
   -w [working directory]
+  -l [name of the audit file]
 ```
 
 ***
 
-### -a (action to execute)
+### (action to execute)
 
 *Mandatory*
 
@@ -147,16 +148,17 @@ Defaults to 14400 (10 hours)
 
 Defaults to the current directory if not set.
 
+### -l (sets the audit log file name)
+
+*Optional*
+
+Defaults to suredrop-copy_[yyyy-MM-dd_HH-mm-ss].log.
    
-# Console Output
 
+# Audit log
 
-suredrop-copy is designed to output the list of file actions to standard out for auditing purposes, with informational messages being sent to standard error.
-
-To run suredrop-copy use the `>` operator to redirect standard out to a file for auditing purposes.
-
-Standard out is formatted as a comma delimited file, allowing easy import into applications such as excel or for piping into other programs
-   
+The audit log contains a list of comma seperate actions against each file operated on.
+This can be used for audit purposes.
    
 
 # Example Usage
