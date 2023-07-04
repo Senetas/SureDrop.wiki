@@ -297,3 +297,10 @@ $values = Get-Content $Path | Out-String | ConvertFrom-StringData
 ./suredrop-copy.exe download -c $values.company -u $values.username -p $values.password -r $values.restAPI -d $values.delete -w $values.working -phrase $values.phrase
 ``` 
 
+## Step 4.
+
+To run the file run the following command:
+
+```
+c:\> powershell ./run-suredrop-copy.ps1 
+```
