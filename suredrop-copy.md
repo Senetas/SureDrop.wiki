@@ -3,21 +3,20 @@ suredrop-copy is a command line tool for bulk upload/downloading files to/from S
 ## suredrop-copy has the following command line options:
 
 ```
-suredrop-copy 
-  [download] or [archive] or [upload] or [list] or [create] 
-  -c [company] 
-  -u [username] 
-  -p [password] 
-  -r [full rest api] 
-  -g [group name or blank for all groups] 
-  -d [delete [n|Y]] 
-  -2 [2FA token if required] 
-  -dry [Do a dry run [N|y]] 
+suredrop-copy [download|archive|upload|list|create] 
+  -c      [company] 
+  -u      [username] 
+  -p      [password] 
+  -r      [full rest api (eg. http://example.suredrop.io)] 
+  -g      [gcomma seperated list of group names or blank for all groups] 
+  -d      [delete (n|Y)] 
+  -fa     [2FA token if required] 
+  -dry    [Do a dry run (N|y)] 
   -phrase [passphrase] 
-  -t [timeout in seconds]
-  -w [working directory]
-  -l [name of the audit file]
-  -f [force overwriting of newer and existing files [N|y]]
+  -t      [timeout in seconds (default 36000s or 10 hours)]
+  -w      [working directory (default current directory)]
+  -log    [name of the audit file (default suredrop-copy_yyyy-MM-dd_HH-mm-ss.log)]
+  -f      [force overwriting of newer and existing files (N|y)]
 ```
 
 ***
@@ -109,7 +108,7 @@ Defaults to `N`
 
 ***
 
-### -2 (2FA token if required)
+### -fa (2FA token if required)
 
 *Optional*
 
@@ -141,7 +140,7 @@ The passphrase used to encrypt each zip file for the `archive` action.
 
 The number of seconds to keep the session token for once authenticated. Allow enough time to complete the action that you have specified.
 
-Defaults to 14400 (10 hours)
+Defaults to 36400 (10 hours)
 
 ***
    
@@ -151,7 +150,7 @@ Defaults to 14400 (10 hours)
 
 Defaults to the current directory if not set.
 
-### -l (sets the audit log file name)
+### -log (sets the audit log file name)
 
 *Optional*
 
@@ -181,7 +180,7 @@ This can be used for audit purposes.
 ### Upload all of the files from a directory and all subdirectories into SureDrop.
 
 ```
-suredrop-copy.exe -a "upload" -c "suredrop" -u "poweruser" -p "mypassword" -r "https://example.suredrop.com" -w "c:\tmp\suredrop" > audit.txt
+suredrop-copy.exe upload -c "suredrop" -u "poweruser" -p "mypassword" -r "https://example.suredrop.com" -w "c:\tmp\suredrop"
 ```
 
 This uploads all files from `c:\tmp\suredrop` into the instance of SureDrop located at `https://example.suredrop.com`, using the user `poweruser`.
@@ -195,7 +194,7 @@ This uploads all files from `c:\tmp\suredrop` into the instance of SureDrop loca
 ### Download all of the files from SureDrop into a folder.
 
 ```
-suredrop-copy.exe -a "download" -c "suredrop" -u "poweruser" -p "mypassword" -r "https://example.suredrop.com" -d "Y" -w "c:\tmp\suredrop"  > audit.txt
+suredrop-copy.exe download -c "suredrop" -u "poweruser" -p "mypassword" -r "https://example.suredrop.com" -d "Y" -w "c:\tmp\suredrop"
 ```
 
 Downloads all of the files visible to the user `poweruser` to the `c:\tmp\suredrop` folder. Only files that are newer in SureDrop will be downloaded and any files that were deleted in SureDrop will be deleted locally as the `-d Y` is set.
@@ -209,7 +208,7 @@ Downloads all of the files visible to the user `poweruser` to the `c:\tmp\suredr
 ### Download all of the files from 2 specific groups in SureDrop into a folder.
 
 ```
-suredrop-copy.exe -a "download" -c "suredrop" -u "poweruser" -p "mypassword" -r "https://example.suredrop.com" -w "c:\tmp\suredrop" -g "Board Papers,Financials" > audit.txt
+suredrop-copy.exe download -c "suredrop" -u "poweruser" -p "mypassword" -r "https://example.suredrop.com" -w "c:\tmp\suredrop" -g "Board Papers,Financials"
 ```
 
 Downloads all of the files visible to the user `poweruser` to the `c:\tmp\suredrop` folder. Only files that are newer in SureDrop will be downloaded. Only the groups that match the names `Board Papers` or `Financials` will be downloaded.
@@ -221,7 +220,7 @@ An alternative way of doing this would be to use a SureDrop user that was a memb
 ### Archive everything from SureDrop to disk
 
 ```
-suredrop-copy.exe -a "archive" -c "suredrop" -u "administrator" -p "mypassword" -r "https://example.suredrop.com" -w "c:\tmp\suredrop" -phrase "an encrypt passphrase" -t "144000" > audit.txt
+suredrop-copy.exe archive -c "suredrop" -u "administrator" -p "mypassword" -r "https://example.suredrop.com" -w "c:\tmp\suredrop" -phrase "an encrypt passphrase" -t "360000"
 ```
 
 Downloads everything from SureDrop into AES256 encrypted zip files. Each file is in the correct folder and sub folder and has it's own individual zip. Sets the timeout on the session token to 100 hours.
@@ -233,7 +232,7 @@ Downloads everything from SureDrop into AES256 encrypted zip files. Each file is
 ### Get a list of all of the groups visible to that user in SureDrop
 
 ```
-suredrop-copy.exe -a "list" -c "suredrop" -u "poweruser" -p "mypassword" -r "https://example.suredrop.com" > audit.txt
+suredrop-copy.exe list -c "suredrop" -u "poweruser" -p "mypassword" -r "https://example.suredrop.com" > audit.txt
 ```
 
 Gets a list of all of the visible groups in SureDrop and alerts you to any duplicate group names.
