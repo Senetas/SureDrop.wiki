@@ -97,7 +97,7 @@ This is a comma delimited list of group names OR group id's to restrict the acti
 
 ***
 
-### -d (delete [N|y])
+### -d (delete (N|y))
 
 *Optional*
 
@@ -232,7 +232,7 @@ Downloads everything from SureDrop into AES256 encrypted zip files. Each file is
 ### Get a list of all of the groups visible to that user in SureDrop
 
 ```
-suredrop-copy.exe list -c "suredrop" -u "poweruser" -p "mypassword" -r "https://example.suredrop.com" > audit.txt
+suredrop-copy.exe list -c "suredrop" -u "poweruser" -p "mypassword" -r "https://example.suredrop.com"
 ```
 
 Gets a list of all of the visible groups in SureDrop and alerts you to any duplicate group names.
@@ -242,7 +242,7 @@ Gets a list of all of the visible groups in SureDrop and alerts you to any dupli
 ### Creates any missing groups in SureDrop based on the names of the top level folders in the working directory.
 
 ```
-suredrop-copy.exe -a "create" -c "suredrop" -u "poweruser" -p "mypassword" -r "https://example.suredrop.com" > audit.txt
+suredrop-copy.exe create -c "suredrop" -u "poweruser" -p "mypassword" -r "https://example.suredrop.com"
 ```
 
 ***
@@ -250,7 +250,7 @@ suredrop-copy.exe -a "create" -c "suredrop" -u "poweruser" -p "mypassword" -r "h
 ### Dry Run of Creates any missing groups in SureDrop based on the names of the top level folders in the working directory.
 
 ```
-suredrop-copy.exe -a "create" -c "suredrop" -u "poweruser" -p "mypassword" -r "https://example.suredrop.com" -dry "Y" > audit.txt
+suredrop-copy.exe create -c "suredrop" -u "poweruser" -p "mypassword" -r "https://example.suredrop.com" -dry "Y"
 ```
 Does the same as the above but does not actually create the directories.
 
@@ -260,9 +260,9 @@ A basic sync between SureDrop and a directory can be achieved by running the `do
 
 For example:
 ```
-suredrop-copy.exe -a "download" -c "suredrop" -u "poweruser" -p "mypassword" -r "https://example.suredrop.com" -d "Y" -w "c:\tmp\suredrop"  > audit.txt
+suredrop-copy.exe download -c "suredrop" -u "poweruser" -p "mypassword" -r "https://example.suredrop.com" -d "Y" -w "c:\tmp\suredrop"
 
-suredrop-copy.exe -a "upload" -c "suredrop" -u "poweruser" -p "mypassword" -r "https://example.suredrop.com" -w "c:\tmp\suredrop" > audit.txt
+suredrop-copy.exe upload -c "suredrop" -u "poweruser" -p "mypassword" -r "https://example.suredrop.com" -w "c:\tmp\suredrop"
 
 ```
 Please note, any *delete*, *move* or *rename* of a file undertaken on the local filesystem will be ignored. In these three cases the original named file will reappear. To address this issue **please do any deletes, move's or rename's in SureDrop**, and let them trickle down to the filesystem on the next sync.
