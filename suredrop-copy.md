@@ -13,7 +13,6 @@ suredrop-copy [download|archive|upload|list|create]
   -fa     [2FA token if required] 
   -dry    [Do a dry run (N|y)] 
   -phrase [passphrase] 
-  -t      [timeout in seconds (default 36000s or 10 hours)]
   -w      [working directory (default current directory)]
   -log    [name of the audit file (default suredrop-copy_yyyy-MM-dd_HH-mm-ss.log)]
   -f      [force overwriting of newer and existing files (N|y)]
@@ -134,15 +133,6 @@ The passphrase used to encrypt each zip file for the `archive` action.
 
 ***
 
-### -t (timeout in seconds)
-
-*Optional*
-
-The number of seconds to keep the session token for once authenticated. Allow enough time to complete the action that you have specified.
-
-Defaults to 36400 (10 hours)
-
-***
    
 ### -w (sets the working directory)
 
@@ -220,10 +210,10 @@ An alternative way of doing this would be to use a SureDrop user that was a memb
 ### Archive everything from SureDrop to disk
 
 ```
-suredrop-copy.exe archive -c "suredrop" -u "administrator" -p "mypassword" -r "https://example.suredrop.com" -w "c:\tmp\suredrop" -phrase "an encrypt passphrase" -t "360000"
+suredrop-copy.exe archive -c "suredrop" -u "administrator" -p "mypassword" -r "https://example.suredrop.com" -w "c:\tmp\suredrop" -phrase "an encrypt passphrase"
 ```
 
-Downloads everything from SureDrop into AES256 encrypted zip files. Each file is in the correct folder and sub folder and has it's own individual zip. Sets the timeout on the session token to 100 hours.
+Downloads everything from SureDrop into AES256 encrypted zip files. Each file is in the correct folder and sub folder and has it's own individual zip. 
 
 *Use an `administrator` user for this action so all groups are archived.* 
 
