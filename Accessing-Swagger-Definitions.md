@@ -21,7 +21,7 @@ suredrop start
 
 The Swagger definitions will now be available at:
 ```
-https://your-url/api-docs/swagger.json
+https://[your-suredrop-url]/api-docs/swagger.json
 ```
 
 _Please note, there is no `SwaggerUI` configured at this address._
