@@ -10,6 +10,8 @@ The order of these calls is as the original session that was recorded.
   
 `prefix = ` Company name and is generally mandatory  
 `username = ` username of the account  
+`token = ` Session token
+           Can also be passed in as an Authorization header
 
 # Authorization token
 
@@ -21,7 +23,8 @@ This is standard basic auth using the token returned from the `/session` call in
 
 # API Calls
 
-## GET /company  
+## GET /company
+### Case 1
 
 Used to configure the UX expectations before logging in. Things such as the logo, the company name, whether 2FA is mandatory etc.
 
@@ -56,6 +59,7 @@ Response-Body:
 ```  
 
 ## POST /session  
+### Case 2
 Used to obtain a session token (log into Suredrop)
 ```
 
@@ -72,6 +76,7 @@ Response-Body:
 ```
 
 ## GET /user/data
+### Case 3
 Get generic information on a user for UX purposes
 ```
 
@@ -93,6 +98,7 @@ Response-Body:
 ```
 
 ## GET /pinga
+### Case 4
 Do a authorised ping on the api. 
 
 ```
@@ -108,6 +114,7 @@ Response-Body:
 ```
 
 ## GET /user
+### Case 5
 Get information on the user
 
 ```
@@ -144,6 +151,7 @@ Response-Body:
 ```
 
 ## POST /rest/user/data
+### Case 6
 Save configuration data for a user
 
 ```
@@ -163,6 +171,7 @@ Response-Body:
 
 
 ## GET /mesh
+### Case 7
 Get a storage mesh. This is an expensive operation, so it is done once and passed back in when uploading a file. However this is an optional parameter when uploading a file, if it is missing the file upload will generate a mesh automatically for evey upload.
 
 ```
@@ -191,6 +200,7 @@ Response-Body:
 ]
 ```
 ## GET /groups
+### Case 8
 Get a list of groups
 
 ```
@@ -221,6 +231,7 @@ Response-Body:
 ```
 
 ## GET /group/[group]
+### Case 9
 Get the details of a group
 
 ```
@@ -242,6 +253,7 @@ Response-Body:
 ```
 
 ## GET /members/[group]/users
+### Case 10
 Get a list of the group members
 
 ```
@@ -274,6 +286,7 @@ Response-Body:
 ```
 
 ## GET /folders/[group]
+### Case 11
 Get a list of the folders in a group
 
 ```
@@ -337,6 +350,7 @@ Response-Body:
 ```
 
 ## GET /templates/[group]/1
+### Case 12
 Get a list of templates that have been applied to the group
 
 ```
@@ -357,7 +371,8 @@ Response-Body:
 ]
 ```
 
-### GET /storage/[group]
+## GET /storage/[group]
+### Case 13
 Get the storage servers associated with a group
 
 ```
@@ -381,37 +396,8 @@ Response-Body:
 ]
 ```
 
-## GET /mesh
-Get the current storage mesh (a list of available storage servers)
-
-```
-:method: GET
-:path: /rest/mesh?prefix=Winter+Is+Coming&username=administrator
-
-authorization: Basic OlVSM19aSXpvUzE1V1ZwWklCUzhEN0xNTVMyVmtTYm5SZ0R2Y1BpdnFkWm8=
-
-:status: 200
-
-Response-Body:
-[
-  {
-    "id": "876560df-1d5d-463c-bd0f-b08040daeaec",
-    "name": "Backup",
-    "status": "Online - Writable",
-    "ip_address": "http://storage-server-backup",
-    "public_ip_address": ""
-  },
-  {
-    "id": "32577efe-e4d2-4ee8-a821-e430938cc65b",
-    "name": "Primary",
-    "status": "Online - Writable",
-    "ip_address": "http://storage-server",
-    "public_ip_address": ""
-  }
-]
-```
-
 ## GET /templates
+### Case 14
 Get a list of all of the available templates
 
 ```
@@ -483,6 +469,7 @@ Response-Body:
 ```
 
 ## GET /storage
+### Case 15
 Calculate a storage mesh and cache it in suredrop
 
 ```
@@ -500,6 +487,7 @@ Response-Body:
 ```
 
 ## GET /template/[template name]
+### Case 16
 Get the content of a specific template
 
 ```
@@ -517,6 +505,7 @@ Response-Body:
 ```
 
 ## GET /users
+### Case 17
 Get a list of the users
 
 ```
@@ -581,6 +570,7 @@ Response-Body:
 ```
 
 ## GET /documents/[group]/path
+### Case 18
 Get a list of the documents 
 
 ```
@@ -630,6 +620,7 @@ Response-Body:
 ```
 
 ## GET /settings
+### Case 19
 Get the settings
 
 ```
@@ -701,6 +692,7 @@ Response-Body:
 ```
 
 ## GET /get_summary_stats
+### Case 20
 Gets the summary stats for the user
 
 ```
@@ -753,6 +745,7 @@ Response-Body:
 ```
 
 ## GET /activation
+### Case 21
 Gets the activation details
 
 ```
@@ -778,6 +771,7 @@ Response-Body:
 ```
 
 ## POST /group
+### Case 22
 Adds a group
 
 ```
@@ -799,13 +793,14 @@ Response-Body:
 }
 ```
 
-## GET /user
-Gets details on the current user
+## GET /user/data
+### Case 23
+Gets details on a user
 
 ```
 
 :method: GET
-:path: /rest/user?prefix=Winter+Is+Coming&username=administrator
+:path: /rest/user/data?prefix=Winter+Is+Coming&username=administrator&target=administrator
 
 authorization: Basic OlVSM19aSXpvUzE1V1ZwWklCUzhEN0xNTVMyVmtTYm5SZ0R2Y1BpdnFkWm8=
 
@@ -839,6 +834,7 @@ Response-Body:
 ```
 
 ## GET /notifications/[group]
+### Case 24
 Gets all of the notifications that have happened in a group in the last 32 seconds
 
 ```
@@ -858,6 +854,7 @@ Response-Body:
 ```
 
 ## POST /folder/[group]/[folder name]
+### Case 25
 Create a folder
 
 ```
@@ -876,6 +873,7 @@ Response-Body:
 ```
 
 ## POST /document/[group]/[path and filename]
+### Case 26
 Upload a simple file to suredrop
 
 ```
